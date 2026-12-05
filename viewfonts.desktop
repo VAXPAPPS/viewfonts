@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=ViewFonts
+Comment=Inspect, preview, install, and manage fonts for VAXP OS
+Exec=viewfonts %F
+Icon=viewfonts
+Terminal=false
+Type=Application
+Categories=Utility;Graphics;
+MimeType=font/ttf;font/otf;font/collection;font/woff;font/woff2;application/x-font-ttf;application/x-font-otf;
+StartupWMClass=org.vaxp.viewfonts
+
