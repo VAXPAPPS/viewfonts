@@ -1,0 +1,229 @@
+# VAXP ViewFonts — Italian (Italy) Translation (it_IT)
+msgid ""
+msgstr ""
+"Project-Id-Version: viewfonts 0.1.0\n"
+"Language: it_IT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "ViewFonts"
+msgstr "ViewFonts"
+
+# Header & Toolbar
+msgid "Search Fonts (Ctrl+F)"
+msgstr "Cerca caratteri (Ctrl+F)"
+
+msgid "Refresh Fonts (Ctrl+R)"
+msgstr "Aggiorna caratteri (Ctrl+R)"
+
+msgid "Add Font"
+msgstr "Aggiungi carattere"
+
+msgid "Add Font Files (Ctrl+I)"
+msgstr "Aggiungi file di carattere (Ctrl+I)"
+
+# Sidebar & Filters
+msgid "FONTS"
+msgstr "CARATTERI"
+
+msgid "All"
+msgstr "Tutti"
+
+msgid "User"
+msgstr "Utente"
+
+msgid "Mono"
+msgstr "Mono"
+
+msgid "AR"
+msgstr "AR"
+
+msgid "Filter families..."
+msgstr "Filtra famiglie..."
+
+msgid "{count} style"
+msgstr "{count} stile"
+
+msgid "{count} styles"
+msgstr "{count} stili"
+
+msgid "Scanning fonts..."
+msgstr "Scansione dei caratteri..."
+
+msgid "No matching fonts"
+msgstr "Nessun carattere corrispondente"
+
+# Empty State
+msgid "Scanning System Fonts..."
+msgstr "Scansione dei caratteri di sistema..."
+
+msgid "Select a Font Family"
+msgstr "Seleziona una famiglia di caratteri"
+
+msgid "Click Add Font in the top-right to install new .ttf, .otf, or .woff2 fonts."
+msgstr "Fai clic su Aggiungi carattere in alto a destra per installare nuovi caratteri .ttf, .otf o .woff2."
+
+# Hero Card & Badges
+msgid "User Installed"
+msgstr "Installato dall'utente"
+
+msgid "System Font"
+msgstr "Carattere di sistema"
+
+msgid "Monospace"
+msgstr "A spaziatura fissa"
+
+msgid "Arabic"
+msgstr "Arabo"
+
+msgid "Remove this font file permanently?"
+msgstr "Rimuovere definitivamente questo file di carattere?"
+
+msgid "Confirm Delete"
+msgstr "Conferma eliminazione"
+
+msgid "Cancel"
+msgstr "Annulla"
+
+msgid "Delete Font"
+msgstr "Elimina carattere"
+
+msgid "Protected system font (read-only)"
+msgstr "Carattere di sistema protetto (sola lettura)"
+
+# Specimen Waterfall
+msgid "LIVE SPECIMEN WATERFALL"
+msgstr "ANTEPRIMA A CASCATA IN TEMPO REALE"
+
+msgid "Pangram"
+msgstr "Pangramma"
+
+msgid "Code"
+msgstr "Codice"
+
+msgid "Click here to type custom preview text..."
+msgstr "Fai clic qui per digitare il testo di anteprima personalizzato..."
+
+# Glyph Matrix
+msgid "GLYPH MATRIX"
+msgstr "MATRICE DI GLIFI"
+
+# Font Details
+msgid "FONT DETAILS"
+msgstr "DETTAGLI DEL CARATTERE"
+
+msgid "Style & Weight"
+msgstr "Stile e peso"
+
+msgid "Format"
+msgstr "Formato"
+
+msgid "File Size"
+msgstr "Dimensione file"
+
+msgid "Location"
+msgstr "Posizione"
+
+# Font Weights
+msgid "Thin"
+msgstr "Sottile"
+
+msgid "ExtraLight"
+msgstr "Extra leggero"
+
+msgid "Light"
+msgstr "Leggero"
+
+msgid "Regular"
+msgstr "Normale"
+
+msgid "Medium"
+msgstr "Medio"
+
+msgid "SemiBold"
+msgstr "Semigrassetto"
+
+msgid "Bold"
+msgstr "Grassetto"
+
+msgid "Black"
+msgstr "Nero"
+
+# Font Engine Operations
+msgid "No font files selected."
+msgstr "Nessun file di carattere selezionato."
+
+msgid "Failed to create user fonts directory."
+msgstr "Impossibile creare la directory dei caratteri utente."
+
+msgid "No supported font files (.ttf, .otf, .ttc, .woff2) were installed."
+msgstr "Nessun file di carattere supportato (.ttf, .otf, .ttc, .woff2) è stato installato."
+
+msgid "Installed {count} font file."
+msgstr "Installato {count} file di carattere."
+
+msgid "Installed {count} font files."
+msgstr "Installati {count} file di carattere."
+
+msgid "System fonts are read-only and cannot be deleted."
+msgstr "I caratteri di sistema sono di sola lettura e non possono essere eliminati."
+
+msgid "Font file no longer exists."
+msgstr "Il file di carattere non esiste più."
+
+msgid "Could not remove font file (permission denied)."
+msgstr "Impossibile rimuovere il file di carattere (permesso negato)."
+
+msgid "Font removed and cache updated."
+msgstr "Carattere rimosso e cache aggiornata."
+
+# Global Menu — File
+msgid "File"
+msgstr "File"
+
+msgid "Add Font..."
+msgstr "Aggiungi carattere..."
+
+msgid "Refresh Fonts"
+msgstr "Aggiorna caratteri"
+
+msgid "Quit"
+msgstr "Esci"
+
+# Global Menu — View
+msgid "View"
+msgstr "Visualizza"
+
+msgid "Show Sidebar"
+msgstr "Mostra barra laterale"
+
+msgid "All Fonts"
+msgstr "Tutti i caratteri"
+
+msgid "Arabic Support"
+msgstr "Supporto per l'arabo"
+
+msgid "Theme: System"
+msgstr "Tema: Sistema"
+
+msgid "Theme: Light"
+msgstr "Tema: Chiaro"
+
+msgid "Theme: Dark"
+msgstr "Tema: Scuro"
+
+msgid "Theme: Live"
+msgstr "Tema: Live"
+
+# File Dialogs
+msgid "Font Files"
+msgstr "File di carattere"
+
+msgid "All Files"
+msgstr "Tutti i file"
+
+msgid "Add Font Files"
+msgstr "Aggiungi file di carattere"

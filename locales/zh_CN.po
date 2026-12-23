@@ -1,0 +1,229 @@
+# VAXP ViewFonts — Simplified Chinese (China) Translation (zh_CN)
+msgid ""
+msgstr ""
+"Project-Id-Version: viewfonts 0.1.0\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+# Application & Window
+msgid "ViewFonts"
+msgstr "ViewFonts"
+
+# Header & Toolbar
+msgid "Search Fonts (Ctrl+F)"
+msgstr "搜索字体 (Ctrl+F)"
+
+msgid "Refresh Fonts (Ctrl+R)"
+msgstr "刷新字体 (Ctrl+R)"
+
+msgid "Add Font"
+msgstr "添加字体"
+
+msgid "Add Font Files (Ctrl+I)"
+msgstr "添加字体文件 (Ctrl+I)"
+
+# Sidebar & Filters
+msgid "FONTS"
+msgstr "字体"
+
+msgid "All"
+msgstr "全部"
+
+msgid "User"
+msgstr "用户"
+
+msgid "Mono"
+msgstr "等宽"
+
+msgid "AR"
+msgstr "AR"
+
+msgid "Filter families..."
+msgstr "筛选字体族..."
+
+msgid "{count} style"
+msgstr "{count} 个样式"
+
+msgid "{count} styles"
+msgstr "{count} 个样式"
+
+msgid "Scanning fonts..."
+msgstr "正在扫描字体..."
+
+msgid "No matching fonts"
+msgstr "无匹配的字体"
+
+# Empty State
+msgid "Scanning System Fonts..."
+msgstr "正在扫描系统字体..."
+
+msgid "Select a Font Family"
+msgstr "选择一个字体族"
+
+msgid "Click Add Font in the top-right to install new .ttf, .otf, or .woff2 fonts."
+msgstr "点击右上角的“添加字体”以安装新的 .ttf、.otf 或 .woff2 字体。"
+
+# Hero Card & Badges
+msgid "User Installed"
+msgstr "用户安装"
+
+msgid "System Font"
+msgstr "系统字体"
+
+msgid "Monospace"
+msgstr "等宽"
+
+msgid "Arabic"
+msgstr "阿拉伯语"
+
+msgid "Remove this font file permanently?"
+msgstr "永久移除此字体文件？"
+
+msgid "Confirm Delete"
+msgstr "确认删除"
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "Delete Font"
+msgstr "删除字体"
+
+msgid "Protected system font (read-only)"
+msgstr "受保护的系统字体（只读）"
+
+# Specimen Waterfall
+msgid "LIVE SPECIMEN WATERFALL"
+msgstr "实时字样瀑布流"
+
+msgid "Pangram"
+msgstr "全字母句"
+
+msgid "Code"
+msgstr "代码"
+
+msgid "Click here to type custom preview text..."
+msgstr "点击此处输入自定义预览文本..."
+
+# Glyph Matrix
+msgid "GLYPH MATRIX"
+msgstr "字形矩阵"
+
+# Font Details
+msgid "FONT DETAILS"
+msgstr "字体详情"
+
+msgid "Style & Weight"
+msgstr "样式与字重"
+
+msgid "Format"
+msgstr "格式"
+
+msgid "File Size"
+msgstr "文件大小"
+
+msgid "Location"
+msgstr "位置"
+
+# Font Weights
+msgid "Thin"
+msgstr "极细体 (Thin)"
+
+msgid "ExtraLight"
+msgstr "特细体 (ExtraLight)"
+
+msgid "Light"
+msgstr "细体 (Light)"
+
+msgid "Regular"
+msgstr "常规体 (Regular)"
+
+msgid "Medium"
+msgstr "中等体 (Medium)"
+
+msgid "SemiBold"
+msgstr "半粗体 (SemiBold)"
+
+msgid "Bold"
+msgstr "粗体 (Bold)"
+
+msgid "Black"
+msgstr "特粗体 (Black)"
+
+# Font Engine Operations
+msgid "No font files selected."
+msgstr "未选择字体文件。"
+
+msgid "Failed to create user fonts directory."
+msgstr "创建用户字体目录失败。"
+
+msgid "No supported font files (.ttf, .otf, .ttc, .woff2) were installed."
+msgstr "未安装受支持的字体文件（.ttf、.otf、.ttc、.woff2）。"
+
+msgid "Installed {count} font file."
+msgstr "已安装 {count} 个字体文件。"
+
+msgid "Installed {count} font files."
+msgstr "已安装 {count} 个字体文件。"
+
+msgid "System fonts are read-only and cannot be deleted."
+msgstr "系统字体为只读，无法删除。"
+
+msgid "Font file no longer exists."
+msgstr "字体文件已不存在。"
+
+msgid "Could not remove font file (permission denied)."
+msgstr "无法移除字体文件（权限被拒绝）。"
+
+msgid "Font removed and cache updated."
+msgstr "字体已移除，缓存已更新。"
+
+# Global Menu — File
+msgid "File"
+msgstr "文件"
+
+msgid "Add Font..."
+msgstr "添加字体..."
+
+msgid "Refresh Fonts"
+msgstr "刷新字体"
+
+msgid "Quit"
+msgstr "退出"
+
+# Global Menu — View
+msgid "View"
+msgstr "视图"
+
+msgid "Show Sidebar"
+msgstr "显示侧边栏"
+
+msgid "All Fonts"
+msgstr "所有字体"
+
+msgid "Arabic Support"
+msgstr "阿拉伯语支持"
+
+msgid "Theme: System"
+msgstr "主题: 跟随系统"
+
+msgid "Theme: Light"
+msgstr "主题: 浅色"
+
+msgid "Theme: Dark"
+msgstr "主题: 深色"
+
+msgid "Theme: Live"
+msgstr "主题: 动态"
+
+# File Dialogs
+msgid "Font Files"
+msgstr "字体文件"
+
+msgid "All Files"
+msgstr "所有文件"
+
+msgid "Add Font Files"
+msgstr "添加字体文件"

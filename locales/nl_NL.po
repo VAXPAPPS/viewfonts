@@ -1,0 +1,229 @@
+# VAXP ViewFonts — Dutch (Netherlands) Translation (nl_NL)
+msgid ""
+msgstr ""
+"Project-Id-Version: viewfonts 0.1.0\n"
+"Language: nl_NL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "ViewFonts"
+msgstr "ViewFonts"
+
+# Header & Toolbar
+msgid "Search Fonts (Ctrl+F)"
+msgstr "Lettertypen zoeken (Ctrl+F)"
+
+msgid "Refresh Fonts (Ctrl+R)"
+msgstr "Lettertypen vernieuwen (Ctrl+R)"
+
+msgid "Add Font"
+msgstr "Lettertype toevoegen"
+
+msgid "Add Font Files (Ctrl+I)"
+msgstr "Lettertypebestanden toevoegen (Ctrl+I)"
+
+# Sidebar & Filters
+msgid "FONTS"
+msgstr "LETTERTYPEN"
+
+msgid "All"
+msgstr "Alle"
+
+msgid "User"
+msgstr "Gebruiker"
+
+msgid "Mono"
+msgstr "Mono"
+
+msgid "AR"
+msgstr "AR"
+
+msgid "Filter families..."
+msgstr "Families filteren..."
+
+msgid "{count} style"
+msgstr "{count} stijl"
+
+msgid "{count} styles"
+msgstr "{count} stijlen"
+
+msgid "Scanning fonts..."
+msgstr "Lettertypen scannen..."
+
+msgid "No matching fonts"
+msgstr "Geen overeenkomende lettertypen"
+
+# Empty State
+msgid "Scanning System Fonts..."
+msgstr "Systeemlettertypen scannen..."
+
+msgid "Select a Font Family"
+msgstr "Selecteer een lettertypefamilie"
+
+msgid "Click Add Font in the top-right to install new .ttf, .otf, or .woff2 fonts."
+msgstr "Klik rechtsboven op Lettertype toevoegen om nieuwe .ttf-, .otf- of .woff2-lettertypen te installeren."
+
+# Hero Card & Badges
+msgid "User Installed"
+msgstr "Door gebruiker geïnstalleerd"
+
+msgid "System Font"
+msgstr "Systeemlettertype"
+
+msgid "Monospace"
+msgstr "Monospace"
+
+msgid "Arabic"
+msgstr "Arabisch"
+
+msgid "Remove this font file permanently?"
+msgstr "Dit lettertypebestand permanent verwijderen?"
+
+msgid "Confirm Delete"
+msgstr "Verwijderen bevestigen"
+
+msgid "Cancel"
+msgstr "Annuleren"
+
+msgid "Delete Font"
+msgstr "Lettertype verwijderen"
+
+msgid "Protected system font (read-only)"
+msgstr "Beveiligd systeemlettertype (alleen-lezen)"
+
+# Specimen Waterfall
+msgid "LIVE SPECIMEN WATERFALL"
+msgstr "LIVE VOORBEELDWATERVAL"
+
+msgid "Pangram"
+msgstr "Pangram"
+
+msgid "Code"
+msgstr "Code"
+
+msgid "Click here to type custom preview text..."
+msgstr "Klik hier om aangepaste voorbeeldtekst te typen..."
+
+# Glyph Matrix
+msgid "GLYPH MATRIX"
+msgstr "GLYFENMATRIX"
+
+# Font Details
+msgid "FONT DETAILS"
+msgstr "LETTERTYPEDETAILS"
+
+msgid "Style & Weight"
+msgstr "Stijl en gewicht"
+
+msgid "Format"
+msgstr "Indeling"
+
+msgid "File Size"
+msgstr "Bestandsgrootte"
+
+msgid "Location"
+msgstr "Locatie"
+
+# Font Weights
+msgid "Thin"
+msgstr "Dun"
+
+msgid "ExtraLight"
+msgstr "Extra licht"
+
+msgid "Light"
+msgstr "Licht"
+
+msgid "Regular"
+msgstr "Normaal"
+
+msgid "Medium"
+msgstr "Gemiddeld"
+
+msgid "SemiBold"
+msgstr "Halfvet"
+
+msgid "Bold"
+msgstr "Vet"
+
+msgid "Black"
+msgstr "Zwart"
+
+# Font Engine Operations
+msgid "No font files selected."
+msgstr "Geen lettertypebestanden geselecteerd."
+
+msgid "Failed to create user fonts directory."
+msgstr "Kan de map voor gebruikerslettertypen niet aanmaken."
+
+msgid "No supported font files (.ttf, .otf, .ttc, .woff2) were installed."
+msgstr "Er zijn geen ondersteunde lettertypebestanden (.ttf, .otf, .ttc, .woff2) geïnstalleerd."
+
+msgid "Installed {count} font file."
+msgstr "{count} lettertypebestand geïnstalleerd."
+
+msgid "Installed {count} font files."
+msgstr "{count} lettertypebestanden geïnstalleerd."
+
+msgid "System fonts are read-only and cannot be deleted."
+msgstr "Systeemlettertypen zijn alleen-lezen en kunnen niet worden verwijderd."
+
+msgid "Font file no longer exists."
+msgstr "Lettertypebestand bestaat niet meer."
+
+msgid "Could not remove font file (permission denied)."
+msgstr "Kan lettertypebestand niet verwijderen (toegang geweigerd)."
+
+msgid "Font removed and cache updated."
+msgstr "Lettertype verwijderd en cache bijgewerkt."
+
+# Global Menu — File
+msgid "File"
+msgstr "Bestand"
+
+msgid "Add Font..."
+msgstr "Lettertype toevoegen..."
+
+msgid "Refresh Fonts"
+msgstr "Lettertypen vernieuwen"
+
+msgid "Quit"
+msgstr "Afsluiten"
+
+# Global Menu — View
+msgid "View"
+msgstr "Beeld"
+
+msgid "Show Sidebar"
+msgstr "Zijbalk weergeven"
+
+msgid "All Fonts"
+msgstr "Alle lettertypen"
+
+msgid "Arabic Support"
+msgstr "Arabische ondersteuning"
+
+msgid "Theme: System"
+msgstr "Thema: Systeem"
+
+msgid "Theme: Light"
+msgstr "Thema: Licht"
+
+msgid "Theme: Dark"
+msgstr "Thema: Donker"
+
+msgid "Theme: Live"
+msgstr "Thema: Live"
+
+# File Dialogs
+msgid "Font Files"
+msgstr "Lettertypebestanden"
+
+msgid "All Files"
+msgstr "Alle bestanden"
+
+msgid "Add Font Files"
+msgstr "Lettertypebestanden toevoegen"

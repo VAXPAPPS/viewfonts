@@ -1,0 +1,229 @@
+# VAXP ViewFonts — Ukrainian Translation (uk_UA)
+msgid ""
+msgstr ""
+"Project-Id-Version: viewfonts 0.1.0\n"
+"Language: uk_UA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+# Application & Window
+msgid "ViewFonts"
+msgstr "ViewFonts"
+
+# Header & Toolbar
+msgid "Search Fonts (Ctrl+F)"
+msgstr "Пошук шрифтів (Ctrl+F)"
+
+msgid "Refresh Fonts (Ctrl+R)"
+msgstr "Оновити шрифти (Ctrl+R)"
+
+msgid "Add Font"
+msgstr "Додати шрифт"
+
+msgid "Add Font Files (Ctrl+I)"
+msgstr "Додати файли шрифтів (Ctrl+I)"
+
+# Sidebar & Filters
+msgid "FONTS"
+msgstr "ШРИФТИ"
+
+msgid "All"
+msgstr "Усі"
+
+msgid "User"
+msgstr "Корист."
+
+msgid "Mono"
+msgstr "Моно"
+
+msgid "AR"
+msgstr "AR"
+
+msgid "Filter families..."
+msgstr "Фільтрувати сімейства..."
+
+msgid "{count} style"
+msgstr "{count} накреслення"
+
+msgid "{count} styles"
+msgstr "{count} накреслень"
+
+msgid "Scanning fonts..."
+msgstr "Сканування шрифтів..."
+
+msgid "No matching fonts"
+msgstr "Відповідних шрифтів не знайдено"
+
+# Empty State
+msgid "Scanning System Fonts..."
+msgstr "Сканування системних шрифтів..."
+
+msgid "Select a Font Family"
+msgstr "Виберіть сімейство шрифтів"
+
+msgid "Click Add Font in the top-right to install new .ttf, .otf, or .woff2 fonts."
+msgstr "Натисніть «Додати шрифт» у правому верхньому куті, щоб установити нові шрифти .ttf, .otf або .woff2."
+
+# Hero Card & Badges
+msgid "User Installed"
+msgstr "Установлено користувачем"
+
+msgid "System Font"
+msgstr "Системний шрифт"
+
+msgid "Monospace"
+msgstr "Моноширинний"
+
+msgid "Arabic"
+msgstr "Арабський"
+
+msgid "Remove this font file permanently?"
+msgstr "Видалити цей файл шрифту назавжди?"
+
+msgid "Confirm Delete"
+msgstr "Підтвердити видалення"
+
+msgid "Cancel"
+msgstr "Скасувати"
+
+msgid "Delete Font"
+msgstr "Видалити шрифт"
+
+msgid "Protected system font (read-only)"
+msgstr "Захищений системний шрифт (лише для читання)"
+
+# Specimen Waterfall
+msgid "LIVE SPECIMEN WATERFALL"
+msgstr "ЖИВИЙ ЗРАЗОК РОЗМІРІВ"
+
+msgid "Pangram"
+msgstr "Панграма"
+
+msgid "Code"
+msgstr "Код"
+
+msgid "Click here to type custom preview text..."
+msgstr "Натисніть тут, щоб ввести власний текст перегляду..."
+
+# Glyph Matrix
+msgid "GLYPH MATRIX"
+msgstr "ТАБЛИЦЯ ГЛІФІВ"
+
+# Font Details
+msgid "FONT DETAILS"
+msgstr "ВІДОМОСТІ ПРО ШРИФТ"
+
+msgid "Style & Weight"
+msgstr "Стиль і насиченість"
+
+msgid "Format"
+msgstr "Формат"
+
+msgid "File Size"
+msgstr "Розмір файлу"
+
+msgid "Location"
+msgstr "Розташування"
+
+# Font Weights
+msgid "Thin"
+msgstr "Тонкий"
+
+msgid "ExtraLight"
+msgstr "Надтонкий"
+
+msgid "Light"
+msgstr "Світлий"
+
+msgid "Regular"
+msgstr "Звичайний"
+
+msgid "Medium"
+msgstr "Середній"
+
+msgid "SemiBold"
+msgstr "Напівжирний"
+
+msgid "Bold"
+msgstr "Жирний"
+
+msgid "Black"
+msgstr "Чорний"
+
+# Font Engine Operations
+msgid "No font files selected."
+msgstr "Файли шрифтів не вибрано."
+
+msgid "Failed to create user fonts directory."
+msgstr "Не вдалося створити каталог користувацьких шрифтів."
+
+msgid "No supported font files (.ttf, .otf, .ttc, .woff2) were installed."
+msgstr "Не встановлено жодного підтримуваного файлу шрифту (.ttf, .otf, .ttc, .woff2)."
+
+msgid "Installed {count} font file."
+msgstr "Установлено {count} файл шрифту."
+
+msgid "Installed {count} font files."
+msgstr "Установлено файлів шрифтів: {count}."
+
+msgid "System fonts are read-only and cannot be deleted."
+msgstr "Системні шрифти доступні лише для читання та не можуть бути видалені."
+
+msgid "Font file no longer exists."
+msgstr "Файл шрифту більше не існує."
+
+msgid "Could not remove font file (permission denied)."
+msgstr "Не вдалося видалити файл шрифту (у доступі відмовлено)."
+
+msgid "Font removed and cache updated."
+msgstr "Шрифт видалено, кеш оновлено."
+
+# Global Menu — File
+msgid "File"
+msgstr "Файл"
+
+msgid "Add Font..."
+msgstr "Додати шрифт..."
+
+msgid "Refresh Fonts"
+msgstr "Оновити шрифти"
+
+msgid "Quit"
+msgstr "Вийти"
+
+# Global Menu — View
+msgid "View"
+msgstr "Вигляд"
+
+msgid "Show Sidebar"
+msgstr "Показати бічну панель"
+
+msgid "All Fonts"
+msgstr "Усі шрифти"
+
+msgid "Arabic Support"
+msgstr "Підтримка арабської"
+
+msgid "Theme: System"
+msgstr "Тема: Системна"
+
+msgid "Theme: Light"
+msgstr "Тема: Світла"
+
+msgid "Theme: Dark"
+msgstr "Тема: Темна"
+
+msgid "Theme: Live"
+msgstr "Тема: Жива"
+
+# File Dialogs
+msgid "Font Files"
+msgstr "Файли шрифтів"
+
+msgid "All Files"
+msgstr "Усі файли"
+
+msgid "Add Font Files"
+msgstr "Додати файли шрифтів"

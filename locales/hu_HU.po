@@ -1,0 +1,229 @@
+# VAXP ViewFonts — Hungarian Translation (hu_HU)
+msgid ""
+msgstr ""
+"Project-Id-Version: viewfonts 0.1.0\n"
+"Language: hu_HU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "ViewFonts"
+msgstr "ViewFonts"
+
+# Header & Toolbar
+msgid "Search Fonts (Ctrl+F)"
+msgstr "Betűtípusok keresése (Ctrl+F)"
+
+msgid "Refresh Fonts (Ctrl+R)"
+msgstr "Betűtípusok frissítése (Ctrl+R)"
+
+msgid "Add Font"
+msgstr "Betűtípus hozzáadása"
+
+msgid "Add Font Files (Ctrl+I)"
+msgstr "Betűtípusfájlok hozzáadása (Ctrl+I)"
+
+# Sidebar & Filters
+msgid "FONTS"
+msgstr "BETŰTÍPUSOK"
+
+msgid "All"
+msgstr "Mind"
+
+msgid "User"
+msgstr "Felh."
+
+msgid "Mono"
+msgstr "Mono"
+
+msgid "AR"
+msgstr "AR"
+
+msgid "Filter families..."
+msgstr "Családok szűrése..."
+
+msgid "{count} style"
+msgstr "{count} stílus"
+
+msgid "{count} styles"
+msgstr "{count} stílus"
+
+msgid "Scanning fonts..."
+msgstr "Betűtípusok beolvasása..."
+
+msgid "No matching fonts"
+msgstr "Nincs megfelelő betűtípus"
+
+# Empty State
+msgid "Scanning System Fonts..."
+msgstr "Rendszerbetűtípusok beolvasása..."
+
+msgid "Select a Font Family"
+msgstr "Válasszon betűcsaládot"
+
+msgid "Click Add Font in the top-right to install new .ttf, .otf, or .woff2 fonts."
+msgstr "Kattintson a jobb felső sarokban lévő Betűtípus hozzáadása gombra új .ttf, .otf vagy .woff2 betűtípusok telepítéséhez."
+
+# Hero Card & Badges
+msgid "User Installed"
+msgstr "Felhasználói telepítés"
+
+msgid "System Font"
+msgstr "Rendszerbetűtípus"
+
+msgid "Monospace"
+msgstr "Rögzített szélességű"
+
+msgid "Arabic"
+msgstr "Arab"
+
+msgid "Remove this font file permanently?"
+msgstr "Véglegesen eltávolítja ezt a betűtípusfájlt?"
+
+msgid "Confirm Delete"
+msgstr "Törlés megerősítése"
+
+msgid "Cancel"
+msgstr "Mégse"
+
+msgid "Delete Font"
+msgstr "Betűtípus törlése"
+
+msgid "Protected system font (read-only)"
+msgstr "Védett rendszerbetűtípus (csak olvasható)"
+
+# Specimen Waterfall
+msgid "LIVE SPECIMEN WATERFALL"
+msgstr "ÉLŐ MINTASOROZAT"
+
+msgid "Pangram"
+msgstr "Pangram"
+
+msgid "Code"
+msgstr "Kód"
+
+msgid "Click here to type custom preview text..."
+msgstr "Kattintson ide saját előnézeti szöveg beírásához..."
+
+# Glyph Matrix
+msgid "GLYPH MATRIX"
+msgstr "GLIFMÁTRIX"
+
+# Font Details
+msgid "FONT DETAILS"
+msgstr "BETŰTÍPUS RÉSZLETEI"
+
+msgid "Style & Weight"
+msgstr "Stílus és vastagság"
+
+msgid "Format"
+msgstr "Formátum"
+
+msgid "File Size"
+msgstr "Fájlméret"
+
+msgid "Location"
+msgstr "Hely"
+
+# Font Weights
+msgid "Thin"
+msgstr "Vékony"
+
+msgid "ExtraLight"
+msgstr "Extra vékony"
+
+msgid "Light"
+msgstr "Könnyű"
+
+msgid "Regular"
+msgstr "Normál"
+
+msgid "Medium"
+msgstr "Közepes"
+
+msgid "SemiBold"
+msgstr "Félig kövér"
+
+msgid "Bold"
+msgstr "Félkövér"
+
+msgid "Black"
+msgstr "Fekete"
+
+# Font Engine Operations
+msgid "No font files selected."
+msgstr "Nincs kijelölve betűtípusfájl."
+
+msgid "Failed to create user fonts directory."
+msgstr "Nem sikerült létrehozni a felhasználói betűtípusok könyvtárát."
+
+msgid "No supported font files (.ttf, .otf, .ttc, .woff2) were installed."
+msgstr "Nem került telepítésre támogatott betűtípusfájl (.ttf, .otf, .ttc, .woff2)."
+
+msgid "Installed {count} font file."
+msgstr "{count} betűtípusfájl telepítve."
+
+msgid "Installed {count} font files."
+msgstr "{count} betűtípusfájl telepítve."
+
+msgid "System fonts are read-only and cannot be deleted."
+msgstr "A rendszerbetűtípusok csak olvashatók, és nem törölhetők."
+
+msgid "Font file no longer exists."
+msgstr "A betűtípusfájl már nem létezik."
+
+msgid "Could not remove font file (permission denied)."
+msgstr "A betűtípusfájl nem távolítható el (hozzáférés megtagadva)."
+
+msgid "Font removed and cache updated."
+msgstr "A betűtípus eltávolítva, és a gyorsítótár frissítve."
+
+# Global Menu — File
+msgid "File"
+msgstr "Fájl"
+
+msgid "Add Font..."
+msgstr "Betűtípus hozzáadása..."
+
+msgid "Refresh Fonts"
+msgstr "Betűtípusok frissítése"
+
+msgid "Quit"
+msgstr "Kilépés"
+
+# Global Menu — View
+msgid "View"
+msgstr "Nézet"
+
+msgid "Show Sidebar"
+msgstr "Oldalsáv megjelenítése"
+
+msgid "All Fonts"
+msgstr "Minden betűtípus"
+
+msgid "Arabic Support"
+msgstr "Arab támogatás"
+
+msgid "Theme: System"
+msgstr "Téma: Rendszer"
+
+msgid "Theme: Light"
+msgstr "Téma: Világos"
+
+msgid "Theme: Dark"
+msgstr "Téma: Sötét"
+
+msgid "Theme: Live"
+msgstr "Téma: Élő"
+
+# File Dialogs
+msgid "Font Files"
+msgstr "Betűtípusfájlok"
+
+msgid "All Files"
+msgstr "Minden fájl"
+
+msgid "Add Font Files"
+msgstr "Betűtípusfájlok hozzáadása"

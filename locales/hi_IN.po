@@ -1,0 +1,229 @@
+# VAXP ViewFonts — Hindi (India) Translation (hi_IN)
+msgid ""
+msgstr ""
+"Project-Id-Version: viewfonts 0.1.0\n"
+"Language: hi_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+# Application & Window
+msgid "ViewFonts"
+msgstr "ViewFonts"
+
+# Header & Toolbar
+msgid "Search Fonts (Ctrl+F)"
+msgstr "फ़ॉन्ट खोजें (Ctrl+F)"
+
+msgid "Refresh Fonts (Ctrl+R)"
+msgstr "फ़ॉन्ट रीफ़्रेश करें (Ctrl+R)"
+
+msgid "Add Font"
+msgstr "फ़ॉन्ट जोड़ें"
+
+msgid "Add Font Files (Ctrl+I)"
+msgstr "फ़ॉन्ट फ़ाइलें जोड़ें (Ctrl+I)"
+
+# Sidebar & Filters
+msgid "FONTS"
+msgstr "फ़ॉन्ट"
+
+msgid "All"
+msgstr "सभी"
+
+msgid "User"
+msgstr "उपयोगकर्ता"
+
+msgid "Mono"
+msgstr "मोनो"
+
+msgid "AR"
+msgstr "AR"
+
+msgid "Filter families..."
+msgstr "फ़ॉन्ट फ़ैमिली फ़िल्टर करें..."
+
+msgid "{count} style"
+msgstr "{count} शैली"
+
+msgid "{count} styles"
+msgstr "{count} शैलियाँ"
+
+msgid "Scanning fonts..."
+msgstr "फ़ॉन्ट स्कैन हो रहे हैं..."
+
+msgid "No matching fonts"
+msgstr "कोई मिलता फ़ॉन्ट नहीं"
+
+# Empty State
+msgid "Scanning System Fonts..."
+msgstr "सिस्टम फ़ॉन्ट स्कैन हो रहे हैं..."
+
+msgid "Select a Font Family"
+msgstr "कोई फ़ॉन्ट फ़ैमिली चुनें"
+
+msgid "Click Add Font in the top-right to install new .ttf, .otf, or .woff2 fonts."
+msgstr "नए .ttf, .otf, या .woff2 फ़ॉन्ट इंस्टॉल करने के लिए ऊपर दाईं ओर \"फ़ॉन्ट जोड़ें\" पर क्लिक करें।"
+
+# Hero Card & Badges
+msgid "User Installed"
+msgstr "उपयोगकर्ता द्वारा इंस्टॉल किया गया"
+
+msgid "System Font"
+msgstr "सिस्टम फ़ॉन्ट"
+
+msgid "Monospace"
+msgstr "मोनोस्पेस"
+
+msgid "Arabic"
+msgstr "अरबी"
+
+msgid "Remove this font file permanently?"
+msgstr "क्या इस फ़ॉन्ट फ़ाइल को स्थायी रूप से हटाएँ?"
+
+msgid "Confirm Delete"
+msgstr "हटाने की पुष्टि करें"
+
+msgid "Cancel"
+msgstr "रद्द करें"
+
+msgid "Delete Font"
+msgstr "फ़ॉन्ट हटाएँ"
+
+msgid "Protected system font (read-only)"
+msgstr "सुरक्षित सिस्टम फ़ॉन्ट (केवल पढ़ने योग्य)"
+
+# Specimen Waterfall
+msgid "LIVE SPECIMEN WATERFALL"
+msgstr "लाइव नमूना झरना"
+
+msgid "Pangram"
+msgstr "पैनग्राम"
+
+msgid "Code"
+msgstr "कोड"
+
+msgid "Click here to type custom preview text..."
+msgstr "कस्टम पूर्वावलोकन टेक्स्ट टाइप करने के लिए यहाँ क्लिक करें..."
+
+# Glyph Matrix
+msgid "GLYPH MATRIX"
+msgstr "ग्लिफ़ मैट्रिक्स"
+
+# Font Details
+msgid "FONT DETAILS"
+msgstr "फ़ॉन्ट विवरण"
+
+msgid "Style & Weight"
+msgstr "शैली और वज़न"
+
+msgid "Format"
+msgstr "फ़ॉर्मैट"
+
+msgid "File Size"
+msgstr "फ़ाइल आकार"
+
+msgid "Location"
+msgstr "स्थान"
+
+# Font Weights
+msgid "Thin"
+msgstr "पतला"
+
+msgid "ExtraLight"
+msgstr "अतिरिक्त हल्का"
+
+msgid "Light"
+msgstr "हल्का"
+
+msgid "Regular"
+msgstr "सामान्य"
+
+msgid "Medium"
+msgstr "मध्यम"
+
+msgid "SemiBold"
+msgstr "अर्ध-मोटा"
+
+msgid "Bold"
+msgstr "मोटा"
+
+msgid "Black"
+msgstr "अति मोटा"
+
+# Font Engine Operations
+msgid "No font files selected."
+msgstr "कोई फ़ॉन्ट फ़ाइल नहीं चुनी गई।"
+
+msgid "Failed to create user fonts directory."
+msgstr "उपयोगकर्ता फ़ॉन्ट निर्देशिका बनाने में विफल।"
+
+msgid "No supported font files (.ttf, .otf, .ttc, .woff2) were installed."
+msgstr "कोई समर्थित फ़ॉन्ट फ़ाइल (.ttf, .otf, .ttc, .woff2) इंस्टॉल नहीं की गई।"
+
+msgid "Installed {count} font file."
+msgstr "{count} फ़ॉन्ट फ़ाइल इंस्टॉल की गई।"
+
+msgid "Installed {count} font files."
+msgstr "{count} फ़ॉन्ट फ़ाइलें इंस्टॉल की गईं।"
+
+msgid "System fonts are read-only and cannot be deleted."
+msgstr "सिस्टम फ़ॉन्ट केवल पढ़ने योग्य हैं और हटाए नहीं जा सकते।"
+
+msgid "Font file no longer exists."
+msgstr "फ़ॉन्ट फ़ाइल अब मौजूद नहीं है।"
+
+msgid "Could not remove font file (permission denied)."
+msgstr "फ़ॉन्ट फ़ाइल हटाई नहीं जा सकी (अनुमति अस्वीकृत)।"
+
+msgid "Font removed and cache updated."
+msgstr "फ़ॉन्ट हटाया गया और कैश अपडेट किया गया।"
+
+# Global Menu — File
+msgid "File"
+msgstr "फ़ाइल"
+
+msgid "Add Font..."
+msgstr "फ़ॉन्ट जोड़ें..."
+
+msgid "Refresh Fonts"
+msgstr "फ़ॉन्ट रीफ़्रेश करें"
+
+msgid "Quit"
+msgstr "बाहर निकलें"
+
+# Global Menu — View
+msgid "View"
+msgstr "दृश्य"
+
+msgid "Show Sidebar"
+msgstr "साइडबार दिखाएँ"
+
+msgid "All Fonts"
+msgstr "सभी फ़ॉन्ट"
+
+msgid "Arabic Support"
+msgstr "अरबी समर्थन"
+
+msgid "Theme: System"
+msgstr "थीम: सिस्टम"
+
+msgid "Theme: Light"
+msgstr "थीम: हल्का"
+
+msgid "Theme: Dark"
+msgstr "थीम: गहरा"
+
+msgid "Theme: Live"
+msgstr "थीम: लाइव"
+
+# File Dialogs
+msgid "Font Files"
+msgstr "फ़ॉन्ट फ़ाइलें"
+
+msgid "All Files"
+msgstr "सभी फ़ाइलें"
+
+msgid "Add Font Files"
+msgstr "फ़ॉन्ट फ़ाइलें जोड़ें"

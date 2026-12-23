@@ -1,0 +1,229 @@
+# VAXP ViewFonts — Thai (Thailand) Translation (th_TH)
+msgid ""
+msgstr ""
+"Project-Id-Version: viewfonts 0.1.0\n"
+"Language: th_TH\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+# Application & Window
+msgid "ViewFonts"
+msgstr "ViewFonts"
+
+# Header & Toolbar
+msgid "Search Fonts (Ctrl+F)"
+msgstr "ค้นหาแบบอักษร (Ctrl+F)"
+
+msgid "Refresh Fonts (Ctrl+R)"
+msgstr "รีเฟรชแบบอักษร (Ctrl+R)"
+
+msgid "Add Font"
+msgstr "เพิ่มแบบอักษร"
+
+msgid "Add Font Files (Ctrl+I)"
+msgstr "เพิ่มไฟล์แบบอักษร (Ctrl+I)"
+
+# Sidebar & Filters
+msgid "FONTS"
+msgstr "แบบอักษร"
+
+msgid "All"
+msgstr "ทั้งหมด"
+
+msgid "User"
+msgstr "ผู้ใช้"
+
+msgid "Mono"
+msgstr "ความกว้างคงที่"
+
+msgid "AR"
+msgstr "AR"
+
+msgid "Filter families..."
+msgstr "กรองตระกูลแบบอักษร..."
+
+msgid "{count} style"
+msgstr "{count} รูปแบบ"
+
+msgid "{count} styles"
+msgstr "{count} รูปแบบ"
+
+msgid "Scanning fonts..."
+msgstr "กำลังสแกนแบบอักษร..."
+
+msgid "No matching fonts"
+msgstr "ไม่พบแบบอักษรที่ตรงกัน"
+
+# Empty State
+msgid "Scanning System Fonts..."
+msgstr "กำลังสแกนแบบอักษรระบบ..."
+
+msgid "Select a Font Family"
+msgstr "เลือกตระกูลแบบอักษร"
+
+msgid "Click Add Font in the top-right to install new .ttf, .otf, or .woff2 fonts."
+msgstr "คลิก \"เพิ่มแบบอักษร\" ที่มุมขวาบนเพื่อติดตั้งแบบอักษร .ttf, .otf หรือ .woff2 ใหม่"
+
+# Hero Card & Badges
+msgid "User Installed"
+msgstr "ติดตั้งโดยผู้ใช้"
+
+msgid "System Font"
+msgstr "แบบอักษรระบบ"
+
+msgid "Monospace"
+msgstr "ความกว้างคงที่"
+
+msgid "Arabic"
+msgstr "อาหรับ"
+
+msgid "Remove this font file permanently?"
+msgstr "ลบไฟล์แบบอักษรนี้อย่างถาวรหรือไม่?"
+
+msgid "Confirm Delete"
+msgstr "ยืนยันการลบ"
+
+msgid "Cancel"
+msgstr "ยกเลิก"
+
+msgid "Delete Font"
+msgstr "ลบแบบอักษร"
+
+msgid "Protected system font (read-only)"
+msgstr "แบบอักษรระบบที่ได้รับการป้องกัน (อ่านอย่างเดียว)"
+
+# Specimen Waterfall
+msgid "LIVE SPECIMEN WATERFALL"
+msgstr "ตัวอย่างแบบอักษรแบบเรียลไทม์"
+
+msgid "Pangram"
+msgstr "ประโยคตัวอย่าง"
+
+msgid "Code"
+msgstr "โค้ด"
+
+msgid "Click here to type custom preview text..."
+msgstr "คลิกที่นี่เพื่อพิมพ์ข้อความตัวอย่างที่กำหนดเอง..."
+
+# Glyph Matrix
+msgid "GLYPH MATRIX"
+msgstr "ตารางอักขระ"
+
+# Font Details
+msgid "FONT DETAILS"
+msgstr "รายละเอียดแบบอักษร"
+
+msgid "Style & Weight"
+msgstr "รูปแบบและน้ำหนัก"
+
+msgid "Format"
+msgstr "รูปแบบไฟล์"
+
+msgid "File Size"
+msgstr "ขนาดไฟล์"
+
+msgid "Location"
+msgstr "ตำแหน่ง"
+
+# Font Weights
+msgid "Thin"
+msgstr "Thin (บางมาก)"
+
+msgid "ExtraLight"
+msgstr "ExtraLight (บางพิเศษ)"
+
+msgid "Light"
+msgstr "Light (บาง)"
+
+msgid "Regular"
+msgstr "Regular (ปกติ)"
+
+msgid "Medium"
+msgstr "Medium (ปานกลาง)"
+
+msgid "SemiBold"
+msgstr "SemiBold (กึ่งหนา)"
+
+msgid "Bold"
+msgstr "Bold (หนา)"
+
+msgid "Black"
+msgstr "Black (หนามาก)"
+
+# Font Engine Operations
+msgid "No font files selected."
+msgstr "ไม่ได้เลือกไฟล์แบบอักษร"
+
+msgid "Failed to create user fonts directory."
+msgstr "ไม่สามารถสร้างไดเรกทอรีแบบอักษรของผู้ใช้ได้"
+
+msgid "No supported font files (.ttf, .otf, .ttc, .woff2) were installed."
+msgstr "ไม่มีไฟล์แบบอักษรที่รองรับ (.ttf, .otf, .ttc, .woff2) ถูกติดตั้ง"
+
+msgid "Installed {count} font file."
+msgstr "ติดตั้งไฟล์แบบอักษรแล้ว {count} ไฟล์"
+
+msgid "Installed {count} font files."
+msgstr "ติดตั้งไฟล์แบบอักษรแล้ว {count} ไฟล์"
+
+msgid "System fonts are read-only and cannot be deleted."
+msgstr "แบบอักษรระบบเป็นแบบอ่านอย่างเดียวและไม่สามารถลบได้"
+
+msgid "Font file no longer exists."
+msgstr "ไม่พบไฟล์แบบอักษรนี้อีกต่อไป"
+
+msgid "Could not remove font file (permission denied)."
+msgstr "ไม่สามารถลบไฟล์แบบอักษรได้ (ไม่มีสิทธิ์เข้าถึง)"
+
+msgid "Font removed and cache updated."
+msgstr "ลบแบบอักษรและอัปเดตแคชแล้ว"
+
+# Global Menu — File
+msgid "File"
+msgstr "ไฟล์"
+
+msgid "Add Font..."
+msgstr "เพิ่มแบบอักษร..."
+
+msgid "Refresh Fonts"
+msgstr "รีเฟรชแบบอักษร"
+
+msgid "Quit"
+msgstr "ออก"
+
+# Global Menu — View
+msgid "View"
+msgstr "มุมมอง"
+
+msgid "Show Sidebar"
+msgstr "แสดงแถบด้านข้าง"
+
+msgid "All Fonts"
+msgstr "แบบอักษรทั้งหมด"
+
+msgid "Arabic Support"
+msgstr "รองรับภาษาอาหรับ"
+
+msgid "Theme: System"
+msgstr "ธีม: ระบบ"
+
+msgid "Theme: Light"
+msgstr "ธีม: สว่าง"
+
+msgid "Theme: Dark"
+msgstr "ธีม: มืด"
+
+msgid "Theme: Live"
+msgstr "ธีม: สด"
+
+# File Dialogs
+msgid "Font Files"
+msgstr "ไฟล์แบบอักษร"
+
+msgid "All Files"
+msgstr "ไฟล์ทั้งหมด"
+
+msgid "Add Font Files"
+msgstr "เพิ่มไฟล์แบบอักษร"

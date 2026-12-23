@@ -1,0 +1,229 @@
+# VAXP ViewFonts — Uzbek (Uzbekistan) Translation (uz_UZ)
+msgid ""
+msgstr ""
+"Project-Id-Version: viewfonts 0.1.0\n"
+"Language: uz_UZ\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+# Application & Window
+msgid "ViewFonts"
+msgstr "ViewFonts"
+
+# Header & Toolbar
+msgid "Search Fonts (Ctrl+F)"
+msgstr "Shriftlarni qidirish (Ctrl+F)"
+
+msgid "Refresh Fonts (Ctrl+R)"
+msgstr "Shriftlarni yangilash (Ctrl+R)"
+
+msgid "Add Font"
+msgstr "Shrift qo'shish"
+
+msgid "Add Font Files (Ctrl+I)"
+msgstr "Shrift fayllarini qo'shish (Ctrl+I)"
+
+# Sidebar & Filters
+msgid "FONTS"
+msgstr "SHRIFTLAR"
+
+msgid "All"
+msgstr "Barchasi"
+
+msgid "User"
+msgstr "Foydalanuvchi"
+
+msgid "Mono"
+msgstr "Mono"
+
+msgid "AR"
+msgstr "AR"
+
+msgid "Filter families..."
+msgstr "Oilalarni filtrlash..."
+
+msgid "{count} style"
+msgstr "{count} uslub"
+
+msgid "{count} styles"
+msgstr "{count} uslub"
+
+msgid "Scanning fonts..."
+msgstr "Shriftlar skanerlanmoqda..."
+
+msgid "No matching fonts"
+msgstr "Mos shriftlar yo'q"
+
+# Empty State
+msgid "Scanning System Fonts..."
+msgstr "Tizim shriftlari skanerlanmoqda..."
+
+msgid "Select a Font Family"
+msgstr "Shrift oilasini tanlang"
+
+msgid "Click Add Font in the top-right to install new .ttf, .otf, or .woff2 fonts."
+msgstr "Yangi .ttf, .otf yoki .woff2 shriftlarini o'rnatish uchun yuqori o'ng burchakdagi \"Shrift qo'shish\" tugmasini bosing."
+
+# Hero Card & Badges
+msgid "User Installed"
+msgstr "Foydalanuvchi o'rnatgan"
+
+msgid "System Font"
+msgstr "Tizim shrifti"
+
+msgid "Monospace"
+msgstr "Teng kenglikli"
+
+msgid "Arabic"
+msgstr "Arabcha"
+
+msgid "Remove this font file permanently?"
+msgstr "Ushbu shrift fayli butunlay o'chirilsinmi?"
+
+msgid "Confirm Delete"
+msgstr "O'chirishni tasdiqlash"
+
+msgid "Cancel"
+msgstr "Bekor qilish"
+
+msgid "Delete Font"
+msgstr "Shriftni o'chirish"
+
+msgid "Protected system font (read-only)"
+msgstr "Himoyalangan tizim shrifti (faqat o'qish uchun)"
+
+# Specimen Waterfall
+msgid "LIVE SPECIMEN WATERFALL"
+msgstr "JONLI NAMUNALAR SHARSHARASI"
+
+msgid "Pangram"
+msgstr "Pangramma"
+
+msgid "Code"
+msgstr "Kod"
+
+msgid "Click here to type custom preview text..."
+msgstr "O'zingizning ko'rib chiqish matningizni yozish uchun shu yerni bosing..."
+
+# Glyph Matrix
+msgid "GLYPH MATRIX"
+msgstr "GLIF MATRITSASI"
+
+# Font Details
+msgid "FONT DETAILS"
+msgstr "SHRIFT TAFSILOTLARI"
+
+msgid "Style & Weight"
+msgstr "Uslub va qalinlik"
+
+msgid "Format"
+msgstr "Format"
+
+msgid "File Size"
+msgstr "Fayl hajmi"
+
+msgid "Location"
+msgstr "Joylashuv"
+
+# Font Weights
+msgid "Thin"
+msgstr "Ingichka"
+
+msgid "ExtraLight"
+msgstr "Juda yengil"
+
+msgid "Light"
+msgstr "Yengil"
+
+msgid "Regular"
+msgstr "Oddiy"
+
+msgid "Medium"
+msgstr "O'rtacha"
+
+msgid "SemiBold"
+msgstr "Yarim qalin"
+
+msgid "Bold"
+msgstr "Qalin"
+
+msgid "Black"
+msgstr "Juda qalin"
+
+# Font Engine Operations
+msgid "No font files selected."
+msgstr "Hech qanday shrift fayli tanlanmagan."
+
+msgid "Failed to create user fonts directory."
+msgstr "Foydalanuvchi shriftlari jildini yaratib bo'lmadi."
+
+msgid "No supported font files (.ttf, .otf, .ttc, .woff2) were installed."
+msgstr "Qo'llab-quvvatlanadigan birorta shrift fayli (.ttf, .otf, .ttc, .woff2) o'rnatilmadi."
+
+msgid "Installed {count} font file."
+msgstr "{count} ta shrift fayli o'rnatildi."
+
+msgid "Installed {count} font files."
+msgstr "{count} ta shrift fayli o'rnatildi."
+
+msgid "System fonts are read-only and cannot be deleted."
+msgstr "Tizim shriftlari faqat o'qish uchun va ularni o'chirib bo'lmaydi."
+
+msgid "Font file no longer exists."
+msgstr "Shrift fayli endi mavjud emas."
+
+msgid "Could not remove font file (permission denied)."
+msgstr "Shrift faylini o'chirib bo'lmadi (ruxsat berilmadi)."
+
+msgid "Font removed and cache updated."
+msgstr "Shrift o'chirildi va kesh yangilandi."
+
+# Global Menu — File
+msgid "File"
+msgstr "Fayl"
+
+msgid "Add Font..."
+msgstr "Shrift qo'shish..."
+
+msgid "Refresh Fonts"
+msgstr "Shriftlarni yangilash"
+
+msgid "Quit"
+msgstr "Chiqish"
+
+# Global Menu — View
+msgid "View"
+msgstr "Ko'rinish"
+
+msgid "Show Sidebar"
+msgstr "Yon panelni ko'rsatish"
+
+msgid "All Fonts"
+msgstr "Barcha shriftlar"
+
+msgid "Arabic Support"
+msgstr "Arab tili qo'llab-quvvatlashi"
+
+msgid "Theme: System"
+msgstr "Mavzu: Tizim"
+
+msgid "Theme: Light"
+msgstr "Mavzu: Yorug'"
+
+msgid "Theme: Dark"
+msgstr "Mavzu: Qorong'i"
+
+msgid "Theme: Live"
+msgstr "Mavzu: Jonli"
+
+# File Dialogs
+msgid "Font Files"
+msgstr "Shrift fayllari"
+
+msgid "All Files"
+msgstr "Barcha fayllar"
+
+msgid "Add Font Files"
+msgstr "Shrift fayllarini qo'shish"

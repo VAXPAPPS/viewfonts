@@ -1,0 +1,229 @@
+# VAXP ViewFonts — Malay (Malaysia) Translation (ms_MY)
+msgid ""
+msgstr ""
+"Project-Id-Version: viewfonts 0.1.0\n"
+"Language: ms_MY\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+# Application & Window
+msgid "ViewFonts"
+msgstr "ViewFonts"
+
+# Header & Toolbar
+msgid "Search Fonts (Ctrl+F)"
+msgstr "Cari Fon (Ctrl+F)"
+
+msgid "Refresh Fonts (Ctrl+R)"
+msgstr "Muat Semula Fon (Ctrl+R)"
+
+msgid "Add Font"
+msgstr "Tambah Fon"
+
+msgid "Add Font Files (Ctrl+I)"
+msgstr "Tambah Fail Fon (Ctrl+I)"
+
+# Sidebar & Filters
+msgid "FONTS"
+msgstr "FON"
+
+msgid "All"
+msgstr "Semua"
+
+msgid "User"
+msgstr "Pengguna"
+
+msgid "Mono"
+msgstr "Mono"
+
+msgid "AR"
+msgstr "AR"
+
+msgid "Filter families..."
+msgstr "Tapis keluarga..."
+
+msgid "{count} style"
+msgstr "{count} gaya"
+
+msgid "{count} styles"
+msgstr "{count} gaya"
+
+msgid "Scanning fonts..."
+msgstr "Mengimbas fon..."
+
+msgid "No matching fonts"
+msgstr "Tiada fon yang sepadan"
+
+# Empty State
+msgid "Scanning System Fonts..."
+msgstr "Mengimbas Fon Sistem..."
+
+msgid "Select a Font Family"
+msgstr "Pilih Keluarga Fon"
+
+msgid "Click Add Font in the top-right to install new .ttf, .otf, or .woff2 fonts."
+msgstr "Klik Tambah Fon di bahagian atas kanan untuk memasang fon .ttf, .otf atau .woff2 baharu."
+
+# Hero Card & Badges
+msgid "User Installed"
+msgstr "Dipasang Pengguna"
+
+msgid "System Font"
+msgstr "Fon Sistem"
+
+msgid "Monospace"
+msgstr "Monospace"
+
+msgid "Arabic"
+msgstr "Arab"
+
+msgid "Remove this font file permanently?"
+msgstr "Alih keluar fail fon ini secara kekal?"
+
+msgid "Confirm Delete"
+msgstr "Sahkan Padam"
+
+msgid "Cancel"
+msgstr "Batal"
+
+msgid "Delete Font"
+msgstr "Padam Fon"
+
+msgid "Protected system font (read-only)"
+msgstr "Fon sistem terlindung (baca sahaja)"
+
+# Specimen Waterfall
+msgid "LIVE SPECIMEN WATERFALL"
+msgstr "PRATONTON SPESIMEN LANGSUNG"
+
+msgid "Pangram"
+msgstr "Pangram"
+
+msgid "Code"
+msgstr "Kod"
+
+msgid "Click here to type custom preview text..."
+msgstr "Klik di sini untuk menaip teks pratonton tersuai..."
+
+# Glyph Matrix
+msgid "GLYPH MATRIX"
+msgstr "MATRIKS GLIF"
+
+# Font Details
+msgid "FONT DETAILS"
+msgstr "BUTIRAN FON"
+
+msgid "Style & Weight"
+msgstr "Gaya & Ketebalan"
+
+msgid "Format"
+msgstr "Format"
+
+msgid "File Size"
+msgstr "Saiz Fail"
+
+msgid "Location"
+msgstr "Lokasi"
+
+# Font Weights
+msgid "Thin"
+msgstr "Thin"
+
+msgid "ExtraLight"
+msgstr "ExtraLight"
+
+msgid "Light"
+msgstr "Light"
+
+msgid "Regular"
+msgstr "Regular"
+
+msgid "Medium"
+msgstr "Medium"
+
+msgid "SemiBold"
+msgstr "SemiBold"
+
+msgid "Bold"
+msgstr "Bold"
+
+msgid "Black"
+msgstr "Black"
+
+# Font Engine Operations
+msgid "No font files selected."
+msgstr "Tiada fail fon dipilih."
+
+msgid "Failed to create user fonts directory."
+msgstr "Gagal mencipta direktori fon pengguna."
+
+msgid "No supported font files (.ttf, .otf, .ttc, .woff2) were installed."
+msgstr "Tiada fail fon yang disokong (.ttf, .otf, .ttc, .woff2) dipasang."
+
+msgid "Installed {count} font file."
+msgstr "Berjaya memasang {count} fail fon."
+
+msgid "Installed {count} font files."
+msgstr "Berjaya memasang {count} fail fon."
+
+msgid "System fonts are read-only and cannot be deleted."
+msgstr "Fon sistem adalah baca sahaja dan tidak boleh dipadam."
+
+msgid "Font file no longer exists."
+msgstr "Fail fon tidak lagi wujud."
+
+msgid "Could not remove font file (permission denied)."
+msgstr "Tidak dapat mengalih keluar fail fon (kebenaran ditolak)."
+
+msgid "Font removed and cache updated."
+msgstr "Fon dialih keluar dan cache dikemas kini."
+
+# Global Menu — File
+msgid "File"
+msgstr "Fail"
+
+msgid "Add Font..."
+msgstr "Tambah Fon..."
+
+msgid "Refresh Fonts"
+msgstr "Muat Semula Fon"
+
+msgid "Quit"
+msgstr "Keluar"
+
+# Global Menu — View
+msgid "View"
+msgstr "Paparan"
+
+msgid "Show Sidebar"
+msgstr "Tunjukkan Bar Sisi"
+
+msgid "All Fonts"
+msgstr "Semua Fon"
+
+msgid "Arabic Support"
+msgstr "Sokongan Arab"
+
+msgid "Theme: System"
+msgstr "Tema: Sistem"
+
+msgid "Theme: Light"
+msgstr "Tema: Cerah"
+
+msgid "Theme: Dark"
+msgstr "Tema: Gelap"
+
+msgid "Theme: Live"
+msgstr "Tema: Langsung"
+
+# File Dialogs
+msgid "Font Files"
+msgstr "Fail Fon"
+
+msgid "All Files"
+msgstr "Semua Fail"
+
+msgid "Add Font Files"
+msgstr "Tambah Fail Fon"

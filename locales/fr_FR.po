@@ -1,0 +1,229 @@
+# VAXP ViewFonts — French (France) Translation (fr_FR)
+msgid ""
+msgstr ""
+"Project-Id-Version: viewfonts 0.1.0\n"
+"Language: fr_FR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+# Application & Window
+msgid "ViewFonts"
+msgstr "ViewFonts"
+
+# Header & Toolbar
+msgid "Search Fonts (Ctrl+F)"
+msgstr "Rechercher des polices (Ctrl+F)"
+
+msgid "Refresh Fonts (Ctrl+R)"
+msgstr "Actualiser les polices (Ctrl+R)"
+
+msgid "Add Font"
+msgstr "Ajouter une police"
+
+msgid "Add Font Files (Ctrl+I)"
+msgstr "Ajouter des fichiers de police (Ctrl+I)"
+
+# Sidebar & Filters
+msgid "FONTS"
+msgstr "POLICES"
+
+msgid "All"
+msgstr "Toutes"
+
+msgid "User"
+msgstr "Utilisateur"
+
+msgid "Mono"
+msgstr "Mono"
+
+msgid "AR"
+msgstr "AR"
+
+msgid "Filter families..."
+msgstr "Filtrer les familles..."
+
+msgid "{count} style"
+msgstr "{count} style"
+
+msgid "{count} styles"
+msgstr "{count} styles"
+
+msgid "Scanning fonts..."
+msgstr "Analyse des polices..."
+
+msgid "No matching fonts"
+msgstr "Aucune police correspondante"
+
+# Empty State
+msgid "Scanning System Fonts..."
+msgstr "Analyse des polices système..."
+
+msgid "Select a Font Family"
+msgstr "Sélectionnez une famille de polices"
+
+msgid "Click Add Font in the top-right to install new .ttf, .otf, or .woff2 fonts."
+msgstr "Cliquez sur Ajouter une police en haut à droite pour installer de nouvelles polices .ttf, .otf ou .woff2."
+
+# Hero Card & Badges
+msgid "User Installed"
+msgstr "Installée par l'utilisateur"
+
+msgid "System Font"
+msgstr "Police système"
+
+msgid "Monospace"
+msgstr "À chasse fixe"
+
+msgid "Arabic"
+msgstr "Arabe"
+
+msgid "Remove this font file permanently?"
+msgstr "Supprimer définitivement ce fichier de police ?"
+
+msgid "Confirm Delete"
+msgstr "Confirmer la suppression"
+
+msgid "Cancel"
+msgstr "Annuler"
+
+msgid "Delete Font"
+msgstr "Supprimer la police"
+
+msgid "Protected system font (read-only)"
+msgstr "Police système protégée (lecture seule)"
+
+# Specimen Waterfall
+msgid "LIVE SPECIMEN WATERFALL"
+msgstr "CASCADE DE SPÉCIMENS EN DIRECT"
+
+msgid "Pangram"
+msgstr "Pangramme"
+
+msgid "Code"
+msgstr "Code"
+
+msgid "Click here to type custom preview text..."
+msgstr "Cliquez ici pour saisir un texte d'aperçu personnalisé..."
+
+# Glyph Matrix
+msgid "GLYPH MATRIX"
+msgstr "MATRICE DE GLYPHES"
+
+# Font Details
+msgid "FONT DETAILS"
+msgstr "DÉTAILS DE LA POLICE"
+
+msgid "Style & Weight"
+msgstr "Style et graisse"
+
+msgid "Format"
+msgstr "Format"
+
+msgid "File Size"
+msgstr "Taille du fichier"
+
+msgid "Location"
+msgstr "Emplacement"
+
+# Font Weights
+msgid "Thin"
+msgstr "Fin"
+
+msgid "ExtraLight"
+msgstr "Extra-léger"
+
+msgid "Light"
+msgstr "Léger"
+
+msgid "Regular"
+msgstr "Normal"
+
+msgid "Medium"
+msgstr "Moyen"
+
+msgid "SemiBold"
+msgstr "Demi-gras"
+
+msgid "Bold"
+msgstr "Gras"
+
+msgid "Black"
+msgstr "Noir"
+
+# Font Engine Operations
+msgid "No font files selected."
+msgstr "Aucun fichier de police sélectionné."
+
+msgid "Failed to create user fonts directory."
+msgstr "Impossible de créer le répertoire de polices utilisateur."
+
+msgid "No supported font files (.ttf, .otf, .ttc, .woff2) were installed."
+msgstr "Aucun fichier de police pris en charge (.ttf, .otf, .ttc, .woff2) n'a été installé."
+
+msgid "Installed {count} font file."
+msgstr "{count} fichier de police installé."
+
+msgid "Installed {count} font files."
+msgstr "{count} fichiers de police installés."
+
+msgid "System fonts are read-only and cannot be deleted."
+msgstr "Les polices système sont en lecture seule et ne peuvent pas être supprimées."
+
+msgid "Font file no longer exists."
+msgstr "Le fichier de police n'existe plus."
+
+msgid "Could not remove font file (permission denied)."
+msgstr "Impossible de supprimer le fichier de police (permission refusée)."
+
+msgid "Font removed and cache updated."
+msgstr "Police supprimée et cache mis à jour."
+
+# Global Menu — File
+msgid "File"
+msgstr "Fichier"
+
+msgid "Add Font..."
+msgstr "Ajouter une police..."
+
+msgid "Refresh Fonts"
+msgstr "Actualiser les polices"
+
+msgid "Quit"
+msgstr "Quitter"
+
+# Global Menu — View
+msgid "View"
+msgstr "Affichage"
+
+msgid "Show Sidebar"
+msgstr "Afficher la barre latérale"
+
+msgid "All Fonts"
+msgstr "Toutes les polices"
+
+msgid "Arabic Support"
+msgstr "Prise en charge de l'arabe"
+
+msgid "Theme: System"
+msgstr "Thème : Système"
+
+msgid "Theme: Light"
+msgstr "Thème : Clair"
+
+msgid "Theme: Dark"
+msgstr "Thème : Sombre"
+
+msgid "Theme: Live"
+msgstr "Thème : Dynamique"
+
+# File Dialogs
+msgid "Font Files"
+msgstr "Fichiers de police"
+
+msgid "All Files"
+msgstr "Tous les fichiers"
+
+msgid "Add Font Files"
+msgstr "Ajouter des fichiers de police"

@@ -1,0 +1,229 @@
+# VAXP ViewFonts — Indonesian (Indonesia) Translation (id_ID)
+msgid ""
+msgstr ""
+"Project-Id-Version: viewfonts 0.1.0\n"
+"Language: id_ID\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+# Application & Window
+msgid "ViewFonts"
+msgstr "ViewFonts"
+
+# Header & Toolbar
+msgid "Search Fonts (Ctrl+F)"
+msgstr "Cari Font (Ctrl+F)"
+
+msgid "Refresh Fonts (Ctrl+R)"
+msgstr "Segarkan Font (Ctrl+R)"
+
+msgid "Add Font"
+msgstr "Tambah Font"
+
+msgid "Add Font Files (Ctrl+I)"
+msgstr "Tambah Berkas Font (Ctrl+I)"
+
+# Sidebar & Filters
+msgid "FONTS"
+msgstr "FONT"
+
+msgid "All"
+msgstr "Semua"
+
+msgid "User"
+msgstr "Pengguna"
+
+msgid "Mono"
+msgstr "Mono"
+
+msgid "AR"
+msgstr "AR"
+
+msgid "Filter families..."
+msgstr "Saring keluarga..."
+
+msgid "{count} style"
+msgstr "{count} gaya"
+
+msgid "{count} styles"
+msgstr "{count} gaya"
+
+msgid "Scanning fonts..."
+msgstr "Memindai font..."
+
+msgid "No matching fonts"
+msgstr "Tidak ada font yang cocok"
+
+# Empty State
+msgid "Scanning System Fonts..."
+msgstr "Memindai Font Sistem..."
+
+msgid "Select a Font Family"
+msgstr "Pilih Keluarga Font"
+
+msgid "Click Add Font in the top-right to install new .ttf, .otf, or .woff2 fonts."
+msgstr "Klik Tambah Font di kanan atas untuk memasang font .ttf, .otf, atau .woff2 baru."
+
+# Hero Card & Badges
+msgid "User Installed"
+msgstr "Dipasang Pengguna"
+
+msgid "System Font"
+msgstr "Font Sistem"
+
+msgid "Monospace"
+msgstr "Monospace"
+
+msgid "Arabic"
+msgstr "Arab"
+
+msgid "Remove this font file permanently?"
+msgstr "Hapus berkas font ini secara permanen?"
+
+msgid "Confirm Delete"
+msgstr "Konfirmasi Hapus"
+
+msgid "Cancel"
+msgstr "Batal"
+
+msgid "Delete Font"
+msgstr "Hapus Font"
+
+msgid "Protected system font (read-only)"
+msgstr "Font sistem terproteksi (hanya baca)"
+
+# Specimen Waterfall
+msgid "LIVE SPECIMEN WATERFALL"
+msgstr "PRATINJAU SPESIMEN LANGSUNG"
+
+msgid "Pangram"
+msgstr "Pangram"
+
+msgid "Code"
+msgstr "Kode"
+
+msgid "Click here to type custom preview text..."
+msgstr "Klik di sini untuk mengetik teks pratinjau kustom..."
+
+# Glyph Matrix
+msgid "GLYPH MATRIX"
+msgstr "MATRIKS GLIF"
+
+# Font Details
+msgid "FONT DETAILS"
+msgstr "DETAIL FONT"
+
+msgid "Style & Weight"
+msgstr "Gaya & Ketebalan"
+
+msgid "Format"
+msgstr "Format"
+
+msgid "File Size"
+msgstr "Ukuran Berkas"
+
+msgid "Location"
+msgstr "Lokasi"
+
+# Font Weights
+msgid "Thin"
+msgstr "Thin"
+
+msgid "ExtraLight"
+msgstr "ExtraLight"
+
+msgid "Light"
+msgstr "Light"
+
+msgid "Regular"
+msgstr "Regular"
+
+msgid "Medium"
+msgstr "Medium"
+
+msgid "SemiBold"
+msgstr "SemiBold"
+
+msgid "Bold"
+msgstr "Bold"
+
+msgid "Black"
+msgstr "Black"
+
+# Font Engine Operations
+msgid "No font files selected."
+msgstr "Tidak ada berkas font yang dipilih."
+
+msgid "Failed to create user fonts directory."
+msgstr "Gagal membuat direktori font pengguna."
+
+msgid "No supported font files (.ttf, .otf, .ttc, .woff2) were installed."
+msgstr "Tidak ada berkas font yang didukung (.ttf, .otf, .ttc, .woff2) yang dipasang."
+
+msgid "Installed {count} font file."
+msgstr "Berhasil memasang {count} berkas font."
+
+msgid "Installed {count} font files."
+msgstr "Berhasil memasang {count} berkas font."
+
+msgid "System fonts are read-only and cannot be deleted."
+msgstr "Font sistem bersifat hanya baca dan tidak dapat dihapus."
+
+msgid "Font file no longer exists."
+msgstr "Berkas font sudah tidak ada."
+
+msgid "Could not remove font file (permission denied)."
+msgstr "Tidak dapat menghapus berkas font (izin ditolak)."
+
+msgid "Font removed and cache updated."
+msgstr "Font dihapus dan tembolok diperbarui."
+
+# Global Menu — File
+msgid "File"
+msgstr "Berkas"
+
+msgid "Add Font..."
+msgstr "Tambah Font..."
+
+msgid "Refresh Fonts"
+msgstr "Segarkan Font"
+
+msgid "Quit"
+msgstr "Keluar"
+
+# Global Menu — View
+msgid "View"
+msgstr "Tampilan"
+
+msgid "Show Sidebar"
+msgstr "Tampilkan Bilah Sisi"
+
+msgid "All Fonts"
+msgstr "Semua Font"
+
+msgid "Arabic Support"
+msgstr "Dukungan Arab"
+
+msgid "Theme: System"
+msgstr "Tema: Sistem"
+
+msgid "Theme: Light"
+msgstr "Tema: Terang"
+
+msgid "Theme: Dark"
+msgstr "Tema: Gelap"
+
+msgid "Theme: Live"
+msgstr "Tema: Langsung"
+
+# File Dialogs
+msgid "Font Files"
+msgstr "Berkas Font"
+
+msgid "All Files"
+msgstr "Semua Berkas"
+
+msgid "Add Font Files"
+msgstr "Tambah Berkas Font"

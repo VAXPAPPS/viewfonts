@@ -2,6 +2,7 @@
 /// @brief Fontconfig-backed font scanner, installer (~/.local/share/fonts), and safe uninstaller.
 
 #include "core/font_engine.hpp"
+#include "core/i18n.hpp"
 
 #include <fontconfig/fontconfig.h>
 
@@ -67,14 +68,14 @@ std::string FontEngine::formatFileSize(uint64_t bytes) {
 }
 
 std::string FontEngine::weightLabel(int w) {
-    if (w <= 20)  return "Thin";
-    if (w <= 45)  return "ExtraLight";
-    if (w <= 60)  return "Light";
-    if (w <= 90)  return "Regular";
-    if (w <= 120) return "Medium";
-    if (w <= 190) return "SemiBold";
-    if (w <= 205) return "Bold";
-    return "Black";
+    if (w <= 20)  return i18n::tr("Thin");
+    if (w <= 45)  return i18n::tr("ExtraLight");
+    if (w <= 60)  return i18n::tr("Light");
+    if (w <= 90)  return i18n::tr("Regular");
+    if (w <= 120) return i18n::tr("Medium");
+    if (w <= 190) return i18n::tr("SemiBold");
+    if (w <= 205) return i18n::tr("Bold");
+    return i18n::tr("Black");
 }
 
 std::vector<FontFamilyGroup> FontEngine::listInstalledFonts() {
@@ -191,7 +192,7 @@ std::vector<FontFamilyGroup> FontEngine::listInstalledFonts() {
 FontOpResult FontEngine::installFontFiles(const std::vector<std::string>& paths) {
     FontOpResult res;
     if (paths.empty()) {
-        res.message = "No font files selected.";
+        res.message = i18n::tr("No font files selected.");
         return res;
     }
 
@@ -199,7 +200,7 @@ FontOpResult FontEngine::installFontFiles(const std::vector<std::string>& paths)
     fs::path dest_dir(userFontsDir());
     fs::create_directories(dest_dir, ec);
     if (ec) {
-        res.message = "Failed to create user fonts directory.";
+        res.message = i18n::tr("Failed to create user fonts directory.");
         return res;
     }
 
@@ -217,7 +218,7 @@ FontOpResult FontEngine::installFontFiles(const std::vector<std::string>& paths)
     }
 
     if (res.affected_count == 0) {
-        res.message = "No supported font files (.ttf, .otf, .ttc, .woff2) were installed.";
+        res.message = i18n::tr("No supported font files (.ttf, .otf, .ttc, .woff2) were installed.");
         return res;
     }
 
@@ -251,8 +252,9 @@ FontOpResult FontEngine::installFontFiles(const std::vector<std::string>& paths)
     }
 
     res.ok = true;
-    res.message = "Installed " + std::to_string(res.affected_count) +
-                  (res.affected_count == 1 ? " font file." : " font files.");
+    res.message = res.affected_count == 1
+        ? i18n::tr("Installed {count} font file.", {{"count", std::to_string(res.affected_count)}})
+        : i18n::tr("Installed {count} font files.", {{"count", std::to_string(res.affected_count)}});
     return res;
 }
 
@@ -260,25 +262,25 @@ FontOpResult FontEngine::deleteFontFile(const std::string& file_path) {
     FontOpResult res;
     const std::string home = getHomePrefix();
     if (home.empty() || file_path.rfind(home, 0) != 0) {
-        res.message = "System fonts are read-only and cannot be deleted.";
+        res.message = i18n::tr("System fonts are read-only and cannot be deleted.");
         return res;
     }
 
     std::error_code ec;
     if (!fs::exists(file_path, ec)) {
-        res.message = "Font file no longer exists.";
+        res.message = i18n::tr("Font file no longer exists.");
         return res;
     }
 
     if (!fs::remove(file_path, ec) || ec) {
-        res.message = "Could not remove font file (permission denied).";
+        res.message = i18n::tr("Could not remove font file (permission denied).");
         return res;
     }
 
     refreshFontCache();
     res.ok = true;
     res.affected_count = 1;
-    res.message = "Font removed and cache updated.";
+    res.message = i18n::tr("Font removed and cache updated.");
     return res;
 }
 

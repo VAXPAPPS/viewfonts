@@ -71,3 +71,7 @@ install_data('logo/vviewfonts.svg',
   rename: 'viewfonts.svg',
 )
 
+install_subdir('locales',
+  install_dir: get_option('datadir') / 'viewfonts',
+)
+

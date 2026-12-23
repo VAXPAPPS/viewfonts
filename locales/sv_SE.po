@@ -1,0 +1,229 @@
+# VAXP ViewFonts — Swedish Translation (sv_SE)
+msgid ""
+msgstr ""
+"Project-Id-Version: viewfonts 0.1.0\n"
+"Language: sv_SE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "ViewFonts"
+msgstr "ViewFonts"
+
+# Header & Toolbar
+msgid "Search Fonts (Ctrl+F)"
+msgstr "Sök teckensnitt (Ctrl+F)"
+
+msgid "Refresh Fonts (Ctrl+R)"
+msgstr "Uppdatera teckensnitt (Ctrl+R)"
+
+msgid "Add Font"
+msgstr "Lägg till teckensnitt"
+
+msgid "Add Font Files (Ctrl+I)"
+msgstr "Lägg till teckensnittsfiler (Ctrl+I)"
+
+# Sidebar & Filters
+msgid "FONTS"
+msgstr "TECKENSNITT"
+
+msgid "All"
+msgstr "Alla"
+
+msgid "User"
+msgstr "Användare"
+
+msgid "Mono"
+msgstr "Mono"
+
+msgid "AR"
+msgstr "AR"
+
+msgid "Filter families..."
+msgstr "Filtrera familjer..."
+
+msgid "{count} style"
+msgstr "{count} stil"
+
+msgid "{count} styles"
+msgstr "{count} stilar"
+
+msgid "Scanning fonts..."
+msgstr "Skannar teckensnitt..."
+
+msgid "No matching fonts"
+msgstr "Inga matchande teckensnitt"
+
+# Empty State
+msgid "Scanning System Fonts..."
+msgstr "Skannar systemteckensnitt..."
+
+msgid "Select a Font Family"
+msgstr "Välj en teckensnittsfamilj"
+
+msgid "Click Add Font in the top-right to install new .ttf, .otf, or .woff2 fonts."
+msgstr "Klicka på Lägg till teckensnitt uppe till höger för att installera nya .ttf-, .otf- eller .woff2-teckensnitt."
+
+# Hero Card & Badges
+msgid "User Installed"
+msgstr "Användarinstallerat"
+
+msgid "System Font"
+msgstr "Systemteckensnitt"
+
+msgid "Monospace"
+msgstr "Fast bredd"
+
+msgid "Arabic"
+msgstr "Arabiska"
+
+msgid "Remove this font file permanently?"
+msgstr "Ta bort denna teckensnittsfil permanent?"
+
+msgid "Confirm Delete"
+msgstr "Bekräfta borttagning"
+
+msgid "Cancel"
+msgstr "Avbryt"
+
+msgid "Delete Font"
+msgstr "Ta bort teckensnitt"
+
+msgid "Protected system font (read-only)"
+msgstr "Skyddat systemteckensnitt (skrivskyddat)"
+
+# Specimen Waterfall
+msgid "LIVE SPECIMEN WATERFALL"
+msgstr "DIREKT TEXTPROV"
+
+msgid "Pangram"
+msgstr "Pangram"
+
+msgid "Code"
+msgstr "Kod"
+
+msgid "Click here to type custom preview text..."
+msgstr "Klicka här för att skriva egen förhandsgranskningstext..."
+
+# Glyph Matrix
+msgid "GLYPH MATRIX"
+msgstr "GLYFTABELL"
+
+# Font Details
+msgid "FONT DETAILS"
+msgstr "TECKENSNITTSDETALJER"
+
+msgid "Style & Weight"
+msgstr "Stil och vikt"
+
+msgid "Format"
+msgstr "Format"
+
+msgid "File Size"
+msgstr "Filstorlek"
+
+msgid "Location"
+msgstr "Plats"
+
+# Font Weights
+msgid "Thin"
+msgstr "Tunn"
+
+msgid "ExtraLight"
+msgstr "Extra tunn"
+
+msgid "Light"
+msgstr "Lätt"
+
+msgid "Regular"
+msgstr "Normal"
+
+msgid "Medium"
+msgstr "Medel"
+
+msgid "SemiBold"
+msgstr "Halvfet"
+
+msgid "Bold"
+msgstr "Fet"
+
+msgid "Black"
+msgstr "Svart"
+
+# Font Engine Operations
+msgid "No font files selected."
+msgstr "Inga teckensnittsfiler valda."
+
+msgid "Failed to create user fonts directory."
+msgstr "Det gick inte att skapa mappen för användarteckensnitt."
+
+msgid "No supported font files (.ttf, .otf, .ttc, .woff2) were installed."
+msgstr "Inga teckensnittsfiler som stöds (.ttf, .otf, .ttc, .woff2) installerades."
+
+msgid "Installed {count} font file."
+msgstr "Installerade {count} teckensnittsfil."
+
+msgid "Installed {count} font files."
+msgstr "Installerade {count} teckensnittsfiler."
+
+msgid "System fonts are read-only and cannot be deleted."
+msgstr "Systemteckensnitt är skrivskyddade och kan inte tas bort."
+
+msgid "Font file no longer exists."
+msgstr "Teckensnittsfilen finns inte längre."
+
+msgid "Could not remove font file (permission denied)."
+msgstr "Det gick inte att ta bort teckensnittsfilen (åtkomst nekad)."
+
+msgid "Font removed and cache updated."
+msgstr "Teckensnitt borttaget och cache uppdaterad."
+
+# Global Menu — File
+msgid "File"
+msgstr "Arkiv"
+
+msgid "Add Font..."
+msgstr "Lägg till teckensnitt..."
+
+msgid "Refresh Fonts"
+msgstr "Uppdatera teckensnitt"
+
+msgid "Quit"
+msgstr "Avsluta"
+
+# Global Menu — View
+msgid "View"
+msgstr "Visa"
+
+msgid "Show Sidebar"
+msgstr "Visa sidofält"
+
+msgid "All Fonts"
+msgstr "Alla teckensnitt"
+
+msgid "Arabic Support"
+msgstr "Arabiskt stöd"
+
+msgid "Theme: System"
+msgstr "Tema: System"
+
+msgid "Theme: Light"
+msgstr "Tema: Ljust"
+
+msgid "Theme: Dark"
+msgstr "Tema: Mörkt"
+
+msgid "Theme: Live"
+msgstr "Tema: Live"
+
+# File Dialogs
+msgid "Font Files"
+msgstr "Teckensnittsfiler"
+
+msgid "All Files"
+msgstr "Alla filer"
+
+msgid "Add Font Files"
+msgstr "Lägg till teckensnittsfiler"

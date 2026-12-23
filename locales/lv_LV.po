@@ -1,0 +1,229 @@
+# VAXP ViewFonts — Latvian Translation (lv_LV)
+msgid ""
+msgstr ""
+"Project-Id-Version: viewfonts 0.1.0\n"
+"Language: lv_LV\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : 2);\n"
+
+# Application & Window
+msgid "ViewFonts"
+msgstr "ViewFonts"
+
+# Header & Toolbar
+msgid "Search Fonts (Ctrl+F)"
+msgstr "Meklēt fontus (Ctrl+F)"
+
+msgid "Refresh Fonts (Ctrl+R)"
+msgstr "Atsvaidzināt fontus (Ctrl+R)"
+
+msgid "Add Font"
+msgstr "Pievienot fontu"
+
+msgid "Add Font Files (Ctrl+I)"
+msgstr "Pievienot fontu failus (Ctrl+I)"
+
+# Sidebar & Filters
+msgid "FONTS"
+msgstr "FONTI"
+
+msgid "All"
+msgstr "Visi"
+
+msgid "User"
+msgstr "Lietotāja"
+
+msgid "Mono"
+msgstr "Mono"
+
+msgid "AR"
+msgstr "AR"
+
+msgid "Filter families..."
+msgstr "Filtrēt saimes..."
+
+msgid "{count} style"
+msgstr "{count} stils"
+
+msgid "{count} styles"
+msgstr "{count} stili"
+
+msgid "Scanning fonts..."
+msgstr "Skenē fontus..."
+
+msgid "No matching fonts"
+msgstr "Nav atbilstošu fontu"
+
+# Empty State
+msgid "Scanning System Fonts..."
+msgstr "Skenē sistēmas fontus..."
+
+msgid "Select a Font Family"
+msgstr "Izvēlieties fontu saimi"
+
+msgid "Click Add Font in the top-right to install new .ttf, .otf, or .woff2 fonts."
+msgstr "Noklikšķiniet uz Pievienot fontu augšējā labajā stūrī, lai instalētu jaunus .ttf, .otf vai .woff2 fontus."
+
+# Hero Card & Badges
+msgid "User Installed"
+msgstr "Lietotāja instalēts"
+
+msgid "System Font"
+msgstr "Sistēmas fonts"
+
+msgid "Monospace"
+msgstr "Fiksēta platuma"
+
+msgid "Arabic"
+msgstr "Arābu"
+
+msgid "Remove this font file permanently?"
+msgstr "Neatgriezeniski noņemt šo fonta failu?"
+
+msgid "Confirm Delete"
+msgstr "Apstiprināt dzēšanu"
+
+msgid "Cancel"
+msgstr "Atcelt"
+
+msgid "Delete Font"
+msgstr "Dzēst fontu"
+
+msgid "Protected system font (read-only)"
+msgstr "Aizsargāts sistēmas fonts (tikai lasāms)"
+
+# Specimen Waterfall
+msgid "LIVE SPECIMEN WATERFALL"
+msgstr "TIEŠSAISTES PARAUGU KASKĀDE"
+
+msgid "Pangram"
+msgstr "Pangramma"
+
+msgid "Code"
+msgstr "Kods"
+
+msgid "Click here to type custom preview text..."
+msgstr "Noklikšķiniet šeit, lai ievadītu savu priekšskatījuma tekstu..."
+
+# Glyph Matrix
+msgid "GLYPH MATRIX"
+msgstr "GLIFU MATRICA"
+
+# Font Details
+msgid "FONT DETAILS"
+msgstr "FONTA INFORMĀCIJA"
+
+msgid "Style & Weight"
+msgstr "Stils un biezums"
+
+msgid "Format"
+msgstr "Formāts"
+
+msgid "File Size"
+msgstr "Faila izmērs"
+
+msgid "Location"
+msgstr "Atrašanās vieta"
+
+# Font Weights
+msgid "Thin"
+msgstr "Smalks"
+
+msgid "ExtraLight"
+msgstr "Īpaši viegls"
+
+msgid "Light"
+msgstr "Viegls"
+
+msgid "Regular"
+msgstr "Parasts"
+
+msgid "Medium"
+msgstr "Vidējs"
+
+msgid "SemiBold"
+msgstr "Pustrekns"
+
+msgid "Bold"
+msgstr "Trekns"
+
+msgid "Black"
+msgstr "Ļoti trekns"
+
+# Font Engine Operations
+msgid "No font files selected."
+msgstr "Nav izvēlēts neviens fonta fails."
+
+msgid "Failed to create user fonts directory."
+msgstr "Neizdevās izveidot lietotāja fontu mapi."
+
+msgid "No supported font files (.ttf, .otf, .ttc, .woff2) were installed."
+msgstr "Netika instalēts neviens atbalstīts fonta fails (.ttf, .otf, .ttc, .woff2)."
+
+msgid "Installed {count} font file."
+msgstr "Instalēts {count} fonta fails."
+
+msgid "Installed {count} font files."
+msgstr "Instalēti {count} fontu faili."
+
+msgid "System fonts are read-only and cannot be deleted."
+msgstr "Sistēmas fonti ir tikai lasāmi, un tos nevar dzēst."
+
+msgid "Font file no longer exists."
+msgstr "Fonta fails vairs nepastāv."
+
+msgid "Could not remove font file (permission denied)."
+msgstr "Nevarēja noņemt fonta failu (atļauja liegta)."
+
+msgid "Font removed and cache updated."
+msgstr "Fonts noņemts un kešatmiņa atjaunināta."
+
+# Global Menu — File
+msgid "File"
+msgstr "Fails"
+
+msgid "Add Font..."
+msgstr "Pievienot fontu..."
+
+msgid "Refresh Fonts"
+msgstr "Atsvaidzināt fontus"
+
+msgid "Quit"
+msgstr "Iziet"
+
+# Global Menu — View
+msgid "View"
+msgstr "Skats"
+
+msgid "Show Sidebar"
+msgstr "Rādīt sānjoslu"
+
+msgid "All Fonts"
+msgstr "Visi fonti"
+
+msgid "Arabic Support"
+msgstr "Arābu valodas atbalsts"
+
+msgid "Theme: System"
+msgstr "Motīvs: Sistēma"
+
+msgid "Theme: Light"
+msgstr "Motīvs: Gaišs"
+
+msgid "Theme: Dark"
+msgstr "Motīvs: Tumšs"
+
+msgid "Theme: Live"
+msgstr "Motīvs: Dzīvais"
+
+# File Dialogs
+msgid "Font Files"
+msgstr "Fontu faili"
+
+msgid "All Files"
+msgstr "Visi faili"
+
+msgid "Add Font Files"
+msgstr "Pievienot fontu failus"

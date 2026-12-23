@@ -1,0 +1,229 @@
+# VAXP ViewFonts — Finnish Translation (fi_FI)
+msgid ""
+msgstr ""
+"Project-Id-Version: viewfonts 0.1.0\n"
+"Language: fi_FI\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "ViewFonts"
+msgstr "ViewFonts"
+
+# Header & Toolbar
+msgid "Search Fonts (Ctrl+F)"
+msgstr "Etsi fontteja (Ctrl+F)"
+
+msgid "Refresh Fonts (Ctrl+R)"
+msgstr "Päivitä fontit (Ctrl+R)"
+
+msgid "Add Font"
+msgstr "Lisää fontti"
+
+msgid "Add Font Files (Ctrl+I)"
+msgstr "Lisää fonttitiedostoja (Ctrl+I)"
+
+# Sidebar & Filters
+msgid "FONTS"
+msgstr "FONTIT"
+
+msgid "All"
+msgstr "Kaikki"
+
+msgid "User"
+msgstr "Käyttäjä"
+
+msgid "Mono"
+msgstr "Mono"
+
+msgid "AR"
+msgstr "AR"
+
+msgid "Filter families..."
+msgstr "Suodata fonttiperheitä..."
+
+msgid "{count} style"
+msgstr "{count} tyyli"
+
+msgid "{count} styles"
+msgstr "{count} tyyliä"
+
+msgid "Scanning fonts..."
+msgstr "Skannataan fontteja..."
+
+msgid "No matching fonts"
+msgstr "Vastaavia fontteja ei löytynyt"
+
+# Empty State
+msgid "Scanning System Fonts..."
+msgstr "Skannataan järjestelmäfontteja..."
+
+msgid "Select a Font Family"
+msgstr "Valitse fonttiperhe"
+
+msgid "Click Add Font in the top-right to install new .ttf, .otf, or .woff2 fonts."
+msgstr "Asenna uusia .ttf-, .otf- tai .woff2-fontteja napsauttamalla Lisää fontti oikeassa yläkulmassa."
+
+# Hero Card & Badges
+msgid "User Installed"
+msgstr "Käyttäjän asentama"
+
+msgid "System Font"
+msgstr "Järjestelmäfontti"
+
+msgid "Monospace"
+msgstr "Tasalevyinen"
+
+msgid "Arabic"
+msgstr "Arabia"
+
+msgid "Remove this font file permanently?"
+msgstr "Poistetaanko tämä fonttitiedosto pysyvästi?"
+
+msgid "Confirm Delete"
+msgstr "Vahvista poisto"
+
+msgid "Cancel"
+msgstr "Peruuta"
+
+msgid "Delete Font"
+msgstr "Poista fontti"
+
+msgid "Protected system font (read-only)"
+msgstr "Suojattu järjestelmäfontti (vain luku)"
+
+# Specimen Waterfall
+msgid "LIVE SPECIMEN WATERFALL"
+msgstr "REAALIAIKAINEN NÄYTEKASKADI"
+
+msgid "Pangram"
+msgstr "Pangrammi"
+
+msgid "Code"
+msgstr "Koodi"
+
+msgid "Click here to type custom preview text..."
+msgstr "Kirjoita oma esikatseluteksti napsauttamalla tästä..."
+
+# Glyph Matrix
+msgid "GLYPH MATRIX"
+msgstr "MERKKIMATRIISI"
+
+# Font Details
+msgid "FONT DETAILS"
+msgstr "FONTIN TIEDOT"
+
+msgid "Style & Weight"
+msgstr "Tyyli ja paksuus"
+
+msgid "Format"
+msgstr "Muoto"
+
+msgid "File Size"
+msgstr "Tiedostokoko"
+
+msgid "Location"
+msgstr "Sijainti"
+
+# Font Weights
+msgid "Thin"
+msgstr "Ohut"
+
+msgid "ExtraLight"
+msgstr "Erittäin kevyt"
+
+msgid "Light"
+msgstr "Kevyt"
+
+msgid "Regular"
+msgstr "Normaali"
+
+msgid "Medium"
+msgstr "Keskitaso"
+
+msgid "SemiBold"
+msgstr "Puolilihava"
+
+msgid "Bold"
+msgstr "Lihava"
+
+msgid "Black"
+msgstr "Erittäin lihava"
+
+# Font Engine Operations
+msgid "No font files selected."
+msgstr "Fonttitiedostoja ei ole valittu."
+
+msgid "Failed to create user fonts directory."
+msgstr "Käyttäjän fonttikansion luominen epäonnistui."
+
+msgid "No supported font files (.ttf, .otf, .ttc, .woff2) were installed."
+msgstr "Tuettuja fonttitiedostoja (.ttf, .otf, .ttc, .woff2) ei asennettu."
+
+msgid "Installed {count} font file."
+msgstr "Asennettiin {count} fonttitiedosto."
+
+msgid "Installed {count} font files."
+msgstr "Asennettiin {count} fonttitiedostoa."
+
+msgid "System fonts are read-only and cannot be deleted."
+msgstr "Järjestelmäfontit ovat vain luku -muodossa, eikä niitä voi poistaa."
+
+msgid "Font file no longer exists."
+msgstr "Fonttitiedostoa ei enää ole."
+
+msgid "Could not remove font file (permission denied)."
+msgstr "Fonttitiedostoa ei voitu poistaa (lupa evätty)."
+
+msgid "Font removed and cache updated."
+msgstr "Fontti poistettu ja välimuisti päivitetty."
+
+# Global Menu — File
+msgid "File"
+msgstr "Tiedosto"
+
+msgid "Add Font..."
+msgstr "Lisää fontti..."
+
+msgid "Refresh Fonts"
+msgstr "Päivitä fontit"
+
+msgid "Quit"
+msgstr "Lopeta"
+
+# Global Menu — View
+msgid "View"
+msgstr "Näytä"
+
+msgid "Show Sidebar"
+msgstr "Näytä sivupalkki"
+
+msgid "All Fonts"
+msgstr "Kaikki fontit"
+
+msgid "Arabic Support"
+msgstr "Arabian tuki"
+
+msgid "Theme: System"
+msgstr "Teema: Järjestelmä"
+
+msgid "Theme: Light"
+msgstr "Teema: Vaalea"
+
+msgid "Theme: Dark"
+msgstr "Teema: Tumma"
+
+msgid "Theme: Live"
+msgstr "Teema: Live"
+
+# File Dialogs
+msgid "Font Files"
+msgstr "Fonttitiedostot"
+
+msgid "All Files"
+msgstr "Kaikki tiedostot"
+
+msgid "Add Font Files"
+msgstr "Lisää fonttitiedostoja"

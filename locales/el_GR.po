@@ -1,0 +1,229 @@
+# VAXP ViewFonts — Greek (Greece) Translation (el_GR)
+msgid ""
+msgstr ""
+"Project-Id-Version: viewfonts 0.1.0\n"
+"Language: el_GR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "ViewFonts"
+msgstr "ViewFonts"
+
+# Header & Toolbar
+msgid "Search Fonts (Ctrl+F)"
+msgstr "Αναζήτηση γραμματοσειρών (Ctrl+F)"
+
+msgid "Refresh Fonts (Ctrl+R)"
+msgstr "Ανανέωση γραμματοσειρών (Ctrl+R)"
+
+msgid "Add Font"
+msgstr "Προσθήκη γραμματοσειράς"
+
+msgid "Add Font Files (Ctrl+I)"
+msgstr "Προσθήκη αρχείων γραμματοσειράς (Ctrl+I)"
+
+# Sidebar & Filters
+msgid "FONTS"
+msgstr "ΓΡΑΜΜΑΤΟΣΕΙΡΕΣ"
+
+msgid "All"
+msgstr "Όλες"
+
+msgid "User"
+msgstr "Χρήστη"
+
+msgid "Mono"
+msgstr "Mono"
+
+msgid "AR"
+msgstr "AR"
+
+msgid "Filter families..."
+msgstr "Φιλτράρισμα οικογενειών..."
+
+msgid "{count} style"
+msgstr "{count} στυλ"
+
+msgid "{count} styles"
+msgstr "{count} στυλ"
+
+msgid "Scanning fonts..."
+msgstr "Σάρωση γραμματοσειρών..."
+
+msgid "No matching fonts"
+msgstr "Δεν βρέθηκαν γραμματοσειρές"
+
+# Empty State
+msgid "Scanning System Fonts..."
+msgstr "Σάρωση γραμματοσειρών συστήματος..."
+
+msgid "Select a Font Family"
+msgstr "Επιλέξτε οικογένεια γραμματοσειρών"
+
+msgid "Click Add Font in the top-right to install new .ttf, .otf, or .woff2 fonts."
+msgstr "Κάντε κλικ στο Προσθήκη γραμματοσειράς επάνω δεξιά για να εγκαταστήσετε νέες γραμματοσειρές .ttf, .otf ή .woff2."
+
+# Hero Card & Badges
+msgid "User Installed"
+msgstr "Εγκατεστημένη από χρήστη"
+
+msgid "System Font"
+msgstr "Γραμματοσειρά συστήματος"
+
+msgid "Monospace"
+msgstr "Σταθερού πλάτους"
+
+msgid "Arabic"
+msgstr "Αραβικά"
+
+msgid "Remove this font file permanently?"
+msgstr "Μόνιμη διαγραφή αυτού του αρχείου γραμματοσειράς;"
+
+msgid "Confirm Delete"
+msgstr "Επιβεβαίωση διαγραφής"
+
+msgid "Cancel"
+msgstr "Ακύρωση"
+
+msgid "Delete Font"
+msgstr "Διαγραφή γραμματοσειράς"
+
+msgid "Protected system font (read-only)"
+msgstr "Προστατευμένη γραμματοσειρά συστήματος (μόνο ανάγνωση)"
+
+# Specimen Waterfall
+msgid "LIVE SPECIMEN WATERFALL"
+msgstr "ΖΩΝΤΑΝΟΣ ΚΑΤΑΡΡΑΚΤΗΣ ΔΕΙΓΜΑΤΩΝ"
+
+msgid "Pangram"
+msgstr "Παντόγραμμα"
+
+msgid "Code"
+msgstr "Κώδικας"
+
+msgid "Click here to type custom preview text..."
+msgstr "Κάντε κλικ εδώ για να πληκτρολογήσετε προσαρμοσμένο κείμενο προεπισκόπησης..."
+
+# Glyph Matrix
+msgid "GLYPH MATRIX"
+msgstr "ΠΙΝΑΚΑΣ ΓΛΥΦΩΝ"
+
+# Font Details
+msgid "FONT DETAILS"
+msgstr "ΛΕΠΤΟΜΕΡΕΙΕΣ ΓΡΑΜΜΑΤΟΣΕΙΡΑΣ"
+
+msgid "Style & Weight"
+msgstr "Στυλ & βάρος"
+
+msgid "Format"
+msgstr "Μορφή"
+
+msgid "File Size"
+msgstr "Μέγεθος αρχείου"
+
+msgid "Location"
+msgstr "Τοποθεσία"
+
+# Font Weights
+msgid "Thin"
+msgstr "Λεπτή"
+
+msgid "ExtraLight"
+msgstr "Εξαιρετικά ελαφριά"
+
+msgid "Light"
+msgstr "Ελαφριά"
+
+msgid "Regular"
+msgstr "Κανονική"
+
+msgid "Medium"
+msgstr "Μεσαία"
+
+msgid "SemiBold"
+msgstr "Ημιέντονη"
+
+msgid "Bold"
+msgstr "Έντονη"
+
+msgid "Black"
+msgstr "Μαύρη"
+
+# Font Engine Operations
+msgid "No font files selected."
+msgstr "Δεν επιλέχθηκαν αρχεία γραμματοσειράς."
+
+msgid "Failed to create user fonts directory."
+msgstr "Αποτυχία δημιουργίας καταλόγου γραμματοσειρών χρήστη."
+
+msgid "No supported font files (.ttf, .otf, .ttc, .woff2) were installed."
+msgstr "Δεν εγκαταστάθηκαν υποστηριζόμενα αρχεία γραμματοσειράς (.ttf, .otf, .ttc, .woff2)."
+
+msgid "Installed {count} font file."
+msgstr "Εγκαταστάθηκε {count} αρχείο γραμματοσειράς."
+
+msgid "Installed {count} font files."
+msgstr "Εγκαταστάθηκαν {count} αρχεία γραμματοσειράς."
+
+msgid "System fonts are read-only and cannot be deleted."
+msgstr "Οι γραμματοσειρές συστήματος είναι μόνο για ανάγνωση και δεν μπορούν να διαγραφούν."
+
+msgid "Font file no longer exists."
+msgstr "Το αρχείο γραμματοσειράς δεν υπάρχει πλέον."
+
+msgid "Could not remove font file (permission denied)."
+msgstr "Δεν ήταν δυνατή η διαγραφή του αρχείου γραμματοσειράς (άρνηση πρόσβασης)."
+
+msgid "Font removed and cache updated."
+msgstr "Η γραμματοσειρά διαγράφηκε και η προσωρινή μνήμη ενημερώθηκε."
+
+# Global Menu — File
+msgid "File"
+msgstr "Αρχείο"
+
+msgid "Add Font..."
+msgstr "Προσθήκη γραμματοσειράς..."
+
+msgid "Refresh Fonts"
+msgstr "Ανανέωση γραμματοσειρών"
+
+msgid "Quit"
+msgstr "Έξοδος"
+
+# Global Menu — View
+msgid "View"
+msgstr "Προβολή"
+
+msgid "Show Sidebar"
+msgstr "Εμφάνιση πλευρικής γραμμής"
+
+msgid "All Fonts"
+msgstr "Όλες οι γραμματοσειρές"
+
+msgid "Arabic Support"
+msgstr "Υποστήριξη αραβικών"
+
+msgid "Theme: System"
+msgstr "Θέμα: Σύστημα"
+
+msgid "Theme: Light"
+msgstr "Θέμα: Φωτεινό"
+
+msgid "Theme: Dark"
+msgstr "Θέμα: Σκοτεινό"
+
+msgid "Theme: Live"
+msgstr "Θέμα: Ζωντανό"
+
+# File Dialogs
+msgid "Font Files"
+msgstr "Αρχεία γραμματοσειράς"
+
+msgid "All Files"
+msgstr "Όλα τα αρχεία"
+
+msgid "Add Font Files"
+msgstr "Προσθήκη αρχείων γραμματοσειράς"

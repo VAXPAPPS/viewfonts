@@ -1,0 +1,229 @@
+# VAXP ViewFonts — Serbian Translation (sr_RS)
+msgid ""
+msgstr ""
+"Project-Id-Version: viewfonts 0.1.0\n"
+"Language: sr_RS\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+# Application & Window
+msgid "ViewFonts"
+msgstr "ViewFonts"
+
+# Header & Toolbar
+msgid "Search Fonts (Ctrl+F)"
+msgstr "Претражи фонтове (Ctrl+F)"
+
+msgid "Refresh Fonts (Ctrl+R)"
+msgstr "Освежи фонтове (Ctrl+R)"
+
+msgid "Add Font"
+msgstr "Додај фонт"
+
+msgid "Add Font Files (Ctrl+I)"
+msgstr "Додај датотеке фонтова (Ctrl+I)"
+
+# Sidebar & Filters
+msgid "FONTS"
+msgstr "ФОНТОВИ"
+
+msgid "All"
+msgstr "Сви"
+
+msgid "User"
+msgstr "Корис."
+
+msgid "Mono"
+msgstr "Моно"
+
+msgid "AR"
+msgstr "AR"
+
+msgid "Filter families..."
+msgstr "Филтрирај породице..."
+
+msgid "{count} style"
+msgstr "{count} стил"
+
+msgid "{count} styles"
+msgstr "{count} стилова"
+
+msgid "Scanning fonts..."
+msgstr "Претраживање фонтова..."
+
+msgid "No matching fonts"
+msgstr "Нема одговарајућих фонтова"
+
+# Empty State
+msgid "Scanning System Fonts..."
+msgstr "Претраживање системских фонтова..."
+
+msgid "Select a Font Family"
+msgstr "Изаберите породицу фонтова"
+
+msgid "Click Add Font in the top-right to install new .ttf, .otf, or .woff2 fonts."
+msgstr "Кликните на „Додај фонт“ у горњем десном углу да бисте инсталирали нове .ttf, .otf или .woff2 фонтове."
+
+# Hero Card & Badges
+msgid "User Installed"
+msgstr "Кориснички инсталиран"
+
+msgid "System Font"
+msgstr "Системски фонт"
+
+msgid "Monospace"
+msgstr "Једнаке ширине"
+
+msgid "Arabic"
+msgstr "Арапски"
+
+msgid "Remove this font file permanently?"
+msgstr "Трајно уклонити ову датотеку фонта?"
+
+msgid "Confirm Delete"
+msgstr "Потврди брисање"
+
+msgid "Cancel"
+msgstr "Откажи"
+
+msgid "Delete Font"
+msgstr "Обриши фонт"
+
+msgid "Protected system font (read-only)"
+msgstr "Заштићени системски фонт (само за читање)"
+
+# Specimen Waterfall
+msgid "LIVE SPECIMEN WATERFALL"
+msgstr "ПРИКАЗ УЗОРАКА УЖИВО"
+
+msgid "Pangram"
+msgstr "Панграм"
+
+msgid "Code"
+msgstr "Кôд"
+
+msgid "Click here to type custom preview text..."
+msgstr "Кликните овде да унесете сопствени текст прегледа..."
+
+# Glyph Matrix
+msgid "GLYPH MATRIX"
+msgstr "МАТРИЦА ГЛИФОВА"
+
+# Font Details
+msgid "FONT DETAILS"
+msgstr "ДЕТАЉИ ФОНТА"
+
+msgid "Style & Weight"
+msgstr "Стил и дебљина"
+
+msgid "Format"
+msgstr "Формат"
+
+msgid "File Size"
+msgstr "Величина датотеке"
+
+msgid "Location"
+msgstr "Локација"
+
+# Font Weights
+msgid "Thin"
+msgstr "Танак"
+
+msgid "ExtraLight"
+msgstr "Врло лаган"
+
+msgid "Light"
+msgstr "Лаган"
+
+msgid "Regular"
+msgstr "Обичан"
+
+msgid "Medium"
+msgstr "Средњи"
+
+msgid "SemiBold"
+msgstr "Полуподебљан"
+
+msgid "Bold"
+msgstr "Подебљан"
+
+msgid "Black"
+msgstr "Црни"
+
+# Font Engine Operations
+msgid "No font files selected."
+msgstr "Нема изабраних датотека фонтова."
+
+msgid "Failed to create user fonts directory."
+msgstr "Није успело прављење фасцикле корисничких фонтова."
+
+msgid "No supported font files (.ttf, .otf, .ttc, .woff2) were installed."
+msgstr "Ниједна подржана датотека фонта (.ttf, .otf, .ttc, .woff2) није инсталирана."
+
+msgid "Installed {count} font file."
+msgstr "Инсталирана је {count} датотека фонта."
+
+msgid "Installed {count} font files."
+msgstr "Број инсталираних датотека фонтова: {count}."
+
+msgid "System fonts are read-only and cannot be deleted."
+msgstr "Системски фонтови су само за читање и не могу се обрисати."
+
+msgid "Font file no longer exists."
+msgstr "Датотека фонта више не постоји."
+
+msgid "Could not remove font file (permission denied)."
+msgstr "Није могуће уклонити датотеку фонта (приступ одбијен)."
+
+msgid "Font removed and cache updated."
+msgstr "Фонт је уклоњен и кеш је ажуриран."
+
+# Global Menu — File
+msgid "File"
+msgstr "Датотека"
+
+msgid "Add Font..."
+msgstr "Додај фонт..."
+
+msgid "Refresh Fonts"
+msgstr "Освежи фонтове"
+
+msgid "Quit"
+msgstr "Изађи"
+
+# Global Menu — View
+msgid "View"
+msgstr "Приказ"
+
+msgid "Show Sidebar"
+msgstr "Прикажи бочну траку"
+
+msgid "All Fonts"
+msgstr "Сви фонтови"
+
+msgid "Arabic Support"
+msgstr "Арапска подршка"
+
+msgid "Theme: System"
+msgstr "Тема: Системска"
+
+msgid "Theme: Light"
+msgstr "Тема: Светла"
+
+msgid "Theme: Dark"
+msgstr "Тема: Тамна"
+
+msgid "Theme: Live"
+msgstr "Тема: Жива"
+
+# File Dialogs
+msgid "Font Files"
+msgstr "Датотеке фонтова"
+
+msgid "All Files"
+msgstr "Све датотеке"
+
+msgid "Add Font Files"
+msgstr "Додај датотеке фонтова"

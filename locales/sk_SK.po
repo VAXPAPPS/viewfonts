@@ -1,0 +1,229 @@
+# VAXP ViewFonts — Slovak Translation (sk_SK)
+msgid ""
+msgstr ""
+"Project-Id-Version: viewfonts 0.1.0\n"
+"Language: sk_SK\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+# Application & Window
+msgid "ViewFonts"
+msgstr "ViewFonts"
+
+# Header & Toolbar
+msgid "Search Fonts (Ctrl+F)"
+msgstr "Hľadať písma (Ctrl+F)"
+
+msgid "Refresh Fonts (Ctrl+R)"
+msgstr "Obnoviť písma (Ctrl+R)"
+
+msgid "Add Font"
+msgstr "Pridať písmo"
+
+msgid "Add Font Files (Ctrl+I)"
+msgstr "Pridať súbory písiem (Ctrl+I)"
+
+# Sidebar & Filters
+msgid "FONTS"
+msgstr "PÍSMA"
+
+msgid "All"
+msgstr "Všetky"
+
+msgid "User"
+msgstr "Použ."
+
+msgid "Mono"
+msgstr "Mono"
+
+msgid "AR"
+msgstr "AR"
+
+msgid "Filter families..."
+msgstr "Filtrovať rodiny..."
+
+msgid "{count} style"
+msgstr "{count} štýl"
+
+msgid "{count} styles"
+msgstr "{count} štýlov"
+
+msgid "Scanning fonts..."
+msgstr "Načítavajú sa písma..."
+
+msgid "No matching fonts"
+msgstr "Žiadne zodpovedajúce písma"
+
+# Empty State
+msgid "Scanning System Fonts..."
+msgstr "Načítavajú sa systémové písma..."
+
+msgid "Select a Font Family"
+msgstr "Vyberte rodinu písiem"
+
+msgid "Click Add Font in the top-right to install new .ttf, .otf, or .woff2 fonts."
+msgstr "Kliknite na Pridať písmo vpravo hore na inštaláciu nových písiem .ttf, .otf alebo .woff2."
+
+# Hero Card & Badges
+msgid "User Installed"
+msgstr "Používateľské"
+
+msgid "System Font"
+msgstr "Systémové písmo"
+
+msgid "Monospace"
+msgstr "Neproporcionálne"
+
+msgid "Arabic"
+msgstr "Arabské"
+
+msgid "Remove this font file permanently?"
+msgstr "Natrvalo odstrániť tento súbor písma?"
+
+msgid "Confirm Delete"
+msgstr "Potvrdiť vymazanie"
+
+msgid "Cancel"
+msgstr "Zrušiť"
+
+msgid "Delete Font"
+msgstr "Vymazať písmo"
+
+msgid "Protected system font (read-only)"
+msgstr "Chránené systémové písmo (iba na čítanie)"
+
+# Specimen Waterfall
+msgid "LIVE SPECIMEN WATERFALL"
+msgstr "ŽIVÝ VZORKOVNÍK VEĽKOSTÍ"
+
+msgid "Pangram"
+msgstr "Pangram"
+
+msgid "Code"
+msgstr "Kód"
+
+msgid "Click here to type custom preview text..."
+msgstr "Kliknite sem a zadajte vlastný text ukážky..."
+
+# Glyph Matrix
+msgid "GLYPH MATRIX"
+msgstr "MATICA GLYFOV"
+
+# Font Details
+msgid "FONT DETAILS"
+msgstr "PODROBNOSTI O PÍSME"
+
+msgid "Style & Weight"
+msgstr "Štýl a hrúbka"
+
+msgid "Format"
+msgstr "Formát"
+
+msgid "File Size"
+msgstr "Veľkosť súboru"
+
+msgid "Location"
+msgstr "Umiestnenie"
+
+# Font Weights
+msgid "Thin"
+msgstr "Tenké"
+
+msgid "ExtraLight"
+msgstr "Extra tenké"
+
+msgid "Light"
+msgstr "Slabé"
+
+msgid "Regular"
+msgstr "Normálne"
+
+msgid "Medium"
+msgstr "Stredné"
+
+msgid "SemiBold"
+msgstr "Polotučné"
+
+msgid "Bold"
+msgstr "Tučné"
+
+msgid "Black"
+msgstr "Čierne"
+
+# Font Engine Operations
+msgid "No font files selected."
+msgstr "Nie sú vybraté žiadne súbory písiem."
+
+msgid "Failed to create user fonts directory."
+msgstr "Nepodarilo sa vytvoriť priečinok používateľských písiem."
+
+msgid "No supported font files (.ttf, .otf, .ttc, .woff2) were installed."
+msgstr "Neboli nainštalované žiadne podporované súbory písiem (.ttf, .otf, .ttc, .woff2)."
+
+msgid "Installed {count} font file."
+msgstr "Nainštalovaný {count} súbor písma."
+
+msgid "Installed {count} font files."
+msgstr "Nainštalovaných súborov písiem: {count}."
+
+msgid "System fonts are read-only and cannot be deleted."
+msgstr "Systémové písma sú iba na čítanie a nemožno ich vymazať."
+
+msgid "Font file no longer exists."
+msgstr "Súbor písma už neexistuje."
+
+msgid "Could not remove font file (permission denied)."
+msgstr "Súbor písma sa nepodarilo odstrániť (prístup zamietnutý)."
+
+msgid "Font removed and cache updated."
+msgstr "Písmo bolo odstránené a vyrovnávacia pamäť aktualizovaná."
+
+# Global Menu — File
+msgid "File"
+msgstr "Súbor"
+
+msgid "Add Font..."
+msgstr "Pridať písmo..."
+
+msgid "Refresh Fonts"
+msgstr "Obnoviť písma"
+
+msgid "Quit"
+msgstr "Ukončiť"
+
+# Global Menu — View
+msgid "View"
+msgstr "Zobraziť"
+
+msgid "Show Sidebar"
+msgstr "Zobraziť bočný panel"
+
+msgid "All Fonts"
+msgstr "Všetky písma"
+
+msgid "Arabic Support"
+msgstr "Podpora arabčiny"
+
+msgid "Theme: System"
+msgstr "Téma: Systémová"
+
+msgid "Theme: Light"
+msgstr "Téma: Svetlá"
+
+msgid "Theme: Dark"
+msgstr "Téma: Tmavá"
+
+msgid "Theme: Live"
+msgstr "Téma: Živá"
+
+# File Dialogs
+msgid "Font Files"
+msgstr "Súbory písiem"
+
+msgid "All Files"
+msgstr "Všetky súbory"
+
+msgid "Add Font Files"
+msgstr "Pridať súbory písiem"

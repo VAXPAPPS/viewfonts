@@ -1,0 +1,229 @@
+# VAXP ViewFonts — Japanese (Japan) Translation (ja_JP)
+msgid ""
+msgstr ""
+"Project-Id-Version: viewfonts 0.1.0\n"
+"Language: ja_JP\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+# Application & Window
+msgid "ViewFonts"
+msgstr "ViewFonts"
+
+# Header & Toolbar
+msgid "Search Fonts (Ctrl+F)"
+msgstr "フォントを検索 (Ctrl+F)"
+
+msgid "Refresh Fonts (Ctrl+R)"
+msgstr "フォントを更新 (Ctrl+R)"
+
+msgid "Add Font"
+msgstr "フォントを追加"
+
+msgid "Add Font Files (Ctrl+I)"
+msgstr "フォントファイルを追加 (Ctrl+I)"
+
+# Sidebar & Filters
+msgid "FONTS"
+msgstr "フォント"
+
+msgid "All"
+msgstr "すべて"
+
+msgid "User"
+msgstr "ユーザー"
+
+msgid "Mono"
+msgstr "等幅"
+
+msgid "AR"
+msgstr "AR"
+
+msgid "Filter families..."
+msgstr "ファミリーを絞り込む..."
+
+msgid "{count} style"
+msgstr "{count} スタイル"
+
+msgid "{count} styles"
+msgstr "{count} スタイル"
+
+msgid "Scanning fonts..."
+msgstr "フォントをスキャン中..."
+
+msgid "No matching fonts"
+msgstr "一致するフォントがありません"
+
+# Empty State
+msgid "Scanning System Fonts..."
+msgstr "システムフォントをスキャン中..."
+
+msgid "Select a Font Family"
+msgstr "フォントファミリーを選択"
+
+msgid "Click Add Font in the top-right to install new .ttf, .otf, or .woff2 fonts."
+msgstr "右上の「フォントを追加」をクリックして、新しい .ttf、.otf、または .woff2 フォントをインストールします。"
+
+# Hero Card & Badges
+msgid "User Installed"
+msgstr "ユーザー追加"
+
+msgid "System Font"
+msgstr "システムフォント"
+
+msgid "Monospace"
+msgstr "等幅"
+
+msgid "Arabic"
+msgstr "アラビア語"
+
+msgid "Remove this font file permanently?"
+msgstr "このフォントファイルを完全に削除しますか？"
+
+msgid "Confirm Delete"
+msgstr "削除を確認"
+
+msgid "Cancel"
+msgstr "キャンセル"
+
+msgid "Delete Font"
+msgstr "フォントを削除"
+
+msgid "Protected system font (read-only)"
+msgstr "保護されたシステムフォント（読み取り専用）"
+
+# Specimen Waterfall
+msgid "LIVE SPECIMEN WATERFALL"
+msgstr "ライブプレビュー"
+
+msgid "Pangram"
+msgstr "パングラム"
+
+msgid "Code"
+msgstr "コード"
+
+msgid "Click here to type custom preview text..."
+msgstr "ここをクリックしてカスタムのプレビュー文字列を入力..."
+
+# Glyph Matrix
+msgid "GLYPH MATRIX"
+msgstr "グリフ一覧"
+
+# Font Details
+msgid "FONT DETAILS"
+msgstr "フォントの詳細"
+
+msgid "Style & Weight"
+msgstr "スタイルとウェイト"
+
+msgid "Format"
+msgstr "形式"
+
+msgid "File Size"
+msgstr "ファイルサイズ"
+
+msgid "Location"
+msgstr "場所"
+
+# Font Weights
+msgid "Thin"
+msgstr "Thin (極細)"
+
+msgid "ExtraLight"
+msgstr "ExtraLight (特細)"
+
+msgid "Light"
+msgstr "Light (細)"
+
+msgid "Regular"
+msgstr "Regular (標準)"
+
+msgid "Medium"
+msgstr "Medium (中)"
+
+msgid "SemiBold"
+msgstr "SemiBold (中太)"
+
+msgid "Bold"
+msgstr "Bold (太)"
+
+msgid "Black"
+msgstr "Black (極太)"
+
+# Font Engine Operations
+msgid "No font files selected."
+msgstr "フォントファイルが選択されていません。"
+
+msgid "Failed to create user fonts directory."
+msgstr "ユーザーフォントディレクトリの作成に失敗しました。"
+
+msgid "No supported font files (.ttf, .otf, .ttc, .woff2) were installed."
+msgstr "サポートされているフォントファイル（.ttf、.otf、.ttc、.woff2）はインストールされませんでした。"
+
+msgid "Installed {count} font file."
+msgstr "{count} 個のフォントファイルをインストールしました。"
+
+msgid "Installed {count} font files."
+msgstr "{count} 個のフォントファイルをインストールしました。"
+
+msgid "System fonts are read-only and cannot be deleted."
+msgstr "システムフォントは読み取り専用のため削除できません。"
+
+msgid "Font file no longer exists."
+msgstr "フォントファイルはもう存在しません。"
+
+msgid "Could not remove font file (permission denied)."
+msgstr "フォントファイルを削除できませんでした（アクセスが拒否されました）。"
+
+msgid "Font removed and cache updated."
+msgstr "フォントを削除し、キャッシュを更新しました。"
+
+# Global Menu — File
+msgid "File"
+msgstr "ファイル"
+
+msgid "Add Font..."
+msgstr "フォントを追加..."
+
+msgid "Refresh Fonts"
+msgstr "フォントを更新"
+
+msgid "Quit"
+msgstr "終了"
+
+# Global Menu — View
+msgid "View"
+msgstr "表示"
+
+msgid "Show Sidebar"
+msgstr "サイドバーを表示"
+
+msgid "All Fonts"
+msgstr "すべてのフォント"
+
+msgid "Arabic Support"
+msgstr "アラビア語サポート"
+
+msgid "Theme: System"
+msgstr "テーマ: システム"
+
+msgid "Theme: Light"
+msgstr "テーマ: ライト"
+
+msgid "Theme: Dark"
+msgstr "テーマ: ダーク"
+
+msgid "Theme: Live"
+msgstr "テーマ: ライブ"
+
+# File Dialogs
+msgid "Font Files"
+msgstr "フォントファイル"
+
+msgid "All Files"
+msgstr "すべてのファイル"
+
+msgid "Add Font Files"
+msgstr "フォントファイルを追加"

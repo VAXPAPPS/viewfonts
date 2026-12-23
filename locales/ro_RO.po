@@ -1,0 +1,229 @@
+# VAXP ViewFonts — Romanian (Romania) Translation (ro_RO)
+msgid ""
+msgstr ""
+"Project-Id-Version: viewfonts 0.1.0\n"
+"Language: ro_RO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : (n==0 || (n%100>0 && n%100<20)) ? 1 : 2);\n"
+
+# Application & Window
+msgid "ViewFonts"
+msgstr "ViewFonts"
+
+# Header & Toolbar
+msgid "Search Fonts (Ctrl+F)"
+msgstr "Caută fonturi (Ctrl+F)"
+
+msgid "Refresh Fonts (Ctrl+R)"
+msgstr "Reîmprospătează fonturile (Ctrl+R)"
+
+msgid "Add Font"
+msgstr "Adaugă font"
+
+msgid "Add Font Files (Ctrl+I)"
+msgstr "Adaugă fișiere de font (Ctrl+I)"
+
+# Sidebar & Filters
+msgid "FONTS"
+msgstr "FONTURI"
+
+msgid "All"
+msgstr "Toate"
+
+msgid "User"
+msgstr "Utilizator"
+
+msgid "Mono"
+msgstr "Mono"
+
+msgid "AR"
+msgstr "AR"
+
+msgid "Filter families..."
+msgstr "Filtrează familiile..."
+
+msgid "{count} style"
+msgstr "{count} stil"
+
+msgid "{count} styles"
+msgstr "{count} stiluri"
+
+msgid "Scanning fonts..."
+msgstr "Se scanează fonturile..."
+
+msgid "No matching fonts"
+msgstr "Niciun font potrivit"
+
+# Empty State
+msgid "Scanning System Fonts..."
+msgstr "Se scanează fonturile de sistem..."
+
+msgid "Select a Font Family"
+msgstr "Selectează o familie de fonturi"
+
+msgid "Click Add Font in the top-right to install new .ttf, .otf, or .woff2 fonts."
+msgstr "Fă clic pe Adaugă font în dreapta sus pentru a instala fonturi noi .ttf, .otf sau .woff2."
+
+# Hero Card & Badges
+msgid "User Installed"
+msgstr "Instalat de utilizator"
+
+msgid "System Font"
+msgstr "Font de sistem"
+
+msgid "Monospace"
+msgstr "Monospațiat"
+
+msgid "Arabic"
+msgstr "Arabă"
+
+msgid "Remove this font file permanently?"
+msgstr "Elimini definitiv acest fișier de font?"
+
+msgid "Confirm Delete"
+msgstr "Confirmă ștergerea"
+
+msgid "Cancel"
+msgstr "Anulează"
+
+msgid "Delete Font"
+msgstr "Șterge fontul"
+
+msgid "Protected system font (read-only)"
+msgstr "Font de sistem protejat (doar citire)"
+
+# Specimen Waterfall
+msgid "LIVE SPECIMEN WATERFALL"
+msgstr "CASCADĂ DE MOSTRE LIVE"
+
+msgid "Pangram"
+msgstr "Pangramă"
+
+msgid "Code"
+msgstr "Cod"
+
+msgid "Click here to type custom preview text..."
+msgstr "Fă clic aici pentru a scrie text de previzualizare personalizat..."
+
+# Glyph Matrix
+msgid "GLYPH MATRIX"
+msgstr "MATRICE DE GLIFE"
+
+# Font Details
+msgid "FONT DETAILS"
+msgstr "DETALII FONT"
+
+msgid "Style & Weight"
+msgstr "Stil și grosime"
+
+msgid "Format"
+msgstr "Format"
+
+msgid "File Size"
+msgstr "Dimensiune fișier"
+
+msgid "Location"
+msgstr "Locație"
+
+# Font Weights
+msgid "Thin"
+msgstr "Subțire"
+
+msgid "ExtraLight"
+msgstr "Extra-subțire"
+
+msgid "Light"
+msgstr "Ușor"
+
+msgid "Regular"
+msgstr "Obișnuit"
+
+msgid "Medium"
+msgstr "Mediu"
+
+msgid "SemiBold"
+msgstr "Semi-aldin"
+
+msgid "Bold"
+msgstr "Aldin"
+
+msgid "Black"
+msgstr "Negru"
+
+# Font Engine Operations
+msgid "No font files selected."
+msgstr "Nu a fost selectat niciun fișier de font."
+
+msgid "Failed to create user fonts directory."
+msgstr "Nu s-a putut crea directorul pentru fonturile utilizatorului."
+
+msgid "No supported font files (.ttf, .otf, .ttc, .woff2) were installed."
+msgstr "Nu au fost instalate fișiere de font compatibile (.ttf, .otf, .ttc, .woff2)."
+
+msgid "Installed {count} font file."
+msgstr "A fost instalat {count} fișier de font."
+
+msgid "Installed {count} font files."
+msgstr "Au fost instalate {count} fișiere de font."
+
+msgid "System fonts are read-only and cannot be deleted."
+msgstr "Fonturile de sistem sunt doar pentru citire și nu pot fi șterse."
+
+msgid "Font file no longer exists."
+msgstr "Fișierul de font nu mai există."
+
+msgid "Could not remove font file (permission denied)."
+msgstr "Nu s-a putut elimina fișierul de font (permisiune refuzată)."
+
+msgid "Font removed and cache updated."
+msgstr "Font eliminat și memoria cache actualizată."
+
+# Global Menu — File
+msgid "File"
+msgstr "Fișier"
+
+msgid "Add Font..."
+msgstr "Adaugă font..."
+
+msgid "Refresh Fonts"
+msgstr "Reîmprospătează fonturile"
+
+msgid "Quit"
+msgstr "Ieșire"
+
+# Global Menu — View
+msgid "View"
+msgstr "Vizualizare"
+
+msgid "Show Sidebar"
+msgstr "Afișează bara laterală"
+
+msgid "All Fonts"
+msgstr "Toate fonturile"
+
+msgid "Arabic Support"
+msgstr "Suport pentru arabă"
+
+msgid "Theme: System"
+msgstr "Temă: Sistem"
+
+msgid "Theme: Light"
+msgstr "Temă: Luminoasă"
+
+msgid "Theme: Dark"
+msgstr "Temă: Întunecată"
+
+msgid "Theme: Live"
+msgstr "Temă: Live"
+
+# File Dialogs
+msgid "Font Files"
+msgstr "Fișiere de font"
+
+msgid "All Files"
+msgstr "Toate fișierele"
+
+msgid "Add Font Files"
+msgstr "Adaugă fișiere de font"

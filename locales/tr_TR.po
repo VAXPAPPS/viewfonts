@@ -1,0 +1,229 @@
+# VAXP ViewFonts — Turkish (Turkey) Translation (tr_TR)
+msgid ""
+msgstr ""
+"Project-Id-Version: viewfonts 0.1.0\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+# Application & Window
+msgid "ViewFonts"
+msgstr "ViewFonts"
+
+# Header & Toolbar
+msgid "Search Fonts (Ctrl+F)"
+msgstr "Yazı Tiplerini Ara (Ctrl+F)"
+
+msgid "Refresh Fonts (Ctrl+R)"
+msgstr "Yazı Tiplerini Yenile (Ctrl+R)"
+
+msgid "Add Font"
+msgstr "Yazı Tipi Ekle"
+
+msgid "Add Font Files (Ctrl+I)"
+msgstr "Yazı Tipi Dosyaları Ekle (Ctrl+I)"
+
+# Sidebar & Filters
+msgid "FONTS"
+msgstr "YAZI TİPLERİ"
+
+msgid "All"
+msgstr "Tümü"
+
+msgid "User"
+msgstr "Kullanıcı"
+
+msgid "Mono"
+msgstr "Mono"
+
+msgid "AR"
+msgstr "AR"
+
+msgid "Filter families..."
+msgstr "Aileleri filtrele..."
+
+msgid "{count} style"
+msgstr "{count} stil"
+
+msgid "{count} styles"
+msgstr "{count} stil"
+
+msgid "Scanning fonts..."
+msgstr "Yazı tipleri taranıyor..."
+
+msgid "No matching fonts"
+msgstr "Eşleşen yazı tipi yok"
+
+# Empty State
+msgid "Scanning System Fonts..."
+msgstr "Sistem Yazı Tipleri Taranıyor..."
+
+msgid "Select a Font Family"
+msgstr "Bir Yazı Tipi Ailesi Seçin"
+
+msgid "Click Add Font in the top-right to install new .ttf, .otf, or .woff2 fonts."
+msgstr "Yeni .ttf, .otf veya .woff2 yazı tiplerini yüklemek için sağ üstteki \"Yazı Tipi Ekle\" düğmesine tıklayın."
+
+# Hero Card & Badges
+msgid "User Installed"
+msgstr "Kullanıcı Tarafından Yüklendi"
+
+msgid "System Font"
+msgstr "Sistem Yazı Tipi"
+
+msgid "Monospace"
+msgstr "Eş Aralıklı"
+
+msgid "Arabic"
+msgstr "Arapça"
+
+msgid "Remove this font file permanently?"
+msgstr "Bu yazı tipi dosyası kalıcı olarak kaldırılsın mı?"
+
+msgid "Confirm Delete"
+msgstr "Silmeyi Onayla"
+
+msgid "Cancel"
+msgstr "İptal"
+
+msgid "Delete Font"
+msgstr "Yazı Tipini Sil"
+
+msgid "Protected system font (read-only)"
+msgstr "Korumalı sistem yazı tipi (salt okunur)"
+
+# Specimen Waterfall
+msgid "LIVE SPECIMEN WATERFALL"
+msgstr "CANLI ÖRNEK ŞELALESİ"
+
+msgid "Pangram"
+msgstr "Pangram"
+
+msgid "Code"
+msgstr "Kod"
+
+msgid "Click here to type custom preview text..."
+msgstr "Özel önizleme metni yazmak için buraya tıklayın..."
+
+# Glyph Matrix
+msgid "GLYPH MATRIX"
+msgstr "GLİF MATRİSİ"
+
+# Font Details
+msgid "FONT DETAILS"
+msgstr "YAZI TİPİ AYRINTILARI"
+
+msgid "Style & Weight"
+msgstr "Stil ve Ağırlık"
+
+msgid "Format"
+msgstr "Biçim"
+
+msgid "File Size"
+msgstr "Dosya Boyutu"
+
+msgid "Location"
+msgstr "Konum"
+
+# Font Weights
+msgid "Thin"
+msgstr "İnce"
+
+msgid "ExtraLight"
+msgstr "Çok Açık"
+
+msgid "Light"
+msgstr "Hafif"
+
+msgid "Regular"
+msgstr "Normal"
+
+msgid "Medium"
+msgstr "Orta"
+
+msgid "SemiBold"
+msgstr "Yarı Kalın"
+
+msgid "Bold"
+msgstr "Kalın"
+
+msgid "Black"
+msgstr "Siyah"
+
+# Font Engine Operations
+msgid "No font files selected."
+msgstr "Hiç yazı tipi dosyası seçilmedi."
+
+msgid "Failed to create user fonts directory."
+msgstr "Kullanıcı yazı tipleri dizini oluşturulamadı."
+
+msgid "No supported font files (.ttf, .otf, .ttc, .woff2) were installed."
+msgstr "Desteklenen hiçbir yazı tipi dosyası (.ttf, .otf, .ttc, .woff2) yüklenmedi."
+
+msgid "Installed {count} font file."
+msgstr "{count} yazı tipi dosyası yüklendi."
+
+msgid "Installed {count} font files."
+msgstr "{count} yazı tipi dosyası yüklendi."
+
+msgid "System fonts are read-only and cannot be deleted."
+msgstr "Sistem yazı tipleri salt okunurdur ve silinemez."
+
+msgid "Font file no longer exists."
+msgstr "Yazı tipi dosyası artık mevcut değil."
+
+msgid "Could not remove font file (permission denied)."
+msgstr "Yazı tipi dosyası kaldırılamadı (izin reddedildi)."
+
+msgid "Font removed and cache updated."
+msgstr "Yazı tipi kaldırıldı ve önbellek güncellendi."
+
+# Global Menu — File
+msgid "File"
+msgstr "Dosya"
+
+msgid "Add Font..."
+msgstr "Yazı Tipi Ekle..."
+
+msgid "Refresh Fonts"
+msgstr "Yazı Tiplerini Yenile"
+
+msgid "Quit"
+msgstr "Çıkış"
+
+# Global Menu — View
+msgid "View"
+msgstr "Görünüm"
+
+msgid "Show Sidebar"
+msgstr "Kenar Çubuğunu Göster"
+
+msgid "All Fonts"
+msgstr "Tüm Yazı Tipleri"
+
+msgid "Arabic Support"
+msgstr "Arapça Desteği"
+
+msgid "Theme: System"
+msgstr "Tema: Sistem"
+
+msgid "Theme: Light"
+msgstr "Tema: Açık"
+
+msgid "Theme: Dark"
+msgstr "Tema: Koyu"
+
+msgid "Theme: Live"
+msgstr "Tema: Canlı"
+
+# File Dialogs
+msgid "Font Files"
+msgstr "Yazı Tipi Dosyaları"
+
+msgid "All Files"
+msgstr "Tüm Dosyalar"
+
+msgid "Add Font Files"
+msgstr "Yazı Tipi Dosyaları Ekle"

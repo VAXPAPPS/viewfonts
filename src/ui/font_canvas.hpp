@@ -125,9 +125,9 @@ inline WidgetPtr heroSpecimenBadge(const std::string& family, bool bold, double 
 
 inline WidgetPtr fontWaterfallCanvas(const std::string& family, bool bold,
                                      const std::string& sample_text, float focus_size,
-                                     const ThemeData& theme) {
+                                     const ThemeData& theme, bool rtl = false) {
     return detail::canvasPainter({
-        .painter = [family, bold, sample_text, focus_size, theme](Canvas& c, Size sz) {
+        .painter = [family, bold, sample_text, focus_size, theme, rtl](Canvas& c, Size sz) {
             if (sz.width <= 40.0f) return;
             const bool dark = theme.is_dark;
             const char* fam = family.empty() ? nullptr : family.c_str();
@@ -145,16 +145,25 @@ inline WidgetPtr fontWaterfallCanvas(const std::string& family, bool bold,
                 float row_h = fs * 1.45f + 10.0f;
                 float baseline = y + fs;
 
-                // Point size badge on left
+                // Point size badge (right side in RTL, left side in LTR)
                 char sz_buf[16];
                 std::snprintf(sz_buf, sizeof(sz_buf), "%.0fpx", fs);
                 Color badge_c = (i == 3) ? theme.accent : label_col;
-                c.drawText(sz_buf, Point{0.0f, baseline - 2.0f}, makeFill(badge_c), 11.0f, nullptr, i == 3);
+                const float badge_x = rtl ? std::max(0.0f, sz.width - 38.0f) : 0.0f;
+                c.drawText(sz_buf, Point{badge_x, baseline - 2.0f}, makeFill(badge_c), 11.0f, nullptr, i == 3);
 
                 // Clip specimen text horizontally so long lines never overflow
+                const float clip_x = rtl ? 0.0f : 46.0f;
+                const float clip_w = std::max(10.0f, sz.width - 48.0f);
                 c.save();
-                c.clipRect(Rect{46.0f, y - 6.0f, std::max(10.0f, sz.width - 48.0f), row_h + 6.0f}, true);
-                c.drawText(text_str, Point{48.0f, baseline}, makeFill(theme.text), fs, fam, bold);
+                c.clipRect(Rect{clip_x, y - 6.0f, clip_w, row_h + 6.0f}, true);
+                if (rtl) {
+                    const float tw = c.measureText(text_str, fs, fam, bold);
+                    const float draw_x = (tw < clip_w - 4.0f) ? (clip_w - 2.0f - tw) : 0.0f;
+                    c.drawText(text_str, Point{draw_x, baseline}, makeFill(theme.text), fs, fam, bold);
+                } else {
+                    c.drawText(text_str, Point{48.0f, baseline}, makeFill(theme.text), fs, fam, bold);
+                }
                 c.restore();
 
                 if (i < 4) {

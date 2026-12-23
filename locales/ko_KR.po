@@ -1,0 +1,229 @@
+# VAXP ViewFonts — Korean (South Korea) Translation (ko_KR)
+msgid ""
+msgstr ""
+"Project-Id-Version: viewfonts 0.1.0\n"
+"Language: ko_KR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+# Application & Window
+msgid "ViewFonts"
+msgstr "ViewFonts"
+
+# Header & Toolbar
+msgid "Search Fonts (Ctrl+F)"
+msgstr "글꼴 검색 (Ctrl+F)"
+
+msgid "Refresh Fonts (Ctrl+R)"
+msgstr "글꼴 새로 고침 (Ctrl+R)"
+
+msgid "Add Font"
+msgstr "글꼴 추가"
+
+msgid "Add Font Files (Ctrl+I)"
+msgstr "글꼴 파일 추가 (Ctrl+I)"
+
+# Sidebar & Filters
+msgid "FONTS"
+msgstr "글꼴"
+
+msgid "All"
+msgstr "전체"
+
+msgid "User"
+msgstr "사용자"
+
+msgid "Mono"
+msgstr "고정폭"
+
+msgid "AR"
+msgstr "AR"
+
+msgid "Filter families..."
+msgstr "글꼴 패밀리 필터..."
+
+msgid "{count} style"
+msgstr "{count}개 스타일"
+
+msgid "{count} styles"
+msgstr "{count}개 스타일"
+
+msgid "Scanning fonts..."
+msgstr "글꼴 검색 중..."
+
+msgid "No matching fonts"
+msgstr "일치하는 글꼴 없음"
+
+# Empty State
+msgid "Scanning System Fonts..."
+msgstr "시스템 글꼴 검색 중..."
+
+msgid "Select a Font Family"
+msgstr "글꼴 패밀리 선택"
+
+msgid "Click Add Font in the top-right to install new .ttf, .otf, or .woff2 fonts."
+msgstr "오른쪽 상단의 글꼴 추가를 클릭하여 새 .ttf, .otf 또는 .woff2 글꼴을 설치하세요."
+
+# Hero Card & Badges
+msgid "User Installed"
+msgstr "사용자 설치"
+
+msgid "System Font"
+msgstr "시스템 글꼴"
+
+msgid "Monospace"
+msgstr "고정폭"
+
+msgid "Arabic"
+msgstr "아랍어"
+
+msgid "Remove this font file permanently?"
+msgstr "이 글꼴 파일을 영구적으로 삭제하시겠습니까?"
+
+msgid "Confirm Delete"
+msgstr "삭제 확인"
+
+msgid "Cancel"
+msgstr "취소"
+
+msgid "Delete Font"
+msgstr "글꼴 삭제"
+
+msgid "Protected system font (read-only)"
+msgstr "보호된 시스템 글꼴 (읽기 전용)"
+
+# Specimen Waterfall
+msgid "LIVE SPECIMEN WATERFALL"
+msgstr "실시간 미리 보기"
+
+msgid "Pangram"
+msgstr "팬그램"
+
+msgid "Code"
+msgstr "코드"
+
+msgid "Click here to type custom preview text..."
+msgstr "여기를 클릭하여 사용자 지정 미리 보기 텍스트를 입력하세요..."
+
+# Glyph Matrix
+msgid "GLYPH MATRIX"
+msgstr "글리프 매트릭스"
+
+# Font Details
+msgid "FONT DETAILS"
+msgstr "글꼴 세부 정보"
+
+msgid "Style & Weight"
+msgstr "스타일 및 굵기"
+
+msgid "Format"
+msgstr "형식"
+
+msgid "File Size"
+msgstr "파일 크기"
+
+msgid "Location"
+msgstr "위치"
+
+# Font Weights
+msgid "Thin"
+msgstr "Thin (아주 가늘게)"
+
+msgid "ExtraLight"
+msgstr "ExtraLight (특가늘게)"
+
+msgid "Light"
+msgstr "Light (가늘게)"
+
+msgid "Regular"
+msgstr "Regular (보통)"
+
+msgid "Medium"
+msgstr "Medium (중간)"
+
+msgid "SemiBold"
+msgstr "SemiBold (약간 굵게)"
+
+msgid "Bold"
+msgstr "Bold (굵게)"
+
+msgid "Black"
+msgstr "Black (아주 굵게)"
+
+# Font Engine Operations
+msgid "No font files selected."
+msgstr "선택된 글꼴 파일이 없습니다."
+
+msgid "Failed to create user fonts directory."
+msgstr "사용자 글꼴 디렉터리를 만들지 못했습니다."
+
+msgid "No supported font files (.ttf, .otf, .ttc, .woff2) were installed."
+msgstr "지원되는 글꼴 파일(.ttf, .otf, .ttc, .woff2)이 설치되지 않았습니다."
+
+msgid "Installed {count} font file."
+msgstr "글꼴 파일 {count}개를 설치했습니다."
+
+msgid "Installed {count} font files."
+msgstr "글꼴 파일 {count}개를 설치했습니다."
+
+msgid "System fonts are read-only and cannot be deleted."
+msgstr "시스템 글꼴은 읽기 전용이므로 삭제할 수 없습니다."
+
+msgid "Font file no longer exists."
+msgstr "글꼴 파일이 더 이상 존재하지 않습니다."
+
+msgid "Could not remove font file (permission denied)."
+msgstr "글꼴 파일을 삭제할 수 없습니다 (권한이 거부되었습니다)."
+
+msgid "Font removed and cache updated."
+msgstr "글꼴을 삭제하고 캐시를 업데이트했습니다."
+
+# Global Menu — File
+msgid "File"
+msgstr "파일"
+
+msgid "Add Font..."
+msgstr "글꼴 추가..."
+
+msgid "Refresh Fonts"
+msgstr "글꼴 새로 고침"
+
+msgid "Quit"
+msgstr "종료"
+
+# Global Menu — View
+msgid "View"
+msgstr "보기"
+
+msgid "Show Sidebar"
+msgstr "사이드바 표시"
+
+msgid "All Fonts"
+msgstr "모든 글꼴"
+
+msgid "Arabic Support"
+msgstr "아랍어 지원"
+
+msgid "Theme: System"
+msgstr "테마: 시스템"
+
+msgid "Theme: Light"
+msgstr "테마: 라이트"
+
+msgid "Theme: Dark"
+msgstr "테마: 다크"
+
+msgid "Theme: Live"
+msgstr "테마: 라이브"
+
+# File Dialogs
+msgid "Font Files"
+msgstr "글꼴 파일"
+
+msgid "All Files"
+msgstr "모든 파일"
+
+msgid "Add Font Files"
+msgstr "글꼴 파일 추가"

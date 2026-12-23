@@ -1,0 +1,229 @@
+# VAXP ViewFonts — Portuguese (Brazil) Translation (pt_BR)
+msgid ""
+msgstr ""
+"Project-Id-Version: viewfonts 0.1.0\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+# Application & Window
+msgid "ViewFonts"
+msgstr "ViewFonts"
+
+# Header & Toolbar
+msgid "Search Fonts (Ctrl+F)"
+msgstr "Pesquisar fontes (Ctrl+F)"
+
+msgid "Refresh Fonts (Ctrl+R)"
+msgstr "Atualizar fontes (Ctrl+R)"
+
+msgid "Add Font"
+msgstr "Adicionar fonte"
+
+msgid "Add Font Files (Ctrl+I)"
+msgstr "Adicionar arquivos de fonte (Ctrl+I)"
+
+# Sidebar & Filters
+msgid "FONTS"
+msgstr "FONTES"
+
+msgid "All"
+msgstr "Todas"
+
+msgid "User"
+msgstr "Usuário"
+
+msgid "Mono"
+msgstr "Mono"
+
+msgid "AR"
+msgstr "AR"
+
+msgid "Filter families..."
+msgstr "Filtrar famílias..."
+
+msgid "{count} style"
+msgstr "{count} estilo"
+
+msgid "{count} styles"
+msgstr "{count} estilos"
+
+msgid "Scanning fonts..."
+msgstr "Verificando fontes..."
+
+msgid "No matching fonts"
+msgstr "Nenhuma fonte correspondente"
+
+# Empty State
+msgid "Scanning System Fonts..."
+msgstr "Verificando fontes do sistema..."
+
+msgid "Select a Font Family"
+msgstr "Selecione uma família de fontes"
+
+msgid "Click Add Font in the top-right to install new .ttf, .otf, or .woff2 fonts."
+msgstr "Clique em Adicionar fonte no canto superior direito para instalar novas fontes .ttf, .otf ou .woff2."
+
+# Hero Card & Badges
+msgid "User Installed"
+msgstr "Instalada pelo usuário"
+
+msgid "System Font"
+msgstr "Fonte do sistema"
+
+msgid "Monospace"
+msgstr "Monoespaçada"
+
+msgid "Arabic"
+msgstr "Árabe"
+
+msgid "Remove this font file permanently?"
+msgstr "Remover este arquivo de fonte permanentemente?"
+
+msgid "Confirm Delete"
+msgstr "Confirmar exclusão"
+
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgid "Delete Font"
+msgstr "Excluir fonte"
+
+msgid "Protected system font (read-only)"
+msgstr "Fonte do sistema protegida (somente leitura)"
+
+# Specimen Waterfall
+msgid "LIVE SPECIMEN WATERFALL"
+msgstr "CASCATA DE AMOSTRAS AO VIVO"
+
+msgid "Pangram"
+msgstr "Pangrama"
+
+msgid "Code"
+msgstr "Código"
+
+msgid "Click here to type custom preview text..."
+msgstr "Clique aqui para digitar o texto de visualização personalizado..."
+
+# Glyph Matrix
+msgid "GLYPH MATRIX"
+msgstr "MATRIZ DE GLIFOS"
+
+# Font Details
+msgid "FONT DETAILS"
+msgstr "DETALHES DA FONTE"
+
+msgid "Style & Weight"
+msgstr "Estilo e peso"
+
+msgid "Format"
+msgstr "Formato"
+
+msgid "File Size"
+msgstr "Tamanho do arquivo"
+
+msgid "Location"
+msgstr "Localização"
+
+# Font Weights
+msgid "Thin"
+msgstr "Fina"
+
+msgid "ExtraLight"
+msgstr "Extraleve"
+
+msgid "Light"
+msgstr "Leve"
+
+msgid "Regular"
+msgstr "Regular"
+
+msgid "Medium"
+msgstr "Média"
+
+msgid "SemiBold"
+msgstr "Seminegrito"
+
+msgid "Bold"
+msgstr "Negrito"
+
+msgid "Black"
+msgstr "Extra negra"
+
+# Font Engine Operations
+msgid "No font files selected."
+msgstr "Nenhum arquivo de fonte selecionado."
+
+msgid "Failed to create user fonts directory."
+msgstr "Falha ao criar o diretório de fontes do usuário."
+
+msgid "No supported font files (.ttf, .otf, .ttc, .woff2) were installed."
+msgstr "Nenhum arquivo de fonte compatível (.ttf, .otf, .ttc, .woff2) foi instalado."
+
+msgid "Installed {count} font file."
+msgstr "{count} arquivo de fonte instalado."
+
+msgid "Installed {count} font files."
+msgstr "{count} arquivos de fonte instalados."
+
+msgid "System fonts are read-only and cannot be deleted."
+msgstr "As fontes do sistema são somente leitura e não podem ser excluídas."
+
+msgid "Font file no longer exists."
+msgstr "O arquivo de fonte não existe mais."
+
+msgid "Could not remove font file (permission denied)."
+msgstr "Não foi possível remover o arquivo de fonte (permissão negada)."
+
+msgid "Font removed and cache updated."
+msgstr "Fonte removida e cache atualizado."
+
+# Global Menu — File
+msgid "File"
+msgstr "Arquivo"
+
+msgid "Add Font..."
+msgstr "Adicionar fonte..."
+
+msgid "Refresh Fonts"
+msgstr "Atualizar fontes"
+
+msgid "Quit"
+msgstr "Sair"
+
+# Global Menu — View
+msgid "View"
+msgstr "Exibir"
+
+msgid "Show Sidebar"
+msgstr "Mostrar barra lateral"
+
+msgid "All Fonts"
+msgstr "Todas as fontes"
+
+msgid "Arabic Support"
+msgstr "Suporte a árabe"
+
+msgid "Theme: System"
+msgstr "Tema: Sistema"
+
+msgid "Theme: Light"
+msgstr "Tema: Claro"
+
+msgid "Theme: Dark"
+msgstr "Tema: Escuro"
+
+msgid "Theme: Live"
+msgstr "Tema: Ao vivo"
+
+# File Dialogs
+msgid "Font Files"
+msgstr "Arquivos de fonte"
+
+msgid "All Files"
+msgstr "Todos os Arquivos"
+
+msgid "Add Font Files"
+msgstr "Adicionar arquivos de fonte"

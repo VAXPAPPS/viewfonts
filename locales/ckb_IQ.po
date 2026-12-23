@@ -1,0 +1,229 @@
+# VAXP ViewFonts — Central Kurdish (Iraq) Translation (ckb_IQ)
+msgid ""
+msgstr ""
+"Project-Id-Version: viewfonts 0.1.0\n"
+"Language: ckb_IQ\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "ViewFonts"
+msgstr "ViewFonts"
+
+# Header & Toolbar
+msgid "Search Fonts (Ctrl+F)"
+msgstr "گەڕان بەدوای فۆنتەکاندا (Ctrl+F)"
+
+msgid "Refresh Fonts (Ctrl+R)"
+msgstr "نوێکردنەوەی فۆنتەکان (Ctrl+R)"
+
+msgid "Add Font"
+msgstr "زیادکردنی فۆنت"
+
+msgid "Add Font Files (Ctrl+I)"
+msgstr "زیادکردنی پەڕگەی فۆنت (Ctrl+I)"
+
+# Sidebar & Filters
+msgid "FONTS"
+msgstr "فۆنتەکان"
+
+msgid "All"
+msgstr "هەموو"
+
+msgid "User"
+msgstr "بەکارهێنەر"
+
+msgid "Mono"
+msgstr "تاکپانی"
+
+msgid "AR"
+msgstr "AR"
+
+msgid "Filter families..."
+msgstr "پاڵاوتنی خێزانەکان..."
+
+msgid "{count} style"
+msgstr "{count} شێواز"
+
+msgid "{count} styles"
+msgstr "{count} شێواز"
+
+msgid "Scanning fonts..."
+msgstr "فۆنتەکان دەپشکنرێن..."
+
+msgid "No matching fonts"
+msgstr "هیچ فۆنتێکی هاوتا نییە"
+
+# Empty State
+msgid "Scanning System Fonts..."
+msgstr "فۆنتەکانی سیستەم دەپشکنرێن..."
+
+msgid "Select a Font Family"
+msgstr "خێزانێکی فۆنت هەڵبژێرە"
+
+msgid "Click Add Font in the top-right to install new .ttf, .otf, or .woff2 fonts."
+msgstr "بۆ دامەزراندنی فۆنتی نوێی .ttf، .otf، یان .woff2 کلیک لەسەر \"زیادکردنی فۆنت\" لە شریتی سەرەوە بکە."
+
+# Hero Card & Badges
+msgid "User Installed"
+msgstr "لەلایەن بەکارهێنەرەوە دامەزراوە"
+
+msgid "System Font"
+msgstr "فۆنتی سیستەم"
+
+msgid "Monospace"
+msgstr "تاکپانی"
+
+msgid "Arabic"
+msgstr "عەرەبی"
+
+msgid "Remove this font file permanently?"
+msgstr "ئەم پەڕگەی فۆنتە بە هەمیشەیی بسڕدرێتەوە؟"
+
+msgid "Confirm Delete"
+msgstr "دڵنیاکردنەوەی سڕینەوە"
+
+msgid "Cancel"
+msgstr "هەڵوەشاندنەوە"
+
+msgid "Delete Font"
+msgstr "سڕینەوەی فۆنت"
+
+msgid "Protected system font (read-only)"
+msgstr "فۆنتی پارێزراوی سیستەم (تەنها بۆ خوێندنەوە)"
+
+# Specimen Waterfall
+msgid "LIVE SPECIMEN WATERFALL"
+msgstr "نموونەی زیندووی قەبارەکان"
+
+msgid "Pangram"
+msgstr "پانگرام"
+
+msgid "Code"
+msgstr "کۆد"
+
+msgid "Click here to type custom preview text..."
+msgstr "بۆ نووسینی دەقی پێشبینی تایبەت لێرە کلیک بکە..."
+
+# Glyph Matrix
+msgid "GLYPH MATRIX"
+msgstr "خشتەی گلیفەکان"
+
+# Font Details
+msgid "FONT DETAILS"
+msgstr "وردەکارییەکانی فۆنت"
+
+msgid "Style & Weight"
+msgstr "شێواز و قورسایی"
+
+msgid "Format"
+msgstr "فۆرمات"
+
+msgid "File Size"
+msgstr "قەبارەی پەڕگە"
+
+msgid "Location"
+msgstr "شوێن"
+
+# Font Weights
+msgid "Thin"
+msgstr "باریک"
+
+msgid "ExtraLight"
+msgstr "زۆر سووک"
+
+msgid "Light"
+msgstr "سووک"
+
+msgid "Regular"
+msgstr "ئاسایی"
+
+msgid "Medium"
+msgstr "مامناوەند"
+
+msgid "SemiBold"
+msgstr "نیوەقەڵەو"
+
+msgid "Bold"
+msgstr "قەڵەو"
+
+msgid "Black"
+msgstr "زۆر قەڵەو"
+
+# Font Engine Operations
+msgid "No font files selected."
+msgstr "هیچ پەڕگەی فۆنتێک هەڵنەبژێردراوە."
+
+msgid "Failed to create user fonts directory."
+msgstr "دروستکردنی بوخچەی فۆنتەکانی بەکارهێنەر سەرکەوتوو نەبوو."
+
+msgid "No supported font files (.ttf, .otf, .ttc, .woff2) were installed."
+msgstr "هیچ پەڕگەی فۆنتێکی پشتگیریکراو (.ttf, .otf, .ttc, .woff2) دانەمەزرێندرا."
+
+msgid "Installed {count} font file."
+msgstr "{count} پەڕگەی فۆنت دامەزرێندرا."
+
+msgid "Installed {count} font files."
+msgstr "{count} پەڕگەی فۆنت دامەزرێندران."
+
+msgid "System fonts are read-only and cannot be deleted."
+msgstr "فۆنتەکانی سیستەم تەنها بۆ خوێندنەوەن و ناتوانرێن بسڕدرێنەوە."
+
+msgid "Font file no longer exists."
+msgstr "پەڕگەی فۆنت چیتر بوونی نییە."
+
+msgid "Could not remove font file (permission denied)."
+msgstr "نەتوانرا پەڕگەی فۆنت بسڕدرێتەوە (مۆڵەت نەدرا)."
+
+msgid "Font removed and cache updated."
+msgstr "فۆنت سڕایەوە و کاش نوێکرایەوە."
+
+# Global Menu — File
+msgid "File"
+msgstr "پەڕگە"
+
+msgid "Add Font..."
+msgstr "زیادکردنی فۆنت..."
+
+msgid "Refresh Fonts"
+msgstr "نوێکردنەوەی فۆنتەکان"
+
+msgid "Quit"
+msgstr "دەرچوون"
+
+# Global Menu — View
+msgid "View"
+msgstr "پیشاندان"
+
+msgid "Show Sidebar"
+msgstr "پیشاندانی لایەنی تەنیشت"
+
+msgid "All Fonts"
+msgstr "هەموو فۆنتەکان"
+
+msgid "Arabic Support"
+msgstr "پشتگیری عەرەبی"
+
+msgid "Theme: System"
+msgstr "ڕووکار: سیستەم"
+
+msgid "Theme: Light"
+msgstr "ڕووکار: ڕووناک"
+
+msgid "Theme: Dark"
+msgstr "ڕووکار: تاریک"
+
+msgid "Theme: Live"
+msgstr "ڕووکار: زیندوو"
+
+# File Dialogs
+msgid "Font Files"
+msgstr "پەڕگەکانی فۆنت"
+
+msgid "All Files"
+msgstr "هەموو پەڕگەکان"
+
+msgid "Add Font Files"
+msgstr "زیادکردنی پەڕگەکانی فۆنت"

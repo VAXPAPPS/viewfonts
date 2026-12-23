@@ -1,0 +1,229 @@
+# VAXP ViewFonts — Lithuanian Translation (lt_LT)
+msgid ""
+msgstr ""
+"Project-Id-Version: viewfonts 0.1.0\n"
+"Language: lt_LT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+# Application & Window
+msgid "ViewFonts"
+msgstr "ViewFonts"
+
+# Header & Toolbar
+msgid "Search Fonts (Ctrl+F)"
+msgstr "Ieškoti šriftų (Ctrl+F)"
+
+msgid "Refresh Fonts (Ctrl+R)"
+msgstr "Atnaujinti šriftus (Ctrl+R)"
+
+msgid "Add Font"
+msgstr "Pridėti šriftą"
+
+msgid "Add Font Files (Ctrl+I)"
+msgstr "Pridėti šriftų failus (Ctrl+I)"
+
+# Sidebar & Filters
+msgid "FONTS"
+msgstr "ŠRIFTAI"
+
+msgid "All"
+msgstr "Visi"
+
+msgid "User"
+msgstr "Naudotojo"
+
+msgid "Mono"
+msgstr "Mono"
+
+msgid "AR"
+msgstr "AR"
+
+msgid "Filter families..."
+msgstr "Filtruoti šeimas..."
+
+msgid "{count} style"
+msgstr "{count} stilius"
+
+msgid "{count} styles"
+msgstr "{count} stiliai"
+
+msgid "Scanning fonts..."
+msgstr "Nuskaitomi šriftai..."
+
+msgid "No matching fonts"
+msgstr "Atitinkančių šriftų nerasta"
+
+# Empty State
+msgid "Scanning System Fonts..."
+msgstr "Nuskaitomi sistemos šriftai..."
+
+msgid "Select a Font Family"
+msgstr "Pasirinkite šriftų šeimą"
+
+msgid "Click Add Font in the top-right to install new .ttf, .otf, or .woff2 fonts."
+msgstr "Spustelėkite „Pridėti šriftą“ viršuje dešinėje, kad įdiegtumėte naujus .ttf, .otf arba .woff2 šriftus."
+
+# Hero Card & Badges
+msgid "User Installed"
+msgstr "Įdiegta naudotojo"
+
+msgid "System Font"
+msgstr "Sistemos šriftas"
+
+msgid "Monospace"
+msgstr "Lygiaplotis"
+
+msgid "Arabic"
+msgstr "Arabų"
+
+msgid "Remove this font file permanently?"
+msgstr "Pašalinti šį šrifto failą visam laikui?"
+
+msgid "Confirm Delete"
+msgstr "Patvirtinti šalinimą"
+
+msgid "Cancel"
+msgstr "Atšaukti"
+
+msgid "Delete Font"
+msgstr "Ištrinti šriftą"
+
+msgid "Protected system font (read-only)"
+msgstr "Apsaugotas sistemos šriftas (tik skaitymui)"
+
+# Specimen Waterfall
+msgid "LIVE SPECIMEN WATERFALL"
+msgstr "TIESIOGINĖ PAVYZDŽIŲ KASKADA"
+
+msgid "Pangram"
+msgstr "Pangrama"
+
+msgid "Code"
+msgstr "Kodas"
+
+msgid "Click here to type custom preview text..."
+msgstr "Spustelėkite čia, kad įvestumėte savo peržiūros tekstą..."
+
+# Glyph Matrix
+msgid "GLYPH MATRIX"
+msgstr "GLIFŲ MATRICA"
+
+# Font Details
+msgid "FONT DETAILS"
+msgstr "ŠRIFTO INFORMACIJA"
+
+msgid "Style & Weight"
+msgstr "Stilius ir storis"
+
+msgid "Format"
+msgstr "Formatas"
+
+msgid "File Size"
+msgstr "Failo dydis"
+
+msgid "Location"
+msgstr "Vieta"
+
+# Font Weights
+msgid "Thin"
+msgstr "Labai plonas"
+
+msgid "ExtraLight"
+msgstr "Ypač lengvas"
+
+msgid "Light"
+msgstr "Lengvas"
+
+msgid "Regular"
+msgstr "Įprastas"
+
+msgid "Medium"
+msgstr "Vidutinis"
+
+msgid "SemiBold"
+msgstr "Pusiau storas"
+
+msgid "Bold"
+msgstr "Storas"
+
+msgid "Black"
+msgstr "Labai storas"
+
+# Font Engine Operations
+msgid "No font files selected."
+msgstr "Nepasirinkti jokie šriftų failai."
+
+msgid "Failed to create user fonts directory."
+msgstr "Nepavyko sukurti naudotojo šriftų katalogo."
+
+msgid "No supported font files (.ttf, .otf, .ttc, .woff2) were installed."
+msgstr "Nebuvo įdiegta jokių palaikomų šriftų failų (.ttf, .otf, .ttc, .woff2)."
+
+msgid "Installed {count} font file."
+msgstr "Įdiegtas {count} šrifto failas."
+
+msgid "Installed {count} font files."
+msgstr "Įdiegta šriftų failų: {count}."
+
+msgid "System fonts are read-only and cannot be deleted."
+msgstr "Sistemos šriftai yra tik skaitymui ir negali būti ištrinti."
+
+msgid "Font file no longer exists."
+msgstr "Šrifto failas nebeegzistuoja."
+
+msgid "Could not remove font file (permission denied)."
+msgstr "Nepavyko pašalinti šrifto failo (leidimas nesuteiktas)."
+
+msgid "Font removed and cache updated."
+msgstr "Šriftas pašalintas, o podėlis atnaujintas."
+
+# Global Menu — File
+msgid "File"
+msgstr "Failas"
+
+msgid "Add Font..."
+msgstr "Pridėti šriftą..."
+
+msgid "Refresh Fonts"
+msgstr "Atnaujinti šriftus"
+
+msgid "Quit"
+msgstr "Išeiti"
+
+# Global Menu — View
+msgid "View"
+msgstr "Rodinys"
+
+msgid "Show Sidebar"
+msgstr "Rodyti šoninę juostą"
+
+msgid "All Fonts"
+msgstr "Visi šriftai"
+
+msgid "Arabic Support"
+msgstr "Arabų kalbos palaikymas"
+
+msgid "Theme: System"
+msgstr "Tema: Sistema"
+
+msgid "Theme: Light"
+msgstr "Tema: Šviesi"
+
+msgid "Theme: Dark"
+msgstr "Tema: Tamsi"
+
+msgid "Theme: Live"
+msgstr "Tema: Gyvoji"
+
+# File Dialogs
+msgid "Font Files"
+msgstr "Šriftų failai"
+
+msgid "All Files"
+msgstr "Visi failai"
+
+msgid "Add Font Files"
+msgstr "Pridėti šriftų failus"

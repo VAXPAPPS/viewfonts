@@ -1,0 +1,229 @@
+# VAXP ViewFonts — Bengali (Bangladesh) Translation (bn_BD)
+msgid ""
+msgstr ""
+"Project-Id-Version: viewfonts 0.1.0\n"
+"Language: bn_BD\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "ViewFonts"
+msgstr "ViewFonts"
+
+# Header & Toolbar
+msgid "Search Fonts (Ctrl+F)"
+msgstr "ফন্ট খুঁজুন (Ctrl+F)"
+
+msgid "Refresh Fonts (Ctrl+R)"
+msgstr "ফন্ট রিফ্রেশ করুন (Ctrl+R)"
+
+msgid "Add Font"
+msgstr "ফন্ট যোগ করুন"
+
+msgid "Add Font Files (Ctrl+I)"
+msgstr "ফন্ট ফাইল যোগ করুন (Ctrl+I)"
+
+# Sidebar & Filters
+msgid "FONTS"
+msgstr "ফন্টসমূহ"
+
+msgid "All"
+msgstr "সব"
+
+msgid "User"
+msgstr "ব্যবহারকারী"
+
+msgid "Mono"
+msgstr "মনো"
+
+msgid "AR"
+msgstr "AR"
+
+msgid "Filter families..."
+msgstr "ফন্ট ফ্যামিলি ফিল্টার করুন..."
+
+msgid "{count} style"
+msgstr "{count}টি শৈলী"
+
+msgid "{count} styles"
+msgstr "{count}টি শৈলী"
+
+msgid "Scanning fonts..."
+msgstr "ফন্ট স্ক্যান করা হচ্ছে..."
+
+msgid "No matching fonts"
+msgstr "কোনো মিল থাকা ফন্ট নেই"
+
+# Empty State
+msgid "Scanning System Fonts..."
+msgstr "সিস্টেম ফন্ট স্ক্যান করা হচ্ছে..."
+
+msgid "Select a Font Family"
+msgstr "একটি ফন্ট ফ্যামিলি নির্বাচন করুন"
+
+msgid "Click Add Font in the top-right to install new .ttf, .otf, or .woff2 fonts."
+msgstr "নতুন .ttf, .otf, অথবা .woff2 ফন্ট ইনস্টল করতে উপরের ডানদিকে \"ফন্ট যোগ করুন\"-এ ক্লিক করুন।"
+
+# Hero Card & Badges
+msgid "User Installed"
+msgstr "ব্যবহারকারী কর্তৃক ইনস্টলকৃত"
+
+msgid "System Font"
+msgstr "সিস্টেম ফন্ট"
+
+msgid "Monospace"
+msgstr "মনোস্পেস"
+
+msgid "Arabic"
+msgstr "আরবি"
+
+msgid "Remove this font file permanently?"
+msgstr "এই ফন্ট ফাইলটি স্থায়ীভাবে মুছে ফেলবেন?"
+
+msgid "Confirm Delete"
+msgstr "মুছে ফেলা নিশ্চিত করুন"
+
+msgid "Cancel"
+msgstr "বাতিল"
+
+msgid "Delete Font"
+msgstr "ফন্ট মুছুন"
+
+msgid "Protected system font (read-only)"
+msgstr "সুরক্ষিত সিস্টেম ফন্ট (শুধুমাত্র পাঠযোগ্য)"
+
+# Specimen Waterfall
+msgid "LIVE SPECIMEN WATERFALL"
+msgstr "লাইভ নমুনা জলপ্রপাত"
+
+msgid "Pangram"
+msgstr "প্যানগ্রাম"
+
+msgid "Code"
+msgstr "কোড"
+
+msgid "Click here to type custom preview text..."
+msgstr "কাস্টম প্রাকদর্শন লেখা টাইপ করতে এখানে ক্লিক করুন..."
+
+# Glyph Matrix
+msgid "GLYPH MATRIX"
+msgstr "গ্লিফ ম্যাট্রিক্স"
+
+# Font Details
+msgid "FONT DETAILS"
+msgstr "ফন্টের বিবরণ"
+
+msgid "Style & Weight"
+msgstr "শৈলী ও ওজন"
+
+msgid "Format"
+msgstr "ফরম্যাট"
+
+msgid "File Size"
+msgstr "ফাইলের আকার"
+
+msgid "Location"
+msgstr "অবস্থান"
+
+# Font Weights
+msgid "Thin"
+msgstr "খুব সরু"
+
+msgid "ExtraLight"
+msgstr "অতিরিক্ত হালকা"
+
+msgid "Light"
+msgstr "হালকা"
+
+msgid "Regular"
+msgstr "স্বাভাবিক"
+
+msgid "Medium"
+msgstr "মাঝারি"
+
+msgid "SemiBold"
+msgstr "অর্ধ-গাঢ়"
+
+msgid "Bold"
+msgstr "গাঢ়"
+
+msgid "Black"
+msgstr "অতি গাঢ়"
+
+# Font Engine Operations
+msgid "No font files selected."
+msgstr "কোনো ফন্ট ফাইল নির্বাচন করা হয়নি।"
+
+msgid "Failed to create user fonts directory."
+msgstr "ব্যবহারকারীর ফন্ট ডিরেক্টরি তৈরি করতে ব্যর্থ।"
+
+msgid "No supported font files (.ttf, .otf, .ttc, .woff2) were installed."
+msgstr "কোনো সমর্থিত ফন্ট ফাইল (.ttf, .otf, .ttc, .woff2) ইনস্টল করা হয়নি।"
+
+msgid "Installed {count} font file."
+msgstr "{count}টি ফন্ট ফাইল ইনস্টল করা হয়েছে।"
+
+msgid "Installed {count} font files."
+msgstr "{count}টি ফন্ট ফাইল ইনস্টল করা হয়েছে।"
+
+msgid "System fonts are read-only and cannot be deleted."
+msgstr "সিস্টেম ফন্ট শুধুমাত্র পাঠযোগ্য এবং মুছে ফেলা যায় না।"
+
+msgid "Font file no longer exists."
+msgstr "ফন্ট ফাইলটি আর বিদ্যমান নেই।"
+
+msgid "Could not remove font file (permission denied)."
+msgstr "ফন্ট ফাইল মুছে ফেলা যায়নি (অনুমতি প্রত্যাখ্যাত)।"
+
+msgid "Font removed and cache updated."
+msgstr "ফন্ট মুছে ফেলা হয়েছে এবং ক্যাশ হালনাগাদ হয়েছে।"
+
+# Global Menu — File
+msgid "File"
+msgstr "ফাইল"
+
+msgid "Add Font..."
+msgstr "ফন্ট যোগ করুন..."
+
+msgid "Refresh Fonts"
+msgstr "ফন্ট রিফ্রেশ করুন"
+
+msgid "Quit"
+msgstr "প্রস্থান"
+
+# Global Menu — View
+msgid "View"
+msgstr "দৃশ্য"
+
+msgid "Show Sidebar"
+msgstr "সাইডবার দেখান"
+
+msgid "All Fonts"
+msgstr "সব ফন্ট"
+
+msgid "Arabic Support"
+msgstr "আরবি সমর্থন"
+
+msgid "Theme: System"
+msgstr "থিম: সিস্টেম"
+
+msgid "Theme: Light"
+msgstr "থিম: হালকা"
+
+msgid "Theme: Dark"
+msgstr "থিম: গাঢ়"
+
+msgid "Theme: Live"
+msgstr "থিম: লাইভ"
+
+# File Dialogs
+msgid "Font Files"
+msgstr "ফন্ট ফাইল"
+
+msgid "All Files"
+msgstr "সব ফাইল"
+
+msgid "Add Font Files"
+msgstr "ফন্ট ফাইল যোগ করুন"

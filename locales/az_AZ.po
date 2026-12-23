@@ -1,0 +1,229 @@
+# VAXP ViewFonts — Azerbaijani (Azerbaijan) Translation (az_AZ)
+msgid ""
+msgstr ""
+"Project-Id-Version: viewfonts 0.1.0\n"
+"Language: az_AZ\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "ViewFonts"
+msgstr "ViewFonts"
+
+# Header & Toolbar
+msgid "Search Fonts (Ctrl+F)"
+msgstr "Şriftləri axtar (Ctrl+F)"
+
+msgid "Refresh Fonts (Ctrl+R)"
+msgstr "Şriftləri yenilə (Ctrl+R)"
+
+msgid "Add Font"
+msgstr "Şrift əlavə et"
+
+msgid "Add Font Files (Ctrl+I)"
+msgstr "Şrift faylları əlavə et (Ctrl+I)"
+
+# Sidebar & Filters
+msgid "FONTS"
+msgstr "ŞRİFTLƏR"
+
+msgid "All"
+msgstr "Hamısı"
+
+msgid "User"
+msgstr "İstifadəçi"
+
+msgid "Mono"
+msgstr "Mono"
+
+msgid "AR"
+msgstr "AR"
+
+msgid "Filter families..."
+msgstr "Ailələri süz..."
+
+msgid "{count} style"
+msgstr "{count} üslub"
+
+msgid "{count} styles"
+msgstr "{count} üslub"
+
+msgid "Scanning fonts..."
+msgstr "Şriftlər skan edilir..."
+
+msgid "No matching fonts"
+msgstr "Uyğun şrift yoxdur"
+
+# Empty State
+msgid "Scanning System Fonts..."
+msgstr "Sistem şriftləri skan edilir..."
+
+msgid "Select a Font Family"
+msgstr "Şrift ailəsi seçin"
+
+msgid "Click Add Font in the top-right to install new .ttf, .otf, or .woff2 fonts."
+msgstr "Yeni .ttf, .otf və ya .woff2 şriftlərini quraşdırmaq üçün yuxarı sağdakı \"Şrift əlavə et\" düyməsini klikləyin."
+
+# Hero Card & Badges
+msgid "User Installed"
+msgstr "İstifadəçi tərəfindən quraşdırılıb"
+
+msgid "System Font"
+msgstr "Sistem şrifti"
+
+msgid "Monospace"
+msgstr "Bərabərenli"
+
+msgid "Arabic"
+msgstr "Ərəb"
+
+msgid "Remove this font file permanently?"
+msgstr "Bu şrift faylı həmişəlik silinsin?"
+
+msgid "Confirm Delete"
+msgstr "Silməni təsdiqlə"
+
+msgid "Cancel"
+msgstr "Ləğv et"
+
+msgid "Delete Font"
+msgstr "Şrifti sil"
+
+msgid "Protected system font (read-only)"
+msgstr "Qorunan sistem şrifti (yalnız oxumaq üçün)"
+
+# Specimen Waterfall
+msgid "LIVE SPECIMEN WATERFALL"
+msgstr "CANLI NÜMUNƏ ŞƏLALƏSİ"
+
+msgid "Pangram"
+msgstr "Panqram"
+
+msgid "Code"
+msgstr "Kod"
+
+msgid "Click here to type custom preview text..."
+msgstr "Fərdi önizləmə mətni yazmaq üçün buraya klikləyin..."
+
+# Glyph Matrix
+msgid "GLYPH MATRIX"
+msgstr "QLİF MATRİSİ"
+
+# Font Details
+msgid "FONT DETAILS"
+msgstr "ŞRİFT TƏFƏRRÜATLARI"
+
+msgid "Style & Weight"
+msgstr "Üslub və qalınlıq"
+
+msgid "Format"
+msgstr "Format"
+
+msgid "File Size"
+msgstr "Fayl ölçüsü"
+
+msgid "Location"
+msgstr "Yer"
+
+# Font Weights
+msgid "Thin"
+msgstr "İncə"
+
+msgid "ExtraLight"
+msgstr "Çox yüngül"
+
+msgid "Light"
+msgstr "Yüngül"
+
+msgid "Regular"
+msgstr "Adi"
+
+msgid "Medium"
+msgstr "Orta"
+
+msgid "SemiBold"
+msgstr "Yarımqalın"
+
+msgid "Bold"
+msgstr "Qalın"
+
+msgid "Black"
+msgstr "Qara"
+
+# Font Engine Operations
+msgid "No font files selected."
+msgstr "Heç bir şrift faylı seçilməyib."
+
+msgid "Failed to create user fonts directory."
+msgstr "İstifadəçi şriftləri qovluğunu yaratmaq alınmadı."
+
+msgid "No supported font files (.ttf, .otf, .ttc, .woff2) were installed."
+msgstr "Dəstəklənən heç bir şrift faylı (.ttf, .otf, .ttc, .woff2) quraşdırılmadı."
+
+msgid "Installed {count} font file."
+msgstr "{count} şrift faylı quraşdırıldı."
+
+msgid "Installed {count} font files."
+msgstr "{count} şrift faylı quraşdırıldı."
+
+msgid "System fonts are read-only and cannot be deleted."
+msgstr "Sistem şriftləri yalnız oxumaq üçündür və silinə bilməz."
+
+msgid "Font file no longer exists."
+msgstr "Şrift faylı artıq mövcud deyil."
+
+msgid "Could not remove font file (permission denied)."
+msgstr "Şrift faylını silmək mümkün olmadı (icazə verilmədi)."
+
+msgid "Font removed and cache updated."
+msgstr "Şrift silindi və keş yeniləndi."
+
+# Global Menu — File
+msgid "File"
+msgstr "Fayl"
+
+msgid "Add Font..."
+msgstr "Şrift əlavə et..."
+
+msgid "Refresh Fonts"
+msgstr "Şriftləri yenilə"
+
+msgid "Quit"
+msgstr "Çıxış"
+
+# Global Menu — View
+msgid "View"
+msgstr "Görünüş"
+
+msgid "Show Sidebar"
+msgstr "Yan paneli göstər"
+
+msgid "All Fonts"
+msgstr "Bütün şriftlər"
+
+msgid "Arabic Support"
+msgstr "Ərəb dili dəstəyi"
+
+msgid "Theme: System"
+msgstr "Mövzu: Sistem"
+
+msgid "Theme: Light"
+msgstr "Mövzu: Açıq"
+
+msgid "Theme: Dark"
+msgstr "Mövzu: Tünd"
+
+msgid "Theme: Live"
+msgstr "Mövzu: Canlı"
+
+# File Dialogs
+msgid "Font Files"
+msgstr "Şrift faylları"
+
+msgid "All Files"
+msgstr "Bütün fayllar"
+
+msgid "Add Font Files"
+msgstr "Şrift faylları əlavə et"

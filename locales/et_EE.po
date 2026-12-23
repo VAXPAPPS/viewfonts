@@ -1,0 +1,229 @@
+# VAXP ViewFonts — Estonian Translation (et_EE)
+msgid ""
+msgstr ""
+"Project-Id-Version: viewfonts 0.1.0\n"
+"Language: et_EE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "ViewFonts"
+msgstr "ViewFonts"
+
+# Header & Toolbar
+msgid "Search Fonts (Ctrl+F)"
+msgstr "Otsi fonte (Ctrl+F)"
+
+msgid "Refresh Fonts (Ctrl+R)"
+msgstr "Värskenda fonte (Ctrl+R)"
+
+msgid "Add Font"
+msgstr "Lisa font"
+
+msgid "Add Font Files (Ctrl+I)"
+msgstr "Lisa fondifailid (Ctrl+I)"
+
+# Sidebar & Filters
+msgid "FONTS"
+msgstr "FONDID"
+
+msgid "All"
+msgstr "Kõik"
+
+msgid "User"
+msgstr "Kasutaja"
+
+msgid "Mono"
+msgstr "Mono"
+
+msgid "AR"
+msgstr "AR"
+
+msgid "Filter families..."
+msgstr "Filtreeri perekondi..."
+
+msgid "{count} style"
+msgstr "{count} stiil"
+
+msgid "{count} styles"
+msgstr "{count} stiili"
+
+msgid "Scanning fonts..."
+msgstr "Fontide skannimine..."
+
+msgid "No matching fonts"
+msgstr "Vastavaid fonte ei leitud"
+
+# Empty State
+msgid "Scanning System Fonts..."
+msgstr "Süsteemifontide skannimine..."
+
+msgid "Select a Font Family"
+msgstr "Vali fondiperekond"
+
+msgid "Click Add Font in the top-right to install new .ttf, .otf, or .woff2 fonts."
+msgstr "Uute .ttf-, .otf- või .woff2-fontide installimiseks klõpsa paremal ülanurgas nuppu Lisa font."
+
+# Hero Card & Badges
+msgid "User Installed"
+msgstr "Kasutaja installitud"
+
+msgid "System Font"
+msgstr "Süsteemifont"
+
+msgid "Monospace"
+msgstr "Püsisammuga"
+
+msgid "Arabic"
+msgstr "Araabia"
+
+msgid "Remove this font file permanently?"
+msgstr "Kas eemaldada see fondifail jäädavalt?"
+
+msgid "Confirm Delete"
+msgstr "Kinnita kustutamine"
+
+msgid "Cancel"
+msgstr "Loobu"
+
+msgid "Delete Font"
+msgstr "Kustuta font"
+
+msgid "Protected system font (read-only)"
+msgstr "Kaitstud süsteemifont (kirjutuskaitstud)"
+
+# Specimen Waterfall
+msgid "LIVE SPECIMEN WATERFALL"
+msgstr "REAALAJAS NÄIDISTE KASKAAD"
+
+msgid "Pangram"
+msgstr "Pangramm"
+
+msgid "Code"
+msgstr "Kood"
+
+msgid "Click here to type custom preview text..."
+msgstr "Kohandatud eelvaateteksti sisestamiseks klõpsa siia..."
+
+# Glyph Matrix
+msgid "GLYPH MATRIX"
+msgstr "GLÜÜFIDE MAATRIKS"
+
+# Font Details
+msgid "FONT DETAILS"
+msgstr "FONDI ÜKSIKASJAD"
+
+msgid "Style & Weight"
+msgstr "Stiil ja jämedus"
+
+msgid "Format"
+msgstr "Vorming"
+
+msgid "File Size"
+msgstr "Faili suurus"
+
+msgid "Location"
+msgstr "Asukoht"
+
+# Font Weights
+msgid "Thin"
+msgstr "Peenike"
+
+msgid "ExtraLight"
+msgstr "Ülikerge"
+
+msgid "Light"
+msgstr "Kerge"
+
+msgid "Regular"
+msgstr "Tavaline"
+
+msgid "Medium"
+msgstr "Keskmine"
+
+msgid "SemiBold"
+msgstr "Poolpaks"
+
+msgid "Bold"
+msgstr "Paks"
+
+msgid "Black"
+msgstr "Ülipaks"
+
+# Font Engine Operations
+msgid "No font files selected."
+msgstr "Ühtegi fondifaili pole valitud."
+
+msgid "Failed to create user fonts directory."
+msgstr "Kasutajafontide kataloogi loomine ebaõnnestus."
+
+msgid "No supported font files (.ttf, .otf, .ttc, .woff2) were installed."
+msgstr "Ühtegi toetatud fondifaili (.ttf, .otf, .ttc, .woff2) ei installitud."
+
+msgid "Installed {count} font file."
+msgstr "Installiti {count} fondifail."
+
+msgid "Installed {count} font files."
+msgstr "Installiti {count} fondifaili."
+
+msgid "System fonts are read-only and cannot be deleted."
+msgstr "Süsteemifondid on kirjutuskaitstud ja neid ei saa kustutada."
+
+msgid "Font file no longer exists."
+msgstr "Fondifaili ei ole enam olemas."
+
+msgid "Could not remove font file (permission denied)."
+msgstr "Fondifaili ei õnnestunud eemaldada (juurdepääs keelatud)."
+
+msgid "Font removed and cache updated."
+msgstr "Font on eemaldatud ja vahemälu värskendatud."
+
+# Global Menu — File
+msgid "File"
+msgstr "Fail"
+
+msgid "Add Font..."
+msgstr "Lisa font..."
+
+msgid "Refresh Fonts"
+msgstr "Värskenda fonte"
+
+msgid "Quit"
+msgstr "Välju"
+
+# Global Menu — View
+msgid "View"
+msgstr "Vaade"
+
+msgid "Show Sidebar"
+msgstr "Näita külgriba"
+
+msgid "All Fonts"
+msgstr "Kõik fondid"
+
+msgid "Arabic Support"
+msgstr "Araabia keele tugi"
+
+msgid "Theme: System"
+msgstr "Teema: Süsteem"
+
+msgid "Theme: Light"
+msgstr "Teema: Hele"
+
+msgid "Theme: Dark"
+msgstr "Teema: Tume"
+
+msgid "Theme: Live"
+msgstr "Teema: Reaalajas"
+
+# File Dialogs
+msgid "Font Files"
+msgstr "Fondifailid"
+
+msgid "All Files"
+msgstr "Kõik failid"
+
+msgid "Add Font Files"
+msgstr "Lisa fondifailid"

@@ -1,0 +1,229 @@
+# VAXP ViewFonts — Catalan (Spain) Translation (ca_ES)
+msgid ""
+msgstr ""
+"Project-Id-Version: viewfonts 0.1.0\n"
+"Language: ca_ES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "ViewFonts"
+msgstr "ViewFonts"
+
+# Header & Toolbar
+msgid "Search Fonts (Ctrl+F)"
+msgstr "Cerca tipus de lletra (Ctrl+F)"
+
+msgid "Refresh Fonts (Ctrl+R)"
+msgstr "Actualitza els tipus de lletra (Ctrl+R)"
+
+msgid "Add Font"
+msgstr "Afegeix tipus de lletra"
+
+msgid "Add Font Files (Ctrl+I)"
+msgstr "Afegeix fitxers de tipus de lletra (Ctrl+I)"
+
+# Sidebar & Filters
+msgid "FONTS"
+msgstr "TIPUS DE LLETRA"
+
+msgid "All"
+msgstr "Tots"
+
+msgid "User"
+msgstr "Usuari"
+
+msgid "Mono"
+msgstr "Mono"
+
+msgid "AR"
+msgstr "AR"
+
+msgid "Filter families..."
+msgstr "Filtra les famílies..."
+
+msgid "{count} style"
+msgstr "{count} estil"
+
+msgid "{count} styles"
+msgstr "{count} estils"
+
+msgid "Scanning fonts..."
+msgstr "S'estan cercant tipus de lletra..."
+
+msgid "No matching fonts"
+msgstr "Cap tipus de lletra coincident"
+
+# Empty State
+msgid "Scanning System Fonts..."
+msgstr "S'estan cercant els tipus de lletra del sistema..."
+
+msgid "Select a Font Family"
+msgstr "Seleccioneu una família tipogràfica"
+
+msgid "Click Add Font in the top-right to install new .ttf, .otf, or .woff2 fonts."
+msgstr "Feu clic a Afegeix tipus de lletra a la part superior dreta per instal·lar nous tipus .ttf, .otf o .woff2."
+
+# Hero Card & Badges
+msgid "User Installed"
+msgstr "Instal·lat per l'usuari"
+
+msgid "System Font"
+msgstr "Tipus de lletra del sistema"
+
+msgid "Monospace"
+msgstr "Monoespai"
+
+msgid "Arabic"
+msgstr "Àrab"
+
+msgid "Remove this font file permanently?"
+msgstr "Voleu eliminar aquest fitxer de tipus de lletra permanentment?"
+
+msgid "Confirm Delete"
+msgstr "Confirma l'eliminació"
+
+msgid "Cancel"
+msgstr "Cancel·la"
+
+msgid "Delete Font"
+msgstr "Elimina el tipus de lletra"
+
+msgid "Protected system font (read-only)"
+msgstr "Tipus de lletra del sistema protegit (només lectura)"
+
+# Specimen Waterfall
+msgid "LIVE SPECIMEN WATERFALL"
+msgstr "MOSTRA EN CASCADA EN DIRECTE"
+
+msgid "Pangram"
+msgstr "Pangrama"
+
+msgid "Code"
+msgstr "Codi"
+
+msgid "Click here to type custom preview text..."
+msgstr "Feu clic aquí per escriure un text de previsualització personalitzat..."
+
+# Glyph Matrix
+msgid "GLYPH MATRIX"
+msgstr "MATRIU DE GLIFS"
+
+# Font Details
+msgid "FONT DETAILS"
+msgstr "DETALLS DEL TIPUS DE LLETRA"
+
+msgid "Style & Weight"
+msgstr "Estil i pes"
+
+msgid "Format"
+msgstr "Format"
+
+msgid "File Size"
+msgstr "Mida del fitxer"
+
+msgid "Location"
+msgstr "Ubicació"
+
+# Font Weights
+msgid "Thin"
+msgstr "Fina"
+
+msgid "ExtraLight"
+msgstr "Extra fina"
+
+msgid "Light"
+msgstr "Lleugera"
+
+msgid "Regular"
+msgstr "Normal"
+
+msgid "Medium"
+msgstr "Mitjana"
+
+msgid "SemiBold"
+msgstr "Seminegreta"
+
+msgid "Bold"
+msgstr "Negreta"
+
+msgid "Black"
+msgstr "Ultra negreta"
+
+# Font Engine Operations
+msgid "No font files selected."
+msgstr "No s'ha seleccionat cap fitxer de tipus de lletra."
+
+msgid "Failed to create user fonts directory."
+msgstr "No s'ha pogut crear el directori de tipus de lletra de l'usuari."
+
+msgid "No supported font files (.ttf, .otf, .ttc, .woff2) were installed."
+msgstr "No s'ha instal·lat cap fitxer de tipus de lletra compatible (.ttf, .otf, .ttc, .woff2)."
+
+msgid "Installed {count} font file."
+msgstr "S'ha instal·lat {count} fitxer de tipus de lletra."
+
+msgid "Installed {count} font files."
+msgstr "S'han instal·lat {count} fitxers de tipus de lletra."
+
+msgid "System fonts are read-only and cannot be deleted."
+msgstr "Els tipus de lletra del sistema són de només lectura i no es poden eliminar."
+
+msgid "Font file no longer exists."
+msgstr "El fitxer de tipus de lletra ja no existeix."
+
+msgid "Could not remove font file (permission denied)."
+msgstr "No s'ha pogut eliminar el fitxer de tipus de lletra (permís denegat)."
+
+msgid "Font removed and cache updated."
+msgstr "S'ha eliminat el tipus de lletra i s'ha actualitzat la memòria cau."
+
+# Global Menu — File
+msgid "File"
+msgstr "Fitxer"
+
+msgid "Add Font..."
+msgstr "Afegeix tipus de lletra..."
+
+msgid "Refresh Fonts"
+msgstr "Actualitza els tipus de lletra"
+
+msgid "Quit"
+msgstr "Surt"
+
+# Global Menu — View
+msgid "View"
+msgstr "Visualitza"
+
+msgid "Show Sidebar"
+msgstr "Mostra la barra lateral"
+
+msgid "All Fonts"
+msgstr "Tots els tipus de lletra"
+
+msgid "Arabic Support"
+msgstr "Compatibilitat amb l'àrab"
+
+msgid "Theme: System"
+msgstr "Tema: Sistema"
+
+msgid "Theme: Light"
+msgstr "Tema: Clar"
+
+msgid "Theme: Dark"
+msgstr "Tema: Fosc"
+
+msgid "Theme: Live"
+msgstr "Tema: Viu"
+
+# File Dialogs
+msgid "Font Files"
+msgstr "Fitxers de tipus de lletra"
+
+msgid "All Files"
+msgstr "Tots els fitxers"
+
+msgid "Add Font Files"
+msgstr "Afegeix fitxers de tipus de lletra"

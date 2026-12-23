@@ -3,6 +3,7 @@
 ///        with automatic zenity / kdialog fallback.
 
 #include "core/native_file_dialog.hpp"
+#include "core/i18n.hpp"
 
 #include <atomic>
 #include <cstdio>
@@ -94,14 +95,16 @@ void appendFilterSpec(DBusMessageIter* filters_arr, const char* label,
 void appendFontFilters(DBusMessageIter* dict) {
     DBusMessageIter entry, var, arr;
     const char* key = "filters";
+    const std::string font_files_lbl = i18n::tr("Font Files");
+    const std::string all_files_lbl  = i18n::tr("All Files");
     dbus_message_iter_open_container(dict, DBUS_TYPE_DICT_ENTRY, nullptr, &entry);
     dbus_message_iter_append_basic(&entry, DBUS_TYPE_STRING, &key);
     dbus_message_iter_open_container(&entry, DBUS_TYPE_VARIANT, "a(sa(us))", &var);
     dbus_message_iter_open_container(&var, DBUS_TYPE_ARRAY, "(sa(us))", &arr);
-    appendFilterSpec(&arr, "Font Files", {
+    appendFilterSpec(&arr, font_files_lbl.c_str(), {
         "*.ttf", "*.TTF", "*.otf", "*.OTF", "*.ttc", "*.TTC", "*.otc", "*.woff", "*.woff2"
     });
-    appendFilterSpec(&arr, "All Files", {"*"});
+    appendFilterSpec(&arr, all_files_lbl.c_str(), {"*"});
     dbus_message_iter_close_container(&var, &arr);
     dbus_message_iter_close_container(&entry, &var);
     dbus_message_iter_close_container(dict, &entry);
@@ -155,7 +158,8 @@ bool tryXdgPortalOpen(std::vector<std::string>& out_paths) {
     }
 
     const char* parent_win = "";
-    const char* title = "Add Font Files";
+    const std::string title_str = i18n::tr("Add Font Files");
+    const char* title = title_str.c_str();
     DBusMessageIter args, opts;
     dbus_message_iter_init_append(msg, &args);
     dbus_message_iter_append_basic(&args, DBUS_TYPE_STRING, &parent_win);
@@ -271,19 +275,32 @@ std::vector<std::string> runCommandSplit(const std::string& cmd, char delim) {
     return out;
 }
 
+std::string shellSingleQuote(const std::string& s) {
+    std::string out = "'";
+    for (char c : s) {
+        if (c == '\'') out += "'\\''";
+        else out.push_back(c);
+    }
+    out.push_back('\'');
+    return out;
+}
+
 std::vector<std::string> runFallback() {
+    const std::string title = shellSingleQuote(i18n::tr("Add Font Files"));
+    const std::string f_fonts = i18n::tr("Font Files");
+    const std::string f_all   = i18n::tr("All Files");
     if (std::system("command -v zenity >/dev/null 2>&1") == 0) {
-        return runCommandSplit(
-            "zenity --file-selection --multiple --separator='|' --title='Add Font Files' "
-            "--file-filter='Font Files (*.ttf *.otf *.ttc *.woff2) | *.ttf *.TTF *.otf *.OTF *.ttc *.TTC *.otc *.woff *.woff2' "
-            "--file-filter='All Files | *' 2>/dev/null",
-            '|');
+        std::string cmd =
+            "zenity --file-selection --multiple --separator='|' --title=" + title +
+            " --file-filter=" + shellSingleQuote(f_fonts + " (*.ttf *.otf *.ttc *.woff2) | *.ttf *.TTF *.otf *.OTF *.ttc *.TTC *.otc *.woff *.woff2") +
+            " --file-filter=" + shellSingleQuote(f_all + " | *") + " 2>/dev/null";
+        return runCommandSplit(cmd, '|');
     }
     if (std::system("command -v kdialog >/dev/null 2>&1") == 0) {
-        return runCommandSplit(
-            "kdialog --getopenfilename --multiple --separate-output \"$HOME\" "
-            "'*.ttf *.otf *.ttc *.woff2 | Font Files' 2>/dev/null",
-            '\n');
+        std::string cmd =
+            "kdialog --getopenfilename --multiple --separate-output \"$HOME\" " +
+            shellSingleQuote("*.ttf *.otf *.ttc *.woff2 | " + f_fonts) + " 2>/dev/null";
+        return runCommandSplit(cmd, '\n');
     }
     return {};
 }

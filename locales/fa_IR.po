@@ -1,0 +1,229 @@
+# VAXP ViewFonts — Persian (Iran) Translation (fa_IR)
+msgid ""
+msgstr ""
+"Project-Id-Version: viewfonts 0.1.0\n"
+"Language: fa_IR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+# Application & Window
+msgid "ViewFonts"
+msgstr "ViewFonts"
+
+# Header & Toolbar
+msgid "Search Fonts (Ctrl+F)"
+msgstr "جستجوی قلم‌ها (Ctrl+F)"
+
+msgid "Refresh Fonts (Ctrl+R)"
+msgstr "بازخوانی قلم‌ها (Ctrl+R)"
+
+msgid "Add Font"
+msgstr "افزودن قلم"
+
+msgid "Add Font Files (Ctrl+I)"
+msgstr "افزودن پرونده‌های قلم (Ctrl+I)"
+
+# Sidebar & Filters
+msgid "FONTS"
+msgstr "قلم‌ها"
+
+msgid "All"
+msgstr "همه"
+
+msgid "User"
+msgstr "کاربر"
+
+msgid "Mono"
+msgstr "هم‌عرض"
+
+msgid "AR"
+msgstr "AR"
+
+msgid "Filter families..."
+msgstr "پالایش خانواده‌های قلم..."
+
+msgid "{count} style"
+msgstr "{count} سبک"
+
+msgid "{count} styles"
+msgstr "{count} سبک"
+
+msgid "Scanning fonts..."
+msgstr "در حال پویش قلم‌ها..."
+
+msgid "No matching fonts"
+msgstr "قلم منطبقی یافت نشد"
+
+# Empty State
+msgid "Scanning System Fonts..."
+msgstr "در حال پویش قلم‌های سیستم..."
+
+msgid "Select a Font Family"
+msgstr "یک خانواده قلم انتخاب کنید"
+
+msgid "Click Add Font in the top-right to install new .ttf, .otf, or .woff2 fonts."
+msgstr "برای نصب قلم‌های جدید .ttf، .otf یا .woff2 روی «افزودن قلم» در نوار بالا کلیک کنید."
+
+# Hero Card & Badges
+msgid "User Installed"
+msgstr "نصب‌شده توسط کاربر"
+
+msgid "System Font"
+msgstr "قلم سیستم"
+
+msgid "Monospace"
+msgstr "هم‌عرض"
+
+msgid "Arabic"
+msgstr "عربی"
+
+msgid "Remove this font file permanently?"
+msgstr "این پرونده قلم برای همیشه حذف شود؟"
+
+msgid "Confirm Delete"
+msgstr "تأیید حذف"
+
+msgid "Cancel"
+msgstr "انصراف"
+
+msgid "Delete Font"
+msgstr "حذف قلم"
+
+msgid "Protected system font (read-only)"
+msgstr "قلم محافظت‌شده سیستم (فقط خواندنی)"
+
+# Specimen Waterfall
+msgid "LIVE SPECIMEN WATERFALL"
+msgstr "پیش‌نمایش زنده اندازه‌ها"
+
+msgid "Pangram"
+msgstr "پانگرام"
+
+msgid "Code"
+msgstr "کد"
+
+msgid "Click here to type custom preview text..."
+msgstr "برای تایپ متن پیش‌نمایش دلخواه اینجا کلیک کنید..."
+
+# Glyph Matrix
+msgid "GLYPH MATRIX"
+msgstr "ماتریس گلیف‌ها"
+
+# Font Details
+msgid "FONT DETAILS"
+msgstr "جزئیات قلم"
+
+msgid "Style & Weight"
+msgstr "سبک و وزن"
+
+msgid "Format"
+msgstr "قالب"
+
+msgid "File Size"
+msgstr "اندازه پرونده"
+
+msgid "Location"
+msgstr "مکان"
+
+# Font Weights
+msgid "Thin"
+msgstr "نازک"
+
+msgid "ExtraLight"
+msgstr "بسیار سبک"
+
+msgid "Light"
+msgstr "سبک"
+
+msgid "Regular"
+msgstr "معمولی"
+
+msgid "Medium"
+msgstr "متوسط"
+
+msgid "SemiBold"
+msgstr "نیمه‌ضخیم"
+
+msgid "Bold"
+msgstr "ضخیم"
+
+msgid "Black"
+msgstr "سیاه"
+
+# Font Engine Operations
+msgid "No font files selected."
+msgstr "هیچ پرونده قلمی انتخاب نشده است."
+
+msgid "Failed to create user fonts directory."
+msgstr "ایجاد پوشه قلم‌های کاربر ناموفق بود."
+
+msgid "No supported font files (.ttf, .otf, .ttc, .woff2) were installed."
+msgstr "هیچ پرونده قلم پشتیبانی‌شده‌ای (.ttf, .otf, .ttc, .woff2) نصب نشد."
+
+msgid "Installed {count} font file."
+msgstr "{count} پرونده قلم نصب شد."
+
+msgid "Installed {count} font files."
+msgstr "{count} پرونده قلم نصب شد."
+
+msgid "System fonts are read-only and cannot be deleted."
+msgstr "قلم‌های سیستم فقط خواندنی هستند و قابل حذف نیستند."
+
+msgid "Font file no longer exists."
+msgstr "پرونده قلم دیگر وجود ندارد."
+
+msgid "Could not remove font file (permission denied)."
+msgstr "حذف پرونده قلم ممکن نشد (دسترسی رد شد)."
+
+msgid "Font removed and cache updated."
+msgstr "قلم حذف شد و حافظه پنهان به‌روزرسانی شد."
+
+# Global Menu — File
+msgid "File"
+msgstr "پرونده"
+
+msgid "Add Font..."
+msgstr "افزودن قلم..."
+
+msgid "Refresh Fonts"
+msgstr "بازخوانی قلم‌ها"
+
+msgid "Quit"
+msgstr "خروج"
+
+# Global Menu — View
+msgid "View"
+msgstr "نما"
+
+msgid "Show Sidebar"
+msgstr "نمایش نوار کناری"
+
+msgid "All Fonts"
+msgstr "همه قلم‌ها"
+
+msgid "Arabic Support"
+msgstr "پشتیبانی از عربی"
+
+msgid "Theme: System"
+msgstr "پوسته: سیستم"
+
+msgid "Theme: Light"
+msgstr "پوسته: روشن"
+
+msgid "Theme: Dark"
+msgstr "پوسته: تیره"
+
+msgid "Theme: Live"
+msgstr "پوسته: زنده"
+
+# File Dialogs
+msgid "Font Files"
+msgstr "پرونده‌های قلم"
+
+msgid "All Files"
+msgstr "همه پرونده‌ها"
+
+msgid "Add Font Files"
+msgstr "افزودن پرونده‌های قلم"

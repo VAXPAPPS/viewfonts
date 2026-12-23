@@ -1,0 +1,229 @@
+# VAXP ViewFonts — German (Germany) Translation (de_DE)
+msgid ""
+msgstr ""
+"Project-Id-Version: viewfonts 0.1.0\n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "ViewFonts"
+msgstr "ViewFonts"
+
+# Header & Toolbar
+msgid "Search Fonts (Ctrl+F)"
+msgstr "Schriften suchen (Ctrl+F)"
+
+msgid "Refresh Fonts (Ctrl+R)"
+msgstr "Schriften aktualisieren (Ctrl+R)"
+
+msgid "Add Font"
+msgstr "Schrift hinzufügen"
+
+msgid "Add Font Files (Ctrl+I)"
+msgstr "Schriftdateien hinzufügen (Ctrl+I)"
+
+# Sidebar & Filters
+msgid "FONTS"
+msgstr "SCHRIFTEN"
+
+msgid "All"
+msgstr "Alle"
+
+msgid "User"
+msgstr "Benutzer"
+
+msgid "Mono"
+msgstr "Mono"
+
+msgid "AR"
+msgstr "AR"
+
+msgid "Filter families..."
+msgstr "Familien filtern..."
+
+msgid "{count} style"
+msgstr "{count} Schnitt"
+
+msgid "{count} styles"
+msgstr "{count} Schnitte"
+
+msgid "Scanning fonts..."
+msgstr "Schriften werden gesucht..."
+
+msgid "No matching fonts"
+msgstr "Keine passenden Schriften"
+
+# Empty State
+msgid "Scanning System Fonts..."
+msgstr "Systemschriften werden durchsucht..."
+
+msgid "Select a Font Family"
+msgstr "Schriftfamilie auswählen"
+
+msgid "Click Add Font in the top-right to install new .ttf, .otf, or .woff2 fonts."
+msgstr "Klicken Sie oben rechts auf „Schrift hinzufügen“, um neue .ttf-, .otf- oder .woff2-Schriften zu installieren."
+
+# Hero Card & Badges
+msgid "User Installed"
+msgstr "Vom Benutzer installiert"
+
+msgid "System Font"
+msgstr "Systemschrift"
+
+msgid "Monospace"
+msgstr "Dicktengleich"
+
+msgid "Arabic"
+msgstr "Arabisch"
+
+msgid "Remove this font file permanently?"
+msgstr "Diese Schriftdatei dauerhaft entfernen?"
+
+msgid "Confirm Delete"
+msgstr "Löschen bestätigen"
+
+msgid "Cancel"
+msgstr "Abbrechen"
+
+msgid "Delete Font"
+msgstr "Schrift löschen"
+
+msgid "Protected system font (read-only)"
+msgstr "Geschützte Systemschrift (schreibgeschützt)"
+
+# Specimen Waterfall
+msgid "LIVE SPECIMEN WATERFALL"
+msgstr "LIVE-SCHRIFTPROBE (GRÖSSENKASKADE)"
+
+msgid "Pangram"
+msgstr "Pangramm"
+
+msgid "Code"
+msgstr "Code"
+
+msgid "Click here to type custom preview text..."
+msgstr "Hier klicken, um eigenen Vorschautext einzugeben..."
+
+# Glyph Matrix
+msgid "GLYPH MATRIX"
+msgstr "GLYPHENMATRIX"
+
+# Font Details
+msgid "FONT DETAILS"
+msgstr "SCHRIFTDETAILS"
+
+msgid "Style & Weight"
+msgstr "Stil & Stärke"
+
+msgid "Format"
+msgstr "Format"
+
+msgid "File Size"
+msgstr "Dateigröße"
+
+msgid "Location"
+msgstr "Speicherort"
+
+# Font Weights
+msgid "Thin"
+msgstr "Dünn"
+
+msgid "ExtraLight"
+msgstr "Extraleicht"
+
+msgid "Light"
+msgstr "Leicht"
+
+msgid "Regular"
+msgstr "Normal"
+
+msgid "Medium"
+msgstr "Mittel"
+
+msgid "SemiBold"
+msgstr "Halbfett"
+
+msgid "Bold"
+msgstr "Fett"
+
+msgid "Black"
+msgstr "Tiefschwarz"
+
+# Font Engine Operations
+msgid "No font files selected."
+msgstr "Keine Schriftdateien ausgewählt."
+
+msgid "Failed to create user fonts directory."
+msgstr "Benutzer-Schriftverzeichnis konnte nicht erstellt werden."
+
+msgid "No supported font files (.ttf, .otf, .ttc, .woff2) were installed."
+msgstr "Es wurden keine unterstützten Schriftdateien (.ttf, .otf, .ttc, .woff2) installiert."
+
+msgid "Installed {count} font file."
+msgstr "{count} Schriftdatei installiert."
+
+msgid "Installed {count} font files."
+msgstr "{count} Schriftdateien installiert."
+
+msgid "System fonts are read-only and cannot be deleted."
+msgstr "Systemschriften sind schreibgeschützt und können nicht gelöscht werden."
+
+msgid "Font file no longer exists."
+msgstr "Die Schriftdatei existiert nicht mehr."
+
+msgid "Could not remove font file (permission denied)."
+msgstr "Schriftdatei konnte nicht entfernt werden (Zugriff verweigert)."
+
+msgid "Font removed and cache updated."
+msgstr "Schrift entfernt und Cache aktualisiert."
+
+# Global Menu — File
+msgid "File"
+msgstr "Datei"
+
+msgid "Add Font..."
+msgstr "Schrift hinzufügen..."
+
+msgid "Refresh Fonts"
+msgstr "Schriften aktualisieren"
+
+msgid "Quit"
+msgstr "Beenden"
+
+# Global Menu — View
+msgid "View"
+msgstr "Ansicht"
+
+msgid "Show Sidebar"
+msgstr "Seitenleiste anzeigen"
+
+msgid "All Fonts"
+msgstr "Alle Schriften"
+
+msgid "Arabic Support"
+msgstr "Arabische Unterstützung"
+
+msgid "Theme: System"
+msgstr "Design: System"
+
+msgid "Theme: Light"
+msgstr "Design: Hell"
+
+msgid "Theme: Dark"
+msgstr "Design: Dunkel"
+
+msgid "Theme: Live"
+msgstr "Design: Live"
+
+# File Dialogs
+msgid "Font Files"
+msgstr "Schriftdateien"
+
+msgid "All Files"
+msgstr "Alle Dateien"
+
+msgid "Add Font Files"
+msgstr "Schriftdateien hinzufügen"

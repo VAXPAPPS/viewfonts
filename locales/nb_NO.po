@@ -1,0 +1,229 @@
+# VAXP ViewFonts — Norwegian Bokmål Translation (nb_NO)
+msgid ""
+msgstr ""
+"Project-Id-Version: viewfonts 0.1.0\n"
+"Language: nb_NO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "ViewFonts"
+msgstr "ViewFonts"
+
+# Header & Toolbar
+msgid "Search Fonts (Ctrl+F)"
+msgstr "Søk i skrifter (Ctrl+F)"
+
+msgid "Refresh Fonts (Ctrl+R)"
+msgstr "Oppdater skrifter (Ctrl+R)"
+
+msgid "Add Font"
+msgstr "Legg til skrift"
+
+msgid "Add Font Files (Ctrl+I)"
+msgstr "Legg til skriftfiler (Ctrl+I)"
+
+# Sidebar & Filters
+msgid "FONTS"
+msgstr "SKRIFTER"
+
+msgid "All"
+msgstr "Alle"
+
+msgid "User"
+msgstr "Bruker"
+
+msgid "Mono"
+msgstr "Mono"
+
+msgid "AR"
+msgstr "AR"
+
+msgid "Filter families..."
+msgstr "Filtrer familier..."
+
+msgid "{count} style"
+msgstr "{count} stil"
+
+msgid "{count} styles"
+msgstr "{count} stiler"
+
+msgid "Scanning fonts..."
+msgstr "Skanner skrifter..."
+
+msgid "No matching fonts"
+msgstr "Ingen samsvarende skrifter"
+
+# Empty State
+msgid "Scanning System Fonts..."
+msgstr "Skanner systemskrifter..."
+
+msgid "Select a Font Family"
+msgstr "Velg en skriftfamilie"
+
+msgid "Click Add Font in the top-right to install new .ttf, .otf, or .woff2 fonts."
+msgstr "Klikk på Legg til skrift øverst til høyre for å installere nye .ttf-, .otf- eller .woff2-skrifter."
+
+# Hero Card & Badges
+msgid "User Installed"
+msgstr "Brukerinstallert"
+
+msgid "System Font"
+msgstr "Systemskrift"
+
+msgid "Monospace"
+msgstr "Fast bredde"
+
+msgid "Arabic"
+msgstr "Arabisk"
+
+msgid "Remove this font file permanently?"
+msgstr "Fjerne denne skriftfilen permanent?"
+
+msgid "Confirm Delete"
+msgstr "Bekreft sletting"
+
+msgid "Cancel"
+msgstr "Avbryt"
+
+msgid "Delete Font"
+msgstr "Slett skrift"
+
+msgid "Protected system font (read-only)"
+msgstr "Beskyttet systemskrift (skrivebeskyttet)"
+
+# Specimen Waterfall
+msgid "LIVE SPECIMEN WATERFALL"
+msgstr "DIREKTE SKRIFTPRØVE"
+
+msgid "Pangram"
+msgstr "Pangram"
+
+msgid "Code"
+msgstr "Kode"
+
+msgid "Click here to type custom preview text..."
+msgstr "Klikk her for å skrive inn egen forhåndsvisningstekst..."
+
+# Glyph Matrix
+msgid "GLYPH MATRIX"
+msgstr "GLYFTABELL"
+
+# Font Details
+msgid "FONT DETAILS"
+msgstr "SKRIFTDETALJER"
+
+msgid "Style & Weight"
+msgstr "Stil og vekt"
+
+msgid "Format"
+msgstr "Format"
+
+msgid "File Size"
+msgstr "Filstørrelse"
+
+msgid "Location"
+msgstr "Plassering"
+
+# Font Weights
+msgid "Thin"
+msgstr "Tynn"
+
+msgid "ExtraLight"
+msgstr "Ekstra lett"
+
+msgid "Light"
+msgstr "Lett"
+
+msgid "Regular"
+msgstr "Vanlig"
+
+msgid "Medium"
+msgstr "Medium"
+
+msgid "SemiBold"
+msgstr "Halvfet"
+
+msgid "Bold"
+msgstr "Fet"
+
+msgid "Black"
+msgstr "Svart"
+
+# Font Engine Operations
+msgid "No font files selected."
+msgstr "Ingen skriftfiler valgt."
+
+msgid "Failed to create user fonts directory."
+msgstr "Kunne ikke opprette mappe for brukerskrifter."
+
+msgid "No supported font files (.ttf, .otf, .ttc, .woff2) were installed."
+msgstr "Ingen støttede skriftfiler (.ttf, .otf, .ttc, .woff2) ble installert."
+
+msgid "Installed {count} font file."
+msgstr "Installerte {count} skriftfil."
+
+msgid "Installed {count} font files."
+msgstr "Installerte {count} skriftfiler."
+
+msgid "System fonts are read-only and cannot be deleted."
+msgstr "Systemskrifter er skrivebeskyttede og kan ikke slettes."
+
+msgid "Font file no longer exists."
+msgstr "Skriftfilen finnes ikke lenger."
+
+msgid "Could not remove font file (permission denied)."
+msgstr "Kunne ikke fjerne skriftfilen (tilgang nektet)."
+
+msgid "Font removed and cache updated."
+msgstr "Skrift fjernet og hurtigbuffer oppdatert."
+
+# Global Menu — File
+msgid "File"
+msgstr "Fil"
+
+msgid "Add Font..."
+msgstr "Legg til skrift..."
+
+msgid "Refresh Fonts"
+msgstr "Oppdater skrifter"
+
+msgid "Quit"
+msgstr "Avslutt"
+
+# Global Menu — View
+msgid "View"
+msgstr "Vis"
+
+msgid "Show Sidebar"
+msgstr "Vis sidepanel"
+
+msgid "All Fonts"
+msgstr "Alle skrifter"
+
+msgid "Arabic Support"
+msgstr "Arabisk støtte"
+
+msgid "Theme: System"
+msgstr "Tema: System"
+
+msgid "Theme: Light"
+msgstr "Tema: Lyst"
+
+msgid "Theme: Dark"
+msgstr "Tema: Mørkt"
+
+msgid "Theme: Live"
+msgstr "Tema: Live"
+
+# File Dialogs
+msgid "Font Files"
+msgstr "Skriftfiler"
+
+msgid "All Files"
+msgstr "Alle filer"
+
+msgid "Add Font Files"
+msgstr "Legg til skriftfiler"

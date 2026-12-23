@@ -1,0 +1,229 @@
+# VAXP ViewFonts — Filipino (Philippines) Translation (fil_PH)
+msgid ""
+msgstr ""
+"Project-Id-Version: viewfonts 0.1.0\n"
+"Language: fil_PH\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+# Application & Window
+msgid "ViewFonts"
+msgstr "ViewFonts"
+
+# Header & Toolbar
+msgid "Search Fonts (Ctrl+F)"
+msgstr "Maghanap ng Font (Ctrl+F)"
+
+msgid "Refresh Fonts (Ctrl+R)"
+msgstr "I-refresh ang mga Font (Ctrl+R)"
+
+msgid "Add Font"
+msgstr "Magdagdag ng Font"
+
+msgid "Add Font Files (Ctrl+I)"
+msgstr "Magdagdag ng mga File ng Font (Ctrl+I)"
+
+# Sidebar & Filters
+msgid "FONTS"
+msgstr "MGA FONT"
+
+msgid "All"
+msgstr "Lahat"
+
+msgid "User"
+msgstr "User"
+
+msgid "Mono"
+msgstr "Mono"
+
+msgid "AR"
+msgstr "AR"
+
+msgid "Filter families..."
+msgstr "Salain ang mga pamilya..."
+
+msgid "{count} style"
+msgstr "{count} istilo"
+
+msgid "{count} styles"
+msgstr "{count} na istilo"
+
+msgid "Scanning fonts..."
+msgstr "Sini-scan ang mga font..."
+
+msgid "No matching fonts"
+msgstr "Walang tumutugmang font"
+
+# Empty State
+msgid "Scanning System Fonts..."
+msgstr "Sini-scan ang mga Font ng Sistema..."
+
+msgid "Select a Font Family"
+msgstr "Pumili ng Pamilya ng Font"
+
+msgid "Click Add Font in the top-right to install new .ttf, .otf, or .woff2 fonts."
+msgstr "I-click ang Magdagdag ng Font sa kanang itaas upang mag-install ng mga bagong .ttf, .otf, o .woff2 na font."
+
+# Hero Card & Badges
+msgid "User Installed"
+msgstr "In-install ng User"
+
+msgid "System Font"
+msgstr "Font ng Sistema"
+
+msgid "Monospace"
+msgstr "Monospace"
+
+msgid "Arabic"
+msgstr "Arabic"
+
+msgid "Remove this font file permanently?"
+msgstr "Permanenteng alisin ang file ng font na ito?"
+
+msgid "Confirm Delete"
+msgstr "Kumpirmahin ang Pagtanggal"
+
+msgid "Cancel"
+msgstr "Kanselahin"
+
+msgid "Delete Font"
+msgstr "Tanggalin ang Font"
+
+msgid "Protected system font (read-only)"
+msgstr "Protektadong font ng sistema (read-only)"
+
+# Specimen Waterfall
+msgid "LIVE SPECIMEN WATERFALL"
+msgstr "LIVE NA SPECIMEN WATERFALL"
+
+msgid "Pangram"
+msgstr "Pangram"
+
+msgid "Code"
+msgstr "Code"
+
+msgid "Click here to type custom preview text..."
+msgstr "Mag-click dito upang mag-type ng custom na tekstong paunang tingin..."
+
+# Glyph Matrix
+msgid "GLYPH MATRIX"
+msgstr "GLYPH MATRIX"
+
+# Font Details
+msgid "FONT DETAILS"
+msgstr "MGA DETALYE NG FONT"
+
+msgid "Style & Weight"
+msgstr "Istilo at Kapal"
+
+msgid "Format"
+msgstr "Format"
+
+msgid "File Size"
+msgstr "Laki ng File"
+
+msgid "Location"
+msgstr "Lokasyon"
+
+# Font Weights
+msgid "Thin"
+msgstr "Manipis"
+
+msgid "ExtraLight"
+msgstr "Napakanipis"
+
+msgid "Light"
+msgstr "Magaan"
+
+msgid "Regular"
+msgstr "Regular"
+
+msgid "Medium"
+msgstr "Katamtaman"
+
+msgid "SemiBold"
+msgstr "Medyo Makapal"
+
+msgid "Bold"
+msgstr "Makapal"
+
+msgid "Black"
+msgstr "Napakakapal"
+
+# Font Engine Operations
+msgid "No font files selected."
+msgstr "Walang napiling file ng font."
+
+msgid "Failed to create user fonts directory."
+msgstr "Hindi nagawang gumawa ng direktoryo ng font ng user."
+
+msgid "No supported font files (.ttf, .otf, .ttc, .woff2) were installed."
+msgstr "Walang na-install na sinusuportahang file ng font (.ttf, .otf, .ttc, .woff2)."
+
+msgid "Installed {count} font file."
+msgstr "Na-install ang {count} file ng font."
+
+msgid "Installed {count} font files."
+msgstr "Na-install ang {count} na file ng font."
+
+msgid "System fonts are read-only and cannot be deleted."
+msgstr "Ang mga font ng sistema ay read-only at hindi maaaring tanggalin."
+
+msgid "Font file no longer exists."
+msgstr "Wala na ang file ng font."
+
+msgid "Could not remove font file (permission denied)."
+msgstr "Hindi maalis ang file ng font (tinanggihan ang pahintulot)."
+
+msgid "Font removed and cache updated."
+msgstr "Naalis na ang font at na-update ang cache."
+
+# Global Menu — File
+msgid "File"
+msgstr "File"
+
+msgid "Add Font..."
+msgstr "Magdagdag ng Font..."
+
+msgid "Refresh Fonts"
+msgstr "I-refresh ang mga Font"
+
+msgid "Quit"
+msgstr "Isara"
+
+# Global Menu — View
+msgid "View"
+msgstr "Tingnan"
+
+msgid "Show Sidebar"
+msgstr "Ipakita ang Sidebar"
+
+msgid "All Fonts"
+msgstr "Lahat ng Font"
+
+msgid "Arabic Support"
+msgstr "Suporta sa Arabic"
+
+msgid "Theme: System"
+msgstr "Tema: Sistema"
+
+msgid "Theme: Light"
+msgstr "Tema: Maliwanag"
+
+msgid "Theme: Dark"
+msgstr "Tema: Madilim"
+
+msgid "Theme: Live"
+msgstr "Tema: Live"
+
+# File Dialogs
+msgid "Font Files"
+msgstr "Mga File ng Font"
+
+msgid "All Files"
+msgstr "Lahat ng File"
+
+msgid "Add Font Files"
+msgstr "Magdagdag ng mga File ng Font"

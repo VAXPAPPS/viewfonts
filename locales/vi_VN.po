@@ -1,0 +1,229 @@
+# VAXP ViewFonts — Vietnamese (Vietnam) Translation (vi_VN)
+msgid ""
+msgstr ""
+"Project-Id-Version: viewfonts 0.1.0\n"
+"Language: vi_VN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+# Application & Window
+msgid "ViewFonts"
+msgstr "ViewFonts"
+
+# Header & Toolbar
+msgid "Search Fonts (Ctrl+F)"
+msgstr "Tìm kiếm phông chữ (Ctrl+F)"
+
+msgid "Refresh Fonts (Ctrl+R)"
+msgstr "Làm mới phông chữ (Ctrl+R)"
+
+msgid "Add Font"
+msgstr "Thêm phông chữ"
+
+msgid "Add Font Files (Ctrl+I)"
+msgstr "Thêm tệp phông chữ (Ctrl+I)"
+
+# Sidebar & Filters
+msgid "FONTS"
+msgstr "PHÔNG CHỮ"
+
+msgid "All"
+msgstr "Tất cả"
+
+msgid "User"
+msgstr "Người dùng"
+
+msgid "Mono"
+msgstr "Đơn cách"
+
+msgid "AR"
+msgstr "AR"
+
+msgid "Filter families..."
+msgstr "Lọc họ phông..."
+
+msgid "{count} style"
+msgstr "{count} kiểu"
+
+msgid "{count} styles"
+msgstr "{count} kiểu"
+
+msgid "Scanning fonts..."
+msgstr "Đang quét phông chữ..."
+
+msgid "No matching fonts"
+msgstr "Không có phông chữ phù hợp"
+
+# Empty State
+msgid "Scanning System Fonts..."
+msgstr "Đang quét phông chữ hệ thống..."
+
+msgid "Select a Font Family"
+msgstr "Chọn một họ phông chữ"
+
+msgid "Click Add Font in the top-right to install new .ttf, .otf, or .woff2 fonts."
+msgstr "Nhấp Thêm phông chữ ở góc trên bên phải để cài đặt phông chữ .ttf, .otf hoặc .woff2 mới."
+
+# Hero Card & Badges
+msgid "User Installed"
+msgstr "Người dùng cài đặt"
+
+msgid "System Font"
+msgstr "Phông hệ thống"
+
+msgid "Monospace"
+msgstr "Đơn cách"
+
+msgid "Arabic"
+msgstr "Tiếng Ả Rập"
+
+msgid "Remove this font file permanently?"
+msgstr "Xóa vĩnh viễn tệp phông chữ này?"
+
+msgid "Confirm Delete"
+msgstr "Xác nhận xóa"
+
+msgid "Cancel"
+msgstr "Hủy"
+
+msgid "Delete Font"
+msgstr "Xóa phông chữ"
+
+msgid "Protected system font (read-only)"
+msgstr "Phông hệ thống được bảo vệ (chỉ đọc)"
+
+# Specimen Waterfall
+msgid "LIVE SPECIMEN WATERFALL"
+msgstr "XEM TRƯỚC MẪU TRỰC TIẾP"
+
+msgid "Pangram"
+msgstr "Pangram"
+
+msgid "Code"
+msgstr "Mã nguồn"
+
+msgid "Click here to type custom preview text..."
+msgstr "Nhấp vào đây để nhập văn bản xem trước tùy chỉnh..."
+
+# Glyph Matrix
+msgid "GLYPH MATRIX"
+msgstr "BẢNG KÝ TỰ"
+
+# Font Details
+msgid "FONT DETAILS"
+msgstr "CHI TIẾT PHÔNG CHỮ"
+
+msgid "Style & Weight"
+msgstr "Kiểu & Độ đậm"
+
+msgid "Format"
+msgstr "Định dạng"
+
+msgid "File Size"
+msgstr "Kích thước tệp"
+
+msgid "Location"
+msgstr "Vị trí"
+
+# Font Weights
+msgid "Thin"
+msgstr "Thin (Mảnh)"
+
+msgid "ExtraLight"
+msgstr "ExtraLight (Siêu mảnh)"
+
+msgid "Light"
+msgstr "Light (Nhạt)"
+
+msgid "Regular"
+msgstr "Regular (Thường)"
+
+msgid "Medium"
+msgstr "Medium (Trung bình)"
+
+msgid "SemiBold"
+msgstr "SemiBold (Hơi đậm)"
+
+msgid "Bold"
+msgstr "Bold (Đậm)"
+
+msgid "Black"
+msgstr "Black (Siêu đậm)"
+
+# Font Engine Operations
+msgid "No font files selected."
+msgstr "Chưa chọn tệp phông chữ nào."
+
+msgid "Failed to create user fonts directory."
+msgstr "Không thể tạo thư mục phông chữ của người dùng."
+
+msgid "No supported font files (.ttf, .otf, .ttc, .woff2) were installed."
+msgstr "Không có tệp phông chữ được hỗ trợ (.ttf, .otf, .ttc, .woff2) nào được cài đặt."
+
+msgid "Installed {count} font file."
+msgstr "Đã cài đặt {count} tệp phông chữ."
+
+msgid "Installed {count} font files."
+msgstr "Đã cài đặt {count} tệp phông chữ."
+
+msgid "System fonts are read-only and cannot be deleted."
+msgstr "Phông chữ hệ thống ở chế độ chỉ đọc và không thể xóa."
+
+msgid "Font file no longer exists."
+msgstr "Tệp phông chữ không còn tồn tại."
+
+msgid "Could not remove font file (permission denied)."
+msgstr "Không thể xóa tệp phông chữ (bị từ chối quyền truy cập)."
+
+msgid "Font removed and cache updated."
+msgstr "Đã xóa phông chữ và cập nhật bộ nhớ đệm."
+
+# Global Menu — File
+msgid "File"
+msgstr "Tệp"
+
+msgid "Add Font..."
+msgstr "Thêm phông chữ..."
+
+msgid "Refresh Fonts"
+msgstr "Làm mới phông chữ"
+
+msgid "Quit"
+msgstr "Thoát"
+
+# Global Menu — View
+msgid "View"
+msgstr "Hiển thị"
+
+msgid "Show Sidebar"
+msgstr "Hiện thanh bên"
+
+msgid "All Fonts"
+msgstr "Tất cả phông chữ"
+
+msgid "Arabic Support"
+msgstr "Hỗ trợ tiếng Ả Rập"
+
+msgid "Theme: System"
+msgstr "Giao diện: Hệ thống"
+
+msgid "Theme: Light"
+msgstr "Giao diện: Sáng"
+
+msgid "Theme: Dark"
+msgstr "Giao diện: Tối"
+
+msgid "Theme: Live"
+msgstr "Giao diện: Trực tiếp"
+
+# File Dialogs
+msgid "Font Files"
+msgstr "Tệp phông chữ"
+
+msgid "All Files"
+msgstr "Tất cả tệp"
+
+msgid "Add Font Files"
+msgstr "Thêm tệp phông chữ"

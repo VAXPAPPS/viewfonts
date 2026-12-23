@@ -6,6 +6,7 @@
 #include "ui/font_canvas.hpp"
 #include "core/font_engine.hpp"
 #include "core/global_menu_exporter.hpp"
+#include "core/i18n.hpp"
 #include "core/native_file_dialog.hpp"
 
 #include "enki/animation/ticker.hpp"
@@ -48,12 +49,26 @@ std::string toLowerCopy(std::string s) {
     return s;
 }
 
-WidgetPtr makeEllipsisText(std::string str, TextStyle style, TextAlign align = TextAlign::Start) {
+WidgetPtr makeDirText(std::string s, TextStyle st, TextDirection dir) {
+    auto w = text(std::move(s), std::move(st));
+    w->text_direction = dir;
+    return w;
+}
+
+std::vector<WidgetPtr> maybeMirror(std::vector<WidgetPtr> items, bool rtl) {
+    if (rtl) std::reverse(items.begin(), items.end());
+    return items;
+}
+
+WidgetPtr makeEllipsisText(std::string str, TextStyle style,
+                           TextAlign align = TextAlign::Start,
+                           TextDirection dir = TextDirection::LTR) {
     auto t = std::make_shared<Text>(std::move(str), std::move(style));
-    t->max_lines  = 1;
-    t->overflow   = TextOverflow::Ellipsis;
-    t->soft_wrap  = false;
-    t->text_align = align;
+    t->max_lines      = 1;
+    t->overflow       = TextOverflow::Ellipsis;
+    t->soft_wrap      = false;
+    t->text_align     = align;
+    t->text_direction = dir;
     return t;
 }
 
@@ -76,15 +91,17 @@ class RenderSidebarSpring : public RenderBox {
 public:
     float progress_   = 1.0f;
     float full_width_ = 272.0f;
+    bool  rtl_        = false;
 
-    RenderSidebarSpring(float p, float fw) : progress_(p), full_width_(fw) {
+    RenderSidebarSpring(float p, float fw, bool rtl) : progress_(p), full_width_(fw), rtl_(rtl) {
         applyWidth();
     }
 
-    void update(float p, float fw) {
-        if (std::abs(progress_ - p) > 1e-4f || std::abs(full_width_ - fw) > 0.1f) {
+    void update(float p, float fw, bool rtl) {
+        if (std::abs(progress_ - p) > 1e-4f || std::abs(full_width_ - fw) > 0.1f || rtl_ != rtl) {
             progress_   = p;
             full_width_ = fw;
+            rtl_        = rtl;
             applyWidth();
             markNeedsLayout();
             markNeedsPaint();
@@ -106,7 +123,7 @@ public:
 
         const float p     = std::clamp(progress_, 0.0f, 1.08f);
         const float alpha = std::clamp(p * 1.15f, 0.0f, 1.0f);
-        const float dx    = (p - 1.0f) * 32.0f;
+        const float dx    = (rtl_ ? (1.0f - p) : (p - 1.0f)) * 32.0f;
         const float sc    = 0.93f + 0.07f * p;
 
         const Rect clip_rect{ctx.offset.x, ctx.offset.y, size_.width + 4.0f, size_.height};
@@ -145,17 +162,18 @@ class SidebarSpringWidget : public SingleChildRenderObjectWidget {
 public:
     float progress;
     float full_width;
+    bool  rtl;
 
-    SidebarSpringWidget(float p, float fw, WidgetPtr child)
+    SidebarSpringWidget(float p, float fw, bool is_rtl, WidgetPtr child)
         : SingleChildRenderObjectWidget(Key::string("vfonts_sidebar_spring"), std::move(child)),
-          progress(p), full_width(fw) {}
+          progress(p), full_width(fw), rtl(is_rtl) {}
 
     [[nodiscard]] std::string_view typeName() const override { return "SidebarSpringWidget"; }
     [[nodiscard]] std::unique_ptr<RenderObject> createRenderObject(BuildContext&) override {
-        return std::make_unique<RenderSidebarSpring>(progress, full_width);
+        return std::make_unique<RenderSidebarSpring>(progress, full_width, rtl);
     }
     void updateRenderObject(BuildContext&, RenderObject& ro) override {
-        static_cast<RenderSidebarSpring&>(ro).update(progress, full_width);
+        static_cast<RenderSidebarSpring&>(ro).update(progress, full_width, rtl);
     }
 };
 
@@ -245,6 +263,13 @@ public:
         last_tick_ = std::chrono::steady_clock::now();
 
         menu_exporter_.start(currentMenuState());
+
+        locale_slot_ = I18n::onLocaleChanged().connect([this](const Locale&) {
+            if (mounted()) {
+                menu_exporter_.sync_state(currentMenuState());
+                setState([] {});
+            }
+        });
 
         if (auto* plat = Platform::instance()) {
             text_slot_ = plat->onTextInput().connect([this](std::string_view utf8) {
@@ -392,6 +417,10 @@ public:
     }
 
     void dispose() override {
+        if (locale_slot_ != 0) {
+            I18n::onLocaleChanged().disconnect(locale_slot_);
+            locale_slot_ = 0;
+        }
         if (frame_cb_ != 0) {
             SchedulerBinding::instance().removeFrameCallback(frame_cb_);
             frame_cb_ = 0;
@@ -407,14 +436,16 @@ public:
     WidgetPtr build(BuildContext&) override {
         return themeBuilder([this](BuildContext&, const ThemeData& theme) -> WidgetPtr {
             const bool dark = theme.is_dark;
+            const bool rtl  = i18n::is_rtl();
+            const TextDirection dir = i18n::text_direction();
             const FontFamilyGroup* active_fam = currentFamily();
             const std::string active_name = active_fam ? active_fam->family : "";
 
             // ── Transparent Sovereign CSD Header ──
-            WidgetPtr leading = row({
+            WidgetPtr nav_group = row({
                 .align_items = Align::Center,
                 .gap = 10.0f,
-                .children = {
+                .children = maybeMirror({
                     // Sidebar toggle button — intentionally NO tooltip
                     gestureDetector({
                         .child = container({
@@ -429,12 +460,12 @@ public:
                         }),
                         .on_tap = [this]() { toggleSidebar(); },
                     }),
-                    text("ViewFonts", {
+                    makeDirText(i18n::tr("ViewFonts"), {
                         .color = theme.text,
                         .font_size = 14.0f,
                         .font_weight = FontWeight::Bold,
-                    }),
-                },
+                    }, dir),
+                }, rtl),
             });
 
             WidgetPtr search_btn = gestureDetector({
@@ -453,7 +484,7 @@ public:
                         .height = 28_px,
                         .child = gfx::searchGlyph(search_open_ ? theme.accent : theme.text, 13.5f),
                     }),
-                    "Search Fonts (Ctrl+F)",
+                    i18n::tr("Search Fonts (Ctrl+F)"),
                     transparentTooltipStyle(theme)),
                 .on_tap = [this]() { toggleSearch(); },
             });
@@ -469,7 +500,7 @@ public:
                         .height = 28_px,
                         .child = gfx::refreshGlyph(is_busy_ ? theme.accent : theme.text, 14.0f),
                     }),
-                    "Refresh Fonts (Ctrl+R)",
+                    i18n::tr("Refresh Fonts (Ctrl+R)"),
                     transparentTooltipStyle(theme)),
                 .on_tap = [this]() { reloadFontsAsync(); },
             });
@@ -485,36 +516,39 @@ public:
                         .child = row({
                             .align_items = Align::Center,
                             .gap = 6.0f,
-                            .children = {
+                            .children = maybeMirror({
                                 gfx::plusGlyph(0xFFFFFFFF, 11.5f),
-                                text("Add Font", {
+                                makeDirText(i18n::tr("Add Font"), {
                                     .color = 0xFFFFFFFF,
                                     .font_size = 12.0f,
                                     .font_weight = FontWeight::Bold,
-                                }),
-                            },
+                                }, dir),
+                            }, rtl),
                         }),
                     }),
-                    "Add Font Files (Ctrl+I)",
+                    i18n::tr("Add Font Files (Ctrl+I)"),
                     transparentTooltipStyle(theme)),
                 .on_tap = [this]() { triggerInstallDialog(); },
             });
 
-            WidgetPtr trailing = row({
+            WidgetPtr actions_group = row({
                 .align_items = Align::Center,
                 .gap = 8.0f,
-                .children = {search_btn, refresh_btn, install_btn},
+                .children = maybeMirror({search_btn, refresh_btn, install_btn}, rtl),
             });
+
+            WidgetPtr leading  = rtl ? actions_group : nav_group;
+            WidgetPtr trailing = rtl ? nav_group : actions_group;
 
             // ── Full-Window Ambient Typography Backdrop + Floating Island Split Body ──
             WidgetPtr sidebar_w = std::make_shared<SidebarSpringWidget>(
-                sidebar_pos_, 272.0f, buildFontSidebar(theme));
+                sidebar_pos_, 272.0f, rtl, buildFontSidebar(theme, rtl, dir));
 
             WidgetPtr detail_scroll = scrollView({
                 .child = container({
                     .width = StyleValue::percent(100.0f),
-                    .padding = StyleInsets::only(8.0f, 22.0f, 26.0f, 18.0f),
-                    .child = buildFontDetail(active_fam, theme),
+                    .padding = StyleInsets::only(8.0f, rtl ? 18.0f : 22.0f, 26.0f, rtl ? 22.0f : 18.0f),
+                    .child = buildFontDetail(active_fam, theme, rtl, dir),
                 }),
             });
 
@@ -525,7 +559,7 @@ public:
             WidgetPtr foreground = row({
                 .width = StyleValue::percent(100.0f),
                 .height = StyleValue::percent(100.0f),
-                .children = {sidebar_w, detail_w},
+                .children = maybeMirror({sidebar_w, detail_w}, rtl),
             });
 
             WidgetPtr body = Stack{
@@ -549,7 +583,7 @@ public:
                 .content = body,
                 .titlebar_leading = leading,
                 .titlebar_trailing = trailing,
-                .title = "ViewFonts",
+                .title = i18n::tr("ViewFonts"),
                 .border_color = dark ? 0x26FFFFFFu : 0x20000000u,
                 .background_color = theme.background,
                 .titlebar_background_color = Colors::Transparent,
@@ -563,12 +597,12 @@ public:
 private:
     // ── Floating Island Font Library Sidebar ──
 
-    WidgetPtr buildFontSidebar(const ThemeData& theme) {
+    WidgetPtr buildFontSidebar(const ThemeData& theme, bool rtl, TextDirection dir) {
         const bool dark = theme.is_dark;
         const Color island_bg = dark ? 0x56101520 : 0xBCFFFFFF;
         const Color island_bd = dark ? 0x1EFFFFFF : 0x1A000000;
 
-        auto makeFilterPill = [&](const char* label, int mode) -> WidgetPtr {
+        auto makeFilterPill = [&](std::string label, int mode) -> WidgetPtr {
             const bool active = (filter_mode_ == mode);
             return gestureDetector({
                 .child = container({
@@ -578,11 +612,11 @@ private:
                     .border_radius = BorderRadius::circular(8.0f),
                     .border = Border(active ? theme_colors::withAlpha(theme.accent, 0.45f) : Colors::Transparent, 1.0f),
                     .padding = StyleInsets::symmetric(4.0f, 8.0f),
-                    .child = text(label, {
+                    .child = makeDirText(std::move(label), {
                         .color = active ? theme.accent : theme.disabled_text,
                         .font_size = 11.0f,
                         .font_weight = active ? FontWeight::Bold : FontWeight::Medium,
-                    }),
+                    }, dir),
                 }),
                 .on_tap = [this, mode]() { setFilterMode(mode); },
             });
@@ -591,12 +625,12 @@ private:
         WidgetPtr filters_row = row({
             .gap = 5.0f,
             .width = StyleValue::percent(100.0f),
-            .children = {
-                makeFilterPill("All", 0),
-                makeFilterPill("User", 1),
-                makeFilterPill("Mono", 2),
-                makeFilterPill("AR", 3),
-            },
+            .children = maybeMirror({
+                makeFilterPill(i18n::tr("All"), 0),
+                makeFilterPill(i18n::tr("User"), 1),
+                makeFilterPill(i18n::tr("Mono"), 2),
+                makeFilterPill(i18n::tr("AR"), 3),
+            }, rtl),
         });
 
         std::vector<WidgetPtr> top_block;
@@ -604,18 +638,18 @@ private:
             .justify_content = Justify::SpaceBetween,
             .align_items = Align::Center,
             .width = StyleValue::percent(100.0f),
-            .children = {
-                text("FONTS", {
+            .children = maybeMirror({
+                makeDirText(i18n::tr("FONTS"), {
                     .color = theme.disabled_text,
                     .font_size = 10.5f,
                     .font_weight = FontWeight::Bold,
-                }),
+                }, dir),
                 text(std::to_string(filtered_indices_.size()) + " / " + std::to_string(all_fonts_.size()), {
                     .color = theme.disabled_text,
                     .font_size = 10.5f,
                     .font_weight = FontWeight::Bold,
                 }),
-            },
+            }, rtl),
         }));
         top_block.push_back(filters_row);
 
@@ -623,7 +657,7 @@ private:
             const bool focused = (input_focus_ == InputFocus::Search);
             const bool blink   = focused && (std::fmod(anim_time_, 1.0) < 0.55);
             std::string q_disp = search_query_.empty()
-                                     ? (focused ? "|" : "Filter families...")
+                                     ? (focused ? "|" : i18n::tr("Filter families..."))
                                      : (search_query_ + (blink ? "|" : ""));
             top_block.push_back(gestureDetector({
                 .child = container({
@@ -635,7 +669,7 @@ private:
                     .child = makeEllipsisText(q_disp, {
                         .color = search_query_.empty() ? theme.disabled_text : theme.text,
                         .font_size = 12.0f,
-                    }),
+                    }, rtl ? TextAlign::End : TextAlign::Start, dir),
                 }),
                 .on_tap = [this]() {
                     setState([this]() { input_focus_ = InputFocus::Search; });
@@ -660,9 +694,10 @@ private:
                                      ? theme_colors::withAlpha(theme.accent, dark ? 0.42f : 0.28f)
                                      : Colors::Transparent;
 
-            std::string sub = std::to_string(fam.faces.size()) +
-                              (fam.faces.size() == 1 ? " style" : " styles");
-            if (fam.has_user_face) sub += " • User";
+            std::string sub = fam.faces.size() == 1
+                ? i18n::tr("{count} style", {{"count", std::to_string(fam.faces.size())}})
+                : i18n::tr("{count} styles", {{"count", std::to_string(fam.faces.size())}});
+            if (fam.has_user_face) sub += " • " + i18n::tr("User");
 
             list_items.push_back(gestureDetector({
                 .child = container({
@@ -670,11 +705,11 @@ private:
                     .border_radius = BorderRadius::circular(10.0f),
                     .border = Border(row_bd, 1.0f),
                     .width = StyleValue::percent(100.0f),
-                    .padding = StyleInsets::only(7.0f, 10.0f, 7.0f, 6.0f),
+                    .padding = StyleInsets::only(7.0f, rtl ? 6.0f : 10.0f, 7.0f, rtl ? 10.0f : 6.0f),
                     .child = row({
                         .align_items = Align::Center,
                         .gap = 8.0f,
-                        .children = {
+                        .children = maybeMirror({
                             container({
                                 .color = active ? theme.accent : Colors::Transparent,
                                 .border_radius = BorderRadius::circular(2.0f),
@@ -690,15 +725,15 @@ private:
                                             .font_size = 13.5f,
                                             .font_weight = active ? FontWeight::Bold : FontWeight::Normal,
                                             .font_family = fam.family,
-                                        }),
+                                        }, rtl ? TextAlign::End : TextAlign::Start, TextDirection::LTR),
                                         makeEllipsisText(sub, {
                                             .color = fam.has_user_face ? theme.accent : theme.disabled_text,
                                             .font_size = 10.5f,
-                                        }),
+                                        }, rtl ? TextAlign::End : TextAlign::Start, dir),
                                     },
                                 }),
                             }),
-                        },
+                        }, rtl),
                     }),
                 }),
                 .on_tap = [this, pos, fam_idx]() { selectFontAt(pos, fam_idx); },
@@ -710,10 +745,10 @@ private:
                 .align = Alignment::Center,
                 .width = StyleValue::percent(100.0f),
                 .padding = StyleInsets::symmetric(28.0f, 10.0f),
-                .child = text(is_busy_ ? "Scanning fonts..." : "No matching fonts", {
+                .child = makeDirText(is_busy_ ? i18n::tr("Scanning fonts...") : i18n::tr("No matching fonts"), {
                     .color = theme.disabled_text,
                     .font_size = 12.5f,
-                }),
+                }, dir),
             }));
         }
 
@@ -732,7 +767,7 @@ private:
         return container({
             .width = StyleValue::point(272.0f),
             .height = StyleValue::percent(100.0f),
-            .padding = StyleInsets::only(4.0f, 4.0f, 12.0f, 10.0f),
+            .padding = StyleInsets::only(4.0f, rtl ? 10.0f : 4.0f, 12.0f, rtl ? 4.0f : 10.0f),
             .child = container({
                 .color = island_bg,
                 .border_radius = BorderRadius::circular(16.0f),
@@ -753,7 +788,7 @@ private:
 
     // ── Detail Typography Inspector ──
 
-    WidgetPtr buildFontDetail(const FontFamilyGroup* fam, const ThemeData& theme) {
+    WidgetPtr buildFontDetail(const FontFamilyGroup* fam, const ThemeData& theme, bool rtl, TextDirection dir) {
         const bool dark = theme.is_dark;
         const Color card_bg = dark ? 0x56101520 : 0xBEFFFFFF;
         const Color card_bd = dark ? 0x1EFFFFFF : 0x18000000;
@@ -769,11 +804,11 @@ private:
                 .border = Border(theme_colors::withAlpha(banner_c, 0.50f), 1.0f),
                 .width = StyleValue::percent(100.0f),
                 .padding = StyleInsets::symmetric(10.0f, 14.0f),
-                .child = text(toast_msg_, {
+                .child = makeDirText(toast_msg_, {
                     .color = theme.text,
                     .font_size = 12.5f,
                     .font_weight = FontWeight::Medium,
-                }),
+                }, dir),
             }));
         }
 
@@ -789,15 +824,15 @@ private:
                     .align_items = Align::Center,
                     .gap = 8.0f,
                     .children = {
-                        text(is_busy_ ? "Scanning System Fonts..." : "Select a Font Family", {
+                        makeDirText(is_busy_ ? i18n::tr("Scanning System Fonts...") : i18n::tr("Select a Font Family"), {
                             .color = theme.text,
                             .font_size = 18.0f,
                             .font_weight = FontWeight::Bold,
-                        }),
-                        text("Click Add Font in the top-right to install new .ttf, .otf, or .woff2 fonts.", {
+                        }, dir),
+                        makeDirText(i18n::tr("Click Add Font in the top-right to install new .ttf, .otf, or .woff2 fonts."), {
                             .color = theme.disabled_text,
                             .font_size = 12.5f,
-                        }),
+                        }, dir),
                     },
                 }),
             }));
@@ -814,23 +849,23 @@ private:
 
         // 1. Hero Card (Family title, badges, style switcher, Delete button, and Aa metric badge)
         std::vector<WidgetPtr> badges;
-        auto makeBadge = [&](const std::string& lbl, Color col) -> WidgetPtr {
+        auto makeBadge = [&](std::string lbl, Color col) -> WidgetPtr {
             return container({
                 .color = theme_colors::withAlpha(col, dark ? 0.22f : 0.14f),
                 .border_radius = BorderRadius::circular(8.0f),
                 .padding = StyleInsets::symmetric(3.0f, 8.0f),
-                .child = text(lbl, {
+                .child = makeDirText(std::move(lbl), {
                     .color = col,
                     .font_size = 10.5f,
                     .font_weight = FontWeight::Bold,
-                }),
+                }, dir),
             });
         };
-        badges.push_back(makeBadge(face.is_user_installed ? "User Installed" : "System Font",
+        badges.push_back(makeBadge(face.is_user_installed ? i18n::tr("User Installed") : i18n::tr("System Font"),
                                    face.is_user_installed ? theme.accent : theme.disabled_text));
         badges.push_back(makeBadge(face.format, theme.disabled_text));
-        if (fam->is_monospace) badges.push_back(makeBadge("Monospace", 0xFF38BDF8));
-        if (fam->has_arabic)   badges.push_back(makeBadge("Arabic", 0xFF22C55E));
+        if (fam->is_monospace) badges.push_back(makeBadge(i18n::tr("Monospace"), 0xFF38BDF8));
+        if (fam->has_arabic)   badges.push_back(makeBadge(i18n::tr("Arabic"), 0xFF22C55E));
 
         // Style face selector pills
         std::vector<WidgetPtr> style_pills;
@@ -866,22 +901,22 @@ private:
                 action_bar = row({
                     .align_items = Align::Center,
                     .gap = 8.0f,
-                    .children = {
-                        text("Remove this font file permanently?", {
+                    .children = maybeMirror({
+                        makeDirText(i18n::tr("Remove this font file permanently?"), {
                             .color = 0xFFEF4444,
                             .font_size = 12.0f,
                             .font_weight = FontWeight::Medium,
-                        }),
+                        }, dir),
                         gestureDetector({
                             .child = container({
                                 .color = 0xFFEF4444,
                                 .border_radius = BorderRadius::circular(8.0f),
                                 .padding = StyleInsets::symmetric(5.0f, 11.0f),
-                                .child = text("Confirm Delete", {
+                                .child = makeDirText(i18n::tr("Confirm Delete"), {
                                     .color = 0xFFFFFFFF,
                                     .font_size = 11.5f,
                                     .font_weight = FontWeight::Bold,
-                                }),
+                                }, dir),
                             }),
                             .on_tap = [this, path = face.file_path]() { deleteFontAsync(path); },
                         }),
@@ -890,20 +925,20 @@ private:
                                 .color = dark ? 0x1AFFFFFF : 0x10000000,
                                 .border_radius = BorderRadius::circular(8.0f),
                                 .padding = StyleInsets::symmetric(5.0f, 10.0f),
-                                .child = text("Cancel", {
+                                .child = makeDirText(i18n::tr("Cancel"), {
                                     .color = theme.text,
                                     .font_size = 11.5f,
-                                }),
+                                }, dir),
                             }),
                             .on_tap = [this]() { setState([this]() { confirm_delete_ = false; }); },
                         }),
-                    },
+                    }, rtl),
                 });
             } else {
                 action_bar = row({
                     .align_items = Align::Center,
                     .gap = 8.0f,
-                    .children = {
+                    .children = maybeMirror({
                         gestureDetector({
                             .child = container({
                                 .color = theme_colors::withAlpha(0xFFEF4444, dark ? 0.20f : 0.12f),
@@ -913,26 +948,26 @@ private:
                                 .child = row({
                                     .align_items = Align::Center,
                                     .gap = 6.0f,
-                                    .children = {
+                                    .children = maybeMirror({
                                         gfx::trashGlyph(0xFFEF4444, 13.0f),
-                                        text("Delete Font", {
+                                        makeDirText(i18n::tr("Delete Font"), {
                                             .color = 0xFFEF4444,
                                             .font_size = 11.5f,
                                             .font_weight = FontWeight::Bold,
-                                        }),
-                                    },
+                                        }, dir),
+                                    }, rtl),
                                 }),
                             }),
                             .on_tap = [this]() { setState([this]() { confirm_delete_ = true; }); },
                         }),
-                    },
+                    }, rtl),
                 });
             }
         } else {
-            action_bar = text("Protected system font (read-only)", {
+            action_bar = makeDirText(i18n::tr("Protected system font (read-only)"), {
                 .color = theme.disabled_text,
                 .font_size = 11.5f,
-            });
+            }, dir);
         }
 
         sections.push_back(container({
@@ -949,7 +984,7 @@ private:
                         .justify_content = Justify::SpaceBetween,
                         .align_items = Align::Center,
                         .width = StyleValue::percent(100.0f),
-                        .children = {
+                        .children = maybeMirror({
                             expanded({
                                 .child = column({
                                     .gap = 6.0f,
@@ -959,22 +994,22 @@ private:
                                             .font_size = 28.0f,
                                             .font_weight = is_bold ? FontWeight::Bold : FontWeight::Normal,
                                             .font_family = fam->family,
-                                        }),
+                                        }, rtl ? TextAlign::End : TextAlign::Start, TextDirection::LTR),
                                         wrap({
                                             .gap = 6.0f,
                                             .width = StyleValue::percent(100.0f),
-                                            .children = std::move(badges),
+                                            .children = maybeMirror(std::move(badges), rtl),
                                         }),
                                     },
                                 }),
                             }),
                             gfx::heroSpecimenBadge(fam->family, is_bold, anim_time_, theme),
-                        },
+                        }, rtl),
                     }),
                     wrap({
                         .gap = 6.0f,
                         .width = StyleValue::percent(100.0f),
-                        .children = std::move(style_pills),
+                        .children = maybeMirror(std::move(style_pills), rtl),
                     }),
                     action_bar,
                 },
@@ -982,17 +1017,17 @@ private:
         }));
 
         // 2. Live Custom Specimen & Multi-Size Waterfall Card
-        auto makePresetBtn = [&](const char* lbl, const char* sample) -> WidgetPtr {
+        auto makePresetBtn = [&](std::string lbl, const char* sample) -> WidgetPtr {
             return gestureDetector({
                 .child = container({
                     .color = dark ? 0x16FFFFFF : 0x0C000000,
                     .border_radius = BorderRadius::circular(8.0f),
                     .padding = StyleInsets::symmetric(4.0f, 9.0f),
-                    .child = text(lbl, {
+                    .child = makeDirText(std::move(lbl), {
                         .color = theme.text,
                         .font_size = 11.0f,
                         .font_weight = FontWeight::Medium,
-                    }),
+                    }, dir),
                 }),
                 .on_tap = [this, s = std::string(sample)]() {
                     setState([this, s]() { preview_text_ = s; });
@@ -1003,7 +1038,7 @@ private:
         const bool editing_prev = (input_focus_ == InputFocus::PreviewText);
         const bool blink_prev   = editing_prev && (std::fmod(anim_time_, 1.0) < 0.55);
         std::string prev_disp   = preview_text_.empty()
-                                      ? (editing_prev ? "|" : "Click here to type custom preview text...")
+                                      ? (editing_prev ? "|" : i18n::tr("Click here to type custom preview text..."))
                                       : (preview_text_ + (blink_prev ? "|" : ""));
 
         char sz_lbl[16];
@@ -1023,19 +1058,19 @@ private:
                         .justify_content = Justify::SpaceBetween,
                         .align_items = Align::Center,
                         .width = StyleValue::percent(100.0f),
-                        .children = {
-                            text("LIVE SPECIMEN WATERFALL", {
+                        .children = maybeMirror({
+                            makeDirText(i18n::tr("LIVE SPECIMEN WATERFALL"), {
                                 .color = theme.disabled_text,
                                 .font_size = 10.5f,
                                 .font_weight = FontWeight::Bold,
-                            }),
+                            }, dir),
                             row({
                                 .align_items = Align::Center,
                                 .gap = 6.0f,
-                                .children = {
-                                    makePresetBtn("Pangram", "The quick brown fox jumps over the lazy dog 0123456789"),
-                                    makePresetBtn("Arabic", "أبجد هوز حطي كلمن سعفص قرشت ثخذ ضظغ ٠١٢٣٤٥٦٧٨٩"),
-                                    makePresetBtn("Code", "const auto fn = [&](int x) -> bool { return x != 0; };"),
+                                .children = maybeMirror({
+                                    makePresetBtn(i18n::tr("Pangram"), "The quick brown fox jumps over the lazy dog 0123456789"),
+                                    makePresetBtn(i18n::tr("Arabic"), "أبجد هوز حطي كلمن سعفص قرشت ثخذ ضظغ ٠١٢٣٤٥٦٧٨٩"),
+                                    makePresetBtn(i18n::tr("Code"), "const auto fn = [&](int x) -> bool { return x != 0; };"),
                                     gestureDetector({
                                         .child = container({
                                             .color = dark ? 0x1AFFFFFF : 0x10000000,
@@ -1063,9 +1098,9 @@ private:
                                             setState([this]() { preview_size_ = std::min(52.0f, preview_size_ + 2.0f); });
                                         },
                                     }),
-                                },
+                                }, rtl),
                             }),
-                        },
+                        }, rtl),
                     }),
                     gestureDetector({
                         .child = container({
@@ -1077,13 +1112,13 @@ private:
                             .child = makeEllipsisText(prev_disp, {
                                 .color = preview_text_.empty() ? theme.disabled_text : theme.text,
                                 .font_size = 13.0f,
-                            }),
+                            }, rtl ? TextAlign::End : TextAlign::Start, dir),
                         }),
                         .on_tap = [this]() {
                             setState([this]() { input_focus_ = InputFocus::PreviewText; });
                         },
                     }),
-                    gfx::fontWaterfallCanvas(fam->family, is_bold, preview_text_, preview_size_, theme),
+                    gfx::fontWaterfallCanvas(fam->family, is_bold, preview_text_, preview_size_, theme, rtl),
                 },
             }),
         }));
@@ -1099,33 +1134,33 @@ private:
                 .gap = 10.0f,
                 .width = StyleValue::percent(100.0f),
                 .children = {
-                    text("GLYPH MATRIX", {
+                    makeDirText(i18n::tr("GLYPH MATRIX"), {
                         .color = theme.disabled_text,
                         .font_size = 10.5f,
                         .font_weight = FontWeight::Bold,
-                    }),
+                    }, dir),
                     gfx::glyphMatrixCanvas(fam->family, is_bold, theme),
                 },
             }),
         }));
 
         // 4. Metadata Bento Card
-        auto metaRow = [&](const char* k, const std::string& v) -> WidgetPtr {
+        auto metaRow = [&](std::string k, const std::string& v, TextDirection val_dir = TextDirection::LTR) -> WidgetPtr {
             return row({
                 .justify_content = Justify::SpaceBetween,
                 .align_items = Align::Center,
                 .gap = 16.0f,
                 .width = StyleValue::percent(100.0f),
-                .children = {
-                    text(k, {.color = theme.disabled_text, .font_size = 12.0f}),
+                .children = maybeMirror({
+                    makeDirText(std::move(k), {.color = theme.disabled_text, .font_size = 12.0f}, dir),
                     expanded({
                         .child = makeEllipsisText(v, {
                             .color = theme.text,
                             .font_size = 12.0f,
                             .font_weight = FontWeight::Medium,
-                        }, TextAlign::End),
+                        }, rtl ? TextAlign::Start : TextAlign::End, val_dir),
                     }),
-                },
+                }, rtl),
             });
         };
 
@@ -1139,15 +1174,15 @@ private:
                 .gap = 8.0f,
                 .width = StyleValue::percent(100.0f),
                 .children = {
-                    text("FONT DETAILS", {
+                    makeDirText(i18n::tr("FONT DETAILS"), {
                         .color = theme.disabled_text,
                         .font_size = 10.5f,
                         .font_weight = FontWeight::Bold,
-                    }),
-                    metaRow("Style & Weight", face.style + " (" + FontEngine::weightLabel(face.weight) + ")"),
-                    metaRow("Format", face.format),
-                    metaRow("File Size", FontEngine::formatFileSize(face.file_size_bytes)),
-                    metaRow("Location", face.file_path),
+                    }, dir),
+                    metaRow(i18n::tr("Style & Weight"), face.style + " (" + FontEngine::weightLabel(face.weight) + ")", dir),
+                    metaRow(i18n::tr("Format"), face.format, TextDirection::LTR),
+                    metaRow(i18n::tr("File Size"), FontEngine::formatFileSize(face.file_size_bytes), TextDirection::LTR),
+                    metaRow(i18n::tr("Location"), face.file_path, TextDirection::LTR),
                 },
             }),
         }));
@@ -1174,6 +1209,7 @@ private:
         s.show_sidebar = show_sidebar_;
         s.filter_mode  = filter_mode_;
         s.theme_mode   = theme_mode_;
+        s.locale_tag   = i18n::current_tag();
         return s;
     }
 
@@ -1342,9 +1378,10 @@ private:
     // ── State Members ──
     std::chrono::steady_clock::time_point last_tick_{};
     double anim_time_ = 0.0;
-    SlotId key_slot_  = 0;
-    SlotId text_slot_ = 0;
-    size_t frame_cb_  = 0;
+    SlotId key_slot_    = 0;
+    SlotId text_slot_   = 0;
+    SlotId locale_slot_ = 0;
+    size_t frame_cb_    = 0;
 
     // Sidebar spring
     bool  show_sidebar_ = true;

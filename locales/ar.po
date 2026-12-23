@@ -1,0 +1,230 @@
+# VAXP ViewFonts — Arabic Translation (ar)
+msgid ""
+msgstr ""
+"Project-Id-Version: viewfonts 0.1.0\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+
+# Application & Window
+msgid "ViewFonts"
+msgstr "عارض الخطوط"
+
+# Header & Toolbar
+msgid "Search Fonts (Ctrl+F)"
+msgstr "البحث عن الخطوط (Ctrl+F)"
+
+msgid "Refresh Fonts (Ctrl+R)"
+msgstr "تحديث الخطوط (Ctrl+R)"
+
+msgid "Add Font"
+msgstr "إضافة خط"
+
+msgid "Add Font Files (Ctrl+I)"
+msgstr "إضافة ملفات خطوط (Ctrl+I)"
+
+# Sidebar & Filters
+msgid "FONTS"
+msgstr "الخطوط"
+
+msgid "All"
+msgstr "الكل"
+
+msgid "User"
+msgstr "المستخدم"
+
+msgid "Mono"
+msgstr "أحادي"
+
+msgid "AR"
+msgstr "عربي"
+
+msgid "Filter families..."
+msgstr "تصفية العائلات..."
+
+msgid "{count} style"
+msgstr "نمط واحد"
+
+msgid "{count} styles"
+msgstr "{count} أنماط"
+
+msgid "Scanning fonts..."
+msgstr "جارٍ فحص الخطوط..."
+
+msgid "No matching fonts"
+msgstr "لا توجد خطوط مطابقة"
+
+# Empty State
+msgid "Scanning System Fonts..."
+msgstr "جارٍ فحص خطوط النظام..."
+
+msgid "Select a Font Family"
+msgstr "اختر عائلة خط"
+
+msgid "Click Add Font in the top-right to install new .ttf, .otf, or .woff2 fonts."
+msgstr "انقر على «إضافة خط» في الشريط العلوي لتثبيت خطوط جديدة بصيغة ttf أو otf أو woff2."
+
+# Hero Card & Badges
+msgid "User Installed"
+msgstr "مثبّت للمستخدم"
+
+msgid "System Font"
+msgstr "خط نظام"
+
+msgid "Monospace"
+msgstr "أحادي العرض"
+
+msgid "Arabic"
+msgstr "عربي"
+
+msgid "Remove this font file permanently?"
+msgstr "هل تريد حذف ملف الخط هذا نهائيًا؟"
+
+msgid "Confirm Delete"
+msgstr "تأكيد الحذف"
+
+msgid "Cancel"
+msgstr "إلغاء"
+
+msgid "Delete Font"
+msgstr "حذف الخط"
+
+msgid "Protected system font (read-only)"
+msgstr "خط نظام محمي (للقراءة فقط)"
+
+# Specimen Waterfall
+msgid "LIVE SPECIMEN WATERFALL"
+msgstr "معاينة الأحجام المباشرة"
+
+msgid "Pangram"
+msgstr "جملة قياسية"
+
+msgid "Code"
+msgstr "شيفرة"
+
+msgid "Click here to type custom preview text..."
+msgstr "انقر هنا لكتابة نص معاينة مخصص..."
+
+# Glyph Matrix
+msgid "GLYPH MATRIX"
+msgstr "مصفوفة المحارف"
+
+# Font Details
+msgid "FONT DETAILS"
+msgstr "تفاصيل الخط"
+
+msgid "Style & Weight"
+msgstr "النمط والوزن"
+
+msgid "Format"
+msgstr "الصيغة"
+
+msgid "File Size"
+msgstr "حجم الملف"
+
+msgid "Location"
+msgstr "المسار"
+
+# Font Weights
+msgid "Thin"
+msgstr "نحيف"
+
+msgid "ExtraLight"
+msgstr "خفيف جدًا"
+
+msgid "Light"
+msgstr "خفيف"
+
+msgid "Regular"
+msgstr "عادي"
+
+msgid "Medium"
+msgstr "متوسط"
+
+msgid "SemiBold"
+msgstr "شبه عريض"
+
+msgid "Bold"
+msgstr "عريض"
+
+msgid "Black"
+msgstr "ثقيل جدًا"
+
+# Font Engine Operations
+msgid "No font files selected."
+msgstr "لم يتم اختيار أي ملفات خطوط."
+
+msgid "Failed to create user fonts directory."
+msgstr "تعذر إنشاء مجلد خطوط المستخدم."
+
+msgid "No supported font files (.ttf, .otf, .ttc, .woff2) were installed."
+msgstr "لم يتم تثبيت أي ملفات خطوط مدعومة (.ttf, .otf, .ttc, .woff2)."
+
+msgid "Installed {count} font file."
+msgstr "تم تثبيت ملف خط واحد."
+
+msgid "Installed {count} font files."
+msgstr "تم تثبيت {count} ملفات خطوط."
+
+msgid "System fonts are read-only and cannot be deleted."
+msgstr "خطوط النظام للقراءة فقط ولا يمكن حذفها."
+
+msgid "Font file no longer exists."
+msgstr "ملف الخط لم يعد موجودًا."
+
+msgid "Could not remove font file (permission denied)."
+msgstr "تعذر حذف ملف الخط (صلاحية مرفوضة)."
+
+msgid "Font removed and cache updated."
+msgstr "تم حذف الخط وتحديث الذاكرة المؤقتة."
+
+# Global Menu — File
+msgid "File"
+msgstr "ملف"
+
+msgid "Add Font..."
+msgstr "إضافة خط..."
+
+msgid "Refresh Fonts"
+msgstr "تحديث الخطوط"
+
+msgid "Quit"
+msgstr "إنهاء"
+
+# Global Menu — View
+msgid "View"
+msgstr "عرض"
+
+msgid "Show Sidebar"
+msgstr "إظهار الشريط الجانبي"
+
+msgid "All Fonts"
+msgstr "جميع الخطوط"
+
+msgid "Arabic Support"
+msgstr "دعم العربية"
+
+msgid "Theme: System"
+msgstr "السمة: النظام"
+
+msgid "Theme: Light"
+msgstr "السمة: فاتح"
+
+msgid "Theme: Dark"
+msgstr "السمة: داكن"
+
+msgid "Theme: Live"
+msgstr "السمة: ديناميكي"
+
+# File Dialogs
+msgid "Font Files"
+msgstr "ملفات الخطوط"
+
+msgid "All Files"
+msgstr "جميع الملفات"
+
+msgid "Add Font Files"
+msgstr "إضافة ملفات خطوط"
+

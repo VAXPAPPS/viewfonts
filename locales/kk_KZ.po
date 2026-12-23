@@ -1,0 +1,229 @@
+# VAXP ViewFonts — Kazakh (Kazakhstan) Translation (kk_KZ)
+msgid ""
+msgstr ""
+"Project-Id-Version: viewfonts 0.1.0\n"
+"Language: kk_KZ\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "ViewFonts"
+msgstr "ViewFonts"
+
+# Header & Toolbar
+msgid "Search Fonts (Ctrl+F)"
+msgstr "Қаріптерді іздеу (Ctrl+F)"
+
+msgid "Refresh Fonts (Ctrl+R)"
+msgstr "Қаріптерді жаңарту (Ctrl+R)"
+
+msgid "Add Font"
+msgstr "Қаріп қосу"
+
+msgid "Add Font Files (Ctrl+I)"
+msgstr "Қаріп файлдарын қосу (Ctrl+I)"
+
+# Sidebar & Filters
+msgid "FONTS"
+msgstr "ҚАРІПТЕР"
+
+msgid "All"
+msgstr "Барлығы"
+
+msgid "User"
+msgstr "Пайдаланушы"
+
+msgid "Mono"
+msgstr "Моно"
+
+msgid "AR"
+msgstr "AR"
+
+msgid "Filter families..."
+msgstr "Қаріп топтарын сүзу..."
+
+msgid "{count} style"
+msgstr "{count} стиль"
+
+msgid "{count} styles"
+msgstr "{count} стиль"
+
+msgid "Scanning fonts..."
+msgstr "Қаріптер сканерленуде..."
+
+msgid "No matching fonts"
+msgstr "Сәйкес қаріптер жоқ"
+
+# Empty State
+msgid "Scanning System Fonts..."
+msgstr "Жүйелік қаріптер сканерленуде..."
+
+msgid "Select a Font Family"
+msgstr "Қаріп тобын таңдаңыз"
+
+msgid "Click Add Font in the top-right to install new .ttf, .otf, or .woff2 fonts."
+msgstr "Жаңа .ttf, .otf немесе .woff2 қаріптерін орнату үшін жоғарғы оң жақтағы \"Қаріп қосу\" түймесін басыңыз."
+
+# Hero Card & Badges
+msgid "User Installed"
+msgstr "Пайдаланушы орнатқан"
+
+msgid "System Font"
+msgstr "Жүйелік қаріп"
+
+msgid "Monospace"
+msgstr "Біркелкі енді"
+
+msgid "Arabic"
+msgstr "Араб"
+
+msgid "Remove this font file permanently?"
+msgstr "Бұл қаріп файлы біржола жойылсын ба?"
+
+msgid "Confirm Delete"
+msgstr "Жоюды растау"
+
+msgid "Cancel"
+msgstr "Бас тарту"
+
+msgid "Delete Font"
+msgstr "Қаріпті жою"
+
+msgid "Protected system font (read-only)"
+msgstr "Қорғалған жүйелік қаріп (тек оқуға)"
+
+# Specimen Waterfall
+msgid "LIVE SPECIMEN WATERFALL"
+msgstr "ҮЛГІЛЕРДІҢ ТІКЕЛЕЙ КӨРІНІСІ"
+
+msgid "Pangram"
+msgstr "Панграмма"
+
+msgid "Code"
+msgstr "Код"
+
+msgid "Click here to type custom preview text..."
+msgstr "Өз алдын ала қарау мәтініңізді жазу үшін осында басыңыз..."
+
+# Glyph Matrix
+msgid "GLYPH MATRIX"
+msgstr "ГЛИФ МАТРИЦАСЫ"
+
+# Font Details
+msgid "FONT DETAILS"
+msgstr "ҚАРІП МӘЛІМЕТТЕРІ"
+
+msgid "Style & Weight"
+msgstr "Стиль және қалыңдық"
+
+msgid "Format"
+msgstr "Пішім"
+
+msgid "File Size"
+msgstr "Файл өлшемі"
+
+msgid "Location"
+msgstr "Орналасуы"
+
+# Font Weights
+msgid "Thin"
+msgstr "Жұқа"
+
+msgid "ExtraLight"
+msgstr "Өте жеңіл"
+
+msgid "Light"
+msgstr "Жеңіл"
+
+msgid "Regular"
+msgstr "Қалыпты"
+
+msgid "Medium"
+msgstr "Орташа"
+
+msgid "SemiBold"
+msgstr "Жартылай қалың"
+
+msgid "Bold"
+msgstr "Қалың"
+
+msgid "Black"
+msgstr "Өте қалың"
+
+# Font Engine Operations
+msgid "No font files selected."
+msgstr "Қаріп файлдары таңдалмаған."
+
+msgid "Failed to create user fonts directory."
+msgstr "Пайдаланушы қаріптері қалтасын жасау сәтсіз аяқталды."
+
+msgid "No supported font files (.ttf, .otf, .ttc, .woff2) were installed."
+msgstr "Қолдау көрсетілетін қаріп файлдары (.ttf, .otf, .ttc, .woff2) орнатылмады."
+
+msgid "Installed {count} font file."
+msgstr "{count} қаріп файлы орнатылды."
+
+msgid "Installed {count} font files."
+msgstr "{count} қаріп файлы орнатылды."
+
+msgid "System fonts are read-only and cannot be deleted."
+msgstr "Жүйелік қаріптер тек оқуға арналған және жойылмайды."
+
+msgid "Font file no longer exists."
+msgstr "Қаріп файлы енді жоқ."
+
+msgid "Could not remove font file (permission denied)."
+msgstr "Қаріп файлын жою мүмкін болмады (рұқсат жоқ)."
+
+msgid "Font removed and cache updated."
+msgstr "Қаріп жойылды және кэш жаңартылды."
+
+# Global Menu — File
+msgid "File"
+msgstr "Файл"
+
+msgid "Add Font..."
+msgstr "Қаріп қосу..."
+
+msgid "Refresh Fonts"
+msgstr "Қаріптерді жаңарту"
+
+msgid "Quit"
+msgstr "Шығу"
+
+# Global Menu — View
+msgid "View"
+msgstr "Көрініс"
+
+msgid "Show Sidebar"
+msgstr "Бүйірлік тақтаны көрсету"
+
+msgid "All Fonts"
+msgstr "Барлық қаріптер"
+
+msgid "Arabic Support"
+msgstr "Араб тілін қолдау"
+
+msgid "Theme: System"
+msgstr "Тақырып: Жүйе"
+
+msgid "Theme: Light"
+msgstr "Тақырып: Жарық"
+
+msgid "Theme: Dark"
+msgstr "Тақырып: Қараңғы"
+
+msgid "Theme: Live"
+msgstr "Тақырып: Жанды"
+
+# File Dialogs
+msgid "Font Files"
+msgstr "Қаріп файлдары"
+
+msgid "All Files"
+msgstr "Барлық файлдар"
+
+msgid "Add Font Files"
+msgstr "Қаріп файлдарын қосу"

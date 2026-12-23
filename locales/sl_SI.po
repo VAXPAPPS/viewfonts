@@ -1,0 +1,229 @@
+# VAXP ViewFonts — Slovenian Translation (sl_SI)
+msgid ""
+msgstr ""
+"Project-Id-Version: viewfonts 0.1.0\n"
+"Language: sl_SI\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=(n%100==1 ? 0 : n%100==2 ? 1 : n%100==3 || n%100==4 ? 2 : 3);\n"
+
+# Application & Window
+msgid "ViewFonts"
+msgstr "ViewFonts"
+
+# Header & Toolbar
+msgid "Search Fonts (Ctrl+F)"
+msgstr "Išči pisave (Ctrl+F)"
+
+msgid "Refresh Fonts (Ctrl+R)"
+msgstr "Osveži pisave (Ctrl+R)"
+
+msgid "Add Font"
+msgstr "Dodaj pisavo"
+
+msgid "Add Font Files (Ctrl+I)"
+msgstr "Dodaj datoteke pisav (Ctrl+I)"
+
+# Sidebar & Filters
+msgid "FONTS"
+msgstr "PISAVE"
+
+msgid "All"
+msgstr "Vse"
+
+msgid "User"
+msgstr "Upor."
+
+msgid "Mono"
+msgstr "Mono"
+
+msgid "AR"
+msgstr "AR"
+
+msgid "Filter families..."
+msgstr "Filtriraj družine..."
+
+msgid "{count} style"
+msgstr "{count} slog"
+
+msgid "{count} styles"
+msgstr "{count} slogov"
+
+msgid "Scanning fonts..."
+msgstr "Pregledovanje pisav..."
+
+msgid "No matching fonts"
+msgstr "Ni ujemajočih se pisav"
+
+# Empty State
+msgid "Scanning System Fonts..."
+msgstr "Pregledovanje sistemskih pisav..."
+
+msgid "Select a Font Family"
+msgstr "Izberite družino pisav"
+
+msgid "Click Add Font in the top-right to install new .ttf, .otf, or .woff2 fonts."
+msgstr "Kliknite Dodaj pisavo zgoraj desno za namestitev novih pisav .ttf, .otf ali .woff2."
+
+# Hero Card & Badges
+msgid "User Installed"
+msgstr "Uporabniško nameščena"
+
+msgid "System Font"
+msgstr "Sistemska pisava"
+
+msgid "Monospace"
+msgstr "Enakokoračna"
+
+msgid "Arabic"
+msgstr "Arabska"
+
+msgid "Remove this font file permanently?"
+msgstr "Trajno odstranim to datoteko pisave?"
+
+msgid "Confirm Delete"
+msgstr "Potrdi izbris"
+
+msgid "Cancel"
+msgstr "Prekliči"
+
+msgid "Delete Font"
+msgstr "Izbriši pisavo"
+
+msgid "Protected system font (read-only)"
+msgstr "Zaščitena sistemska pisava (samo za branje)"
+
+# Specimen Waterfall
+msgid "LIVE SPECIMEN WATERFALL"
+msgstr "PRIKAZ VZORCEV V ŽIVO"
+
+msgid "Pangram"
+msgstr "Pangram"
+
+msgid "Code"
+msgstr "Koda"
+
+msgid "Click here to type custom preview text..."
+msgstr "Kliknite tukaj za vnos lastnega besedila predogleda..."
+
+# Glyph Matrix
+msgid "GLYPH MATRIX"
+msgstr "MATRIKA GLIFOV"
+
+# Font Details
+msgid "FONT DETAILS"
+msgstr "PODROBNOSTI PISAVE"
+
+msgid "Style & Weight"
+msgstr "Slog in teža"
+
+msgid "Format"
+msgstr "Oblika"
+
+msgid "File Size"
+msgstr "Velikost datoteke"
+
+msgid "Location"
+msgstr "Mesto"
+
+# Font Weights
+msgid "Thin"
+msgstr "Tanka"
+
+msgid "ExtraLight"
+msgstr "Zelo lahka"
+
+msgid "Light"
+msgstr "Lahka"
+
+msgid "Regular"
+msgstr "Navadna"
+
+msgid "Medium"
+msgstr "Srednja"
+
+msgid "SemiBold"
+msgstr "Polkrepka"
+
+msgid "Bold"
+msgstr "Krepka"
+
+msgid "Black"
+msgstr "Črna"
+
+# Font Engine Operations
+msgid "No font files selected."
+msgstr "Nobena datoteka pisave ni izbrana."
+
+msgid "Failed to create user fonts directory."
+msgstr "Ustvarjanje mape uporabniških pisav ni uspelo."
+
+msgid "No supported font files (.ttf, .otf, .ttc, .woff2) were installed."
+msgstr "Nameščena ni bila nobena podprta datoteka pisave (.ttf, .otf, .ttc, .woff2)."
+
+msgid "Installed {count} font file."
+msgstr "Nameščena je {count} datoteka pisave."
+
+msgid "Installed {count} font files."
+msgstr "Število nameščenih datotek pisav: {count}."
+
+msgid "System fonts are read-only and cannot be deleted."
+msgstr "Sistemske pisave so samo za branje in jih ni mogoče izbrisati."
+
+msgid "Font file no longer exists."
+msgstr "Datoteka pisave ne obstaja več."
+
+msgid "Could not remove font file (permission denied)."
+msgstr "Datoteke pisave ni bilo mogoče odstraniti (dostop zavrnjen)."
+
+msgid "Font removed and cache updated."
+msgstr "Pisava je odstranjena in predpomnilnik posodobljen."
+
+# Global Menu — File
+msgid "File"
+msgstr "Datoteka"
+
+msgid "Add Font..."
+msgstr "Dodaj pisavo..."
+
+msgid "Refresh Fonts"
+msgstr "Osveži pisave"
+
+msgid "Quit"
+msgstr "Izhod"
+
+# Global Menu — View
+msgid "View"
+msgstr "Pogled"
+
+msgid "Show Sidebar"
+msgstr "Pokaži stransko vrstico"
+
+msgid "All Fonts"
+msgstr "Vse pisave"
+
+msgid "Arabic Support"
+msgstr "Arabska podpora"
+
+msgid "Theme: System"
+msgstr "Tema: Sistemska"
+
+msgid "Theme: Light"
+msgstr "Tema: Svetla"
+
+msgid "Theme: Dark"
+msgstr "Tema: Temna"
+
+msgid "Theme: Live"
+msgstr "Tema: Živa"
+
+# File Dialogs
+msgid "Font Files"
+msgstr "Datoteke pisav"
+
+msgid "All Files"
+msgstr "Vse datoteke"
+
+msgid "Add Font Files"
+msgstr "Dodaj datoteke pisav"

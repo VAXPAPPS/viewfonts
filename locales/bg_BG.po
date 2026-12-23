@@ -1,0 +1,229 @@
+# VAXP ViewFonts — Bulgarian Translation (bg_BG)
+msgid ""
+msgstr ""
+"Project-Id-Version: viewfonts 0.1.0\n"
+"Language: bg_BG\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "ViewFonts"
+msgstr "ViewFonts"
+
+# Header & Toolbar
+msgid "Search Fonts (Ctrl+F)"
+msgstr "Търсене на шрифтове (Ctrl+F)"
+
+msgid "Refresh Fonts (Ctrl+R)"
+msgstr "Опресняване на шрифтовете (Ctrl+R)"
+
+msgid "Add Font"
+msgstr "Добави шрифт"
+
+msgid "Add Font Files (Ctrl+I)"
+msgstr "Добавяне на шрифтови файлове (Ctrl+I)"
+
+# Sidebar & Filters
+msgid "FONTS"
+msgstr "ШРИФТОВЕ"
+
+msgid "All"
+msgstr "Всички"
+
+msgid "User"
+msgstr "Потреб."
+
+msgid "Mono"
+msgstr "Моно"
+
+msgid "AR"
+msgstr "AR"
+
+msgid "Filter families..."
+msgstr "Филтриране на фамилии..."
+
+msgid "{count} style"
+msgstr "{count} стил"
+
+msgid "{count} styles"
+msgstr "{count} стила"
+
+msgid "Scanning fonts..."
+msgstr "Сканиране на шрифтове..."
+
+msgid "No matching fonts"
+msgstr "Няма съвпадащи шрифтове"
+
+# Empty State
+msgid "Scanning System Fonts..."
+msgstr "Сканиране на системните шрифтове..."
+
+msgid "Select a Font Family"
+msgstr "Изберете шрифтова фамилия"
+
+msgid "Click Add Font in the top-right to install new .ttf, .otf, or .woff2 fonts."
+msgstr "Щракнете „Добави шрифт“ горе вдясно, за да инсталирате нови шрифтове .ttf, .otf или .woff2."
+
+# Hero Card & Badges
+msgid "User Installed"
+msgstr "Инсталиран от потребителя"
+
+msgid "System Font"
+msgstr "Системен шрифт"
+
+msgid "Monospace"
+msgstr "Равноширок"
+
+msgid "Arabic"
+msgstr "Арабски"
+
+msgid "Remove this font file permanently?"
+msgstr "Да се премахне ли този шрифтов файл окончателно?"
+
+msgid "Confirm Delete"
+msgstr "Потвърди изтриването"
+
+msgid "Cancel"
+msgstr "Отказ"
+
+msgid "Delete Font"
+msgstr "Изтрий шрифта"
+
+msgid "Protected system font (read-only)"
+msgstr "Защитен системен шрифт (само за четене)"
+
+# Specimen Waterfall
+msgid "LIVE SPECIMEN WATERFALL"
+msgstr "ПРЕГЛЕД НА РАЗМЕРИ В РЕАЛНО ВРЕМЕ"
+
+msgid "Pangram"
+msgstr "Панграма"
+
+msgid "Code"
+msgstr "Код"
+
+msgid "Click here to type custom preview text..."
+msgstr "Щракнете тук, за да въведете собствен текст за преглед..."
+
+# Glyph Matrix
+msgid "GLYPH MATRIX"
+msgstr "ТАБЛИЦА НА ГЛИФОВЕТЕ"
+
+# Font Details
+msgid "FONT DETAILS"
+msgstr "ПОДРОБНОСТИ ЗА ШРИФТА"
+
+msgid "Style & Weight"
+msgstr "Стил и наситеност"
+
+msgid "Format"
+msgstr "Формат"
+
+msgid "File Size"
+msgstr "Размер на файла"
+
+msgid "Location"
+msgstr "Местоположение"
+
+# Font Weights
+msgid "Thin"
+msgstr "Тънък"
+
+msgid "ExtraLight"
+msgstr "Много светъл"
+
+msgid "Light"
+msgstr "Светъл"
+
+msgid "Regular"
+msgstr "Нормален"
+
+msgid "Medium"
+msgstr "Среден"
+
+msgid "SemiBold"
+msgstr "Получер"
+
+msgid "Bold"
+msgstr "Удебелен"
+
+msgid "Black"
+msgstr "Черен"
+
+# Font Engine Operations
+msgid "No font files selected."
+msgstr "Не са избрани шрифтови файлове."
+
+msgid "Failed to create user fonts directory."
+msgstr "Неуспешно създаване на директорията за потребителски шрифтове."
+
+msgid "No supported font files (.ttf, .otf, .ttc, .woff2) were installed."
+msgstr "Не бяха инсталирани поддържани шрифтови файлове (.ttf, .otf, .ttc, .woff2)."
+
+msgid "Installed {count} font file."
+msgstr "Инсталиран е {count} шрифтов файл."
+
+msgid "Installed {count} font files."
+msgstr "Инсталирани са {count} шрифтови файла."
+
+msgid "System fonts are read-only and cannot be deleted."
+msgstr "Системните шрифтове са само за четене и не могат да бъдат изтрити."
+
+msgid "Font file no longer exists."
+msgstr "Шрифтовият файл вече не съществува."
+
+msgid "Could not remove font file (permission denied)."
+msgstr "Шрифтовият файл не можа да бъде премахнат (отказан достъп)."
+
+msgid "Font removed and cache updated."
+msgstr "Шрифтът е премахнат и кешът е обновен."
+
+# Global Menu — File
+msgid "File"
+msgstr "Файл"
+
+msgid "Add Font..."
+msgstr "Добави шрифт..."
+
+msgid "Refresh Fonts"
+msgstr "Опресни шрифтовете"
+
+msgid "Quit"
+msgstr "Изход"
+
+# Global Menu — View
+msgid "View"
+msgstr "Изглед"
+
+msgid "Show Sidebar"
+msgstr "Показвай страничната лента"
+
+msgid "All Fonts"
+msgstr "Всички шрифтове"
+
+msgid "Arabic Support"
+msgstr "Арабска поддръжка"
+
+msgid "Theme: System"
+msgstr "Тема: Системна"
+
+msgid "Theme: Light"
+msgstr "Тема: Светла"
+
+msgid "Theme: Dark"
+msgstr "Тема: Тъмна"
+
+msgid "Theme: Live"
+msgstr "Тема: Жива"
+
+# File Dialogs
+msgid "Font Files"
+msgstr "Шрифтови файлове"
+
+msgid "All Files"
+msgstr "Всички файлове"
+
+msgid "Add Font Files"
+msgstr "Добавяне на шрифтови файлове"
